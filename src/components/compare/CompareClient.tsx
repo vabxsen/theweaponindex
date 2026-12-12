@@ -125,7 +125,7 @@ function CompareInner({ weapons, categories, suggestions }: Props) {
           <span className="text-base font-bold text-bone">{selected.length}</span> / {COMPARE_MAX} selected
         </span>
         {selected.length > 1 && (
-          <label className="ml-auto flex min-h-11 cursor-pointer items-center gap-2 rounded-full bg-white/[0.07] px-4 text-sm font-medium text-white hover:bg-white/15">
+          <label className="ml-auto flex min-h-11 cursor-pointer items-center gap-2 rounded-full bg-[#1c1c1c] ring-1 ring-white/18 px-4 text-sm font-medium text-white hover:bg-[#2a2a2a]">
             <input type="checkbox" checked={diffOnly} onChange={(e) => setDiffOnly(e.target.checked)} className="size-4 accent-[#eeff00]" />
             Show differences only
           </label>
@@ -174,7 +174,7 @@ function CompareInner({ weapons, categories, suggestions }: Props) {
                   {selected.map((w) => (
                     <th key={w.id} scope="col" className="min-w-[220px] bg-[#121212] p-3 pt-4 text-left align-top font-normal">
                       <div className="relative">
-                        <button type="button" onClick={() => remove(w.slug)} className="absolute right-2 top-2 z-10 grid size-9 place-items-center rounded-full bg-black/70 text-white backdrop-blur hover:bg-black" aria-label={`Remove ${w.name}`}>
+                        <button type="button" onClick={() => remove(w.slug)} className="absolute right-2 top-2 z-10 grid size-9 place-items-center rounded-full bg-black text-white ring-1 ring-white/20 hover:bg-[#2a2a2a]" aria-label={`Remove ${w.name}`}>
                           <X className="size-3.5" />
                         </button>
                         <div className="well surface-light relative aspect-[4/3]">
@@ -222,7 +222,7 @@ function CompareInner({ weapons, categories, suggestions }: Props) {
                   <Link href={`/weapons/${w.slug}`} className="flex-1 text-base font-bold tracking-[-0.03em] text-white">
                     {w.name}
                   </Link>
-                  <button type="button" onClick={() => remove(w.slug)} className="grid size-11 place-items-center rounded-full bg-white/10 text-white" aria-label={`Remove ${w.name}`}>
+                  <button type="button" onClick={() => remove(w.slug)} className="pill pill-dark size-11 justify-center p-0" aria-label={`Remove ${w.name}`}>
                     <X className="size-4" />
                   </button>
                 </div>

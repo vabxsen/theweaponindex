@@ -14,7 +14,6 @@ import { WeaponCard } from "@/components/weapons/WeaponCard";
 import { categoryLite } from "@/components/home/Sections";
 import { Reveal } from "@/components/fx/Reveal";
 import { Stage, ArrowDot } from "@/components/ui/Stage";
-import { ScrollWords } from "@/components/ui/ScrollWords";
 import { WeaponImage } from "@/components/weapons/WeaponImage";
 import { StickyCompareBar } from "@/components/weapons/StickyCompareBar";
 import { ENTITY_DESCRIPTIONS, ROLE_LABELS, STATUS_LABELS, VERIFICATION_LABELS, formatBytes, formatPeriod } from "@/lib/format";
@@ -206,7 +205,7 @@ export default async function WeaponPage({ params }: PageProps<"/weapons/[slug]"
       <Stage
         tone={tone}
         titleAs="h1"
-        className="mt-[var(--gutter)] pt-[calc(var(--nav-h)-1rem)] lg:min-h-[calc(100svh-2*var(--gutter))]"
+        className="mt-[var(--gutter)]"
         eyebrow={
           <nav aria-label="Breadcrumb">
             <ol className="flex flex-wrap items-center gap-1.5">
@@ -265,9 +264,8 @@ export default async function WeaponPage({ params }: PageProps<"/weapons/[slug]"
         }
         bodyClassName="flex-col px-0 pb-2"
         cta={
-          <div className="pill pill-dark h-12 max-w-full gap-3 pl-5 pr-1.5 text-[0.9375rem]">
-            <span className="truncate font-semibold">{weapon.name}</span>
-            <CompareToggle slug={weapon.slug} name={weapon.name} size="sm" />
+          <div data-compare-anchor>
+            <CompareToggle slug={weapon.slug} name={weapon.name} />
           </div>
         }
       >
@@ -280,7 +278,7 @@ export default async function WeaponPage({ params }: PageProps<"/weapons/[slug]"
             image={image ? { url: image.url, width: image.width, height: image.height, alt: image.alt, backdrop: image.backdrop } : null}
             model={model ? { url: model.url, title: model.title, presets: model.presets } : null}
           />
-          <p className="mt-3 text-center text-xs leading-relaxed text-white/80">
+          <p className={cn("mt-3 text-center text-xs leading-relaxed", light ? "text-ink-soft" : "text-white/80")}>
             {model ? (
               <>
                 3D model: “{model.title}” by {model.creator}, {model.license}.{" "}
@@ -310,13 +308,8 @@ export default async function WeaponPage({ params }: PageProps<"/weapons/[slug]"
         </div>
       </Stage>
 
-      {/* Statement */}
-      <Container className="py-20 sm:py-32">
-        <ScrollWords text={weapon.description} className="mx-auto max-w-5xl text-center display-lg text-white" />
-      </Container>
-
       {/* Fact sheet */}
-      <section aria-labelledby="facts-title" className="mx-[var(--gutter)] rounded-md bg-[#121212] px-6 py-10 sm:px-10 sm:py-14">
+      <section aria-labelledby="facts-title" className="mx-[var(--gutter)] mt-[var(--gutter)] rounded-md bg-[#121212] px-6 py-10 sm:px-10 sm:py-14">
         <div className="mx-auto max-w-5xl">
           <div className="flex flex-wrap items-end justify-between gap-4">
             <h2 id="facts-title" className="display-md text-white">
@@ -353,14 +346,14 @@ export default async function WeaponPage({ params }: PageProps<"/weapons/[slug]"
             </div>
           )}
 
-          <div className="mt-8 flex flex-wrap items-center gap-3">
+          <div data-compare-anchor className="mt-8 flex flex-wrap items-center gap-3">
             <CompareToggle slug={weapon.slug} name={weapon.name} />
             {weapon.wikipedia && (
               <a
                 href={`https://en.wikipedia.org/wiki/${encodeURIComponent(weapon.wikipedia.replace(/ /g, "_"))}`}
                 target="_blank"
                 rel="noreferrer"
-                className="pill h-11 bg-white/[0.07] px-5 text-sm text-white hover:bg-white/15"
+                className="pill pill-dark h-11 px-5 text-sm"
               >
                 Wikipedia <ExternalLink className="size-3.5" aria-hidden />
               </a>
@@ -472,11 +465,11 @@ export default async function WeaponPage({ params }: PageProps<"/weapons/[slug]"
                     </div>
                     <p className="mt-3 line-clamp-4 flex-1 text-sm leading-relaxed text-ash">{m.overview}</p>
                     <div className="mt-4 flex items-center gap-2">
-                      <Link href={`/manufacturers/${m.slug}`} className="pill pill-volt h-9 px-4 text-sm">
+                      <Link href={`/manufacturers/${m.slug}`} className="pill pill-dark h-9 px-4 text-sm">
                         {archive.manufacturerCount(m.id)} records <ArrowRight className="size-3.5" aria-hidden />
                       </Link>
                       {m.website && (
-                        <a href={m.website} target="_blank" rel="noreferrer" className="pill h-9 bg-white/[0.07] px-4 text-sm text-white hover:bg-white/15">
+                        <a href={m.website} target="_blank" rel="noreferrer" className="pill pill-dark h-9 px-4 text-sm">
                           Website <ExternalLink className="size-3" aria-hidden />
                         </a>
                       )}

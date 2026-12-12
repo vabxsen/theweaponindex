@@ -84,18 +84,18 @@ export function MediaPanel({ name, icon, image, model, bare, className }: Props)
             className={cn("absolute inset-0", plain ? "" : "p-3 sm:p-5")}
           />
           <div className="absolute inset-x-3 bottom-3 flex flex-wrap items-center justify-between gap-2">
-            <div className="flex h-9 items-center gap-2 rounded-full bg-black/75 px-4 text-white backdrop-blur-md">
+            <div className="flex h-9 items-center gap-2 rounded-full bg-black px-4 text-white ring-1 ring-white/20">
               {error ? <AlertTriangle className="size-3.5 text-amber" aria-hidden /> : <Box className="size-3.5 text-white/70" aria-hidden />}
               <span className="text-xs font-bold uppercase tracking-[0.06em]">{error ? "3D model failed to load" : model && !webgl ? "3D viewer needs WebGL" : "3D model unavailable"}</span>
             </div>
             {!model && (
-              <Link href="/about#add-models" className="flex h-9 items-center rounded-full bg-black/75 px-4 text-xs font-medium text-white backdrop-blur-md transition-colors hover:bg-signal hover:text-black">
+              <Link href="/about#add-models" className="pill pill-light h-9 px-4 text-xs font-semibold">
                 Add a licensed model
               </Link>
             )}
           </div>
           {!image && (
-            <div className="absolute left-3 top-3 flex h-8 items-center gap-2 rounded-full bg-black/75 px-3 text-xs text-white/80">
+            <div className="absolute left-3 top-3 flex h-8 items-center gap-2 rounded-full bg-black px-3 text-xs text-white/85 ring-1 ring-white/20">
               <ImageOff className="size-3" aria-hidden /> No freely licensed photo
             </div>
           )}

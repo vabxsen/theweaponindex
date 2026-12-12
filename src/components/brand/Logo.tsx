@@ -18,7 +18,7 @@ export function Logo({ className, compact = false }: { className?: string; compa
   return (
     <span className={cn("inline-flex items-center gap-2.5 text-white", className)}>
       <LogoMark className={compact ? "h-3.5 w-auto" : "h-4 w-auto"} />
-      <span className="whitespace-nowrap text-[0.9375rem] font-bold leading-none tracking-[-0.04em] max-[419px]:sr-only">THE WEAPON INDEX</span>
+      <span className="whitespace-nowrap text-[0.8125rem] font-bold leading-none tracking-[-0.04em] min-[400px]:text-[0.9375rem]">THE WEAPON INDEX</span>
     </span>
   );
 }

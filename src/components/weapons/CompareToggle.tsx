@@ -32,7 +32,7 @@ export function CompareToggle({ slug, name, size = "md" }: { slug: string; name:
         <span className="sr-only"> {name}</span>
       </button>
       {(selected ? others.length >= 1 : compare.items.length >= 1) && (
-        <Link href={href} className={cn("pill pill-glass text-sm hover:bg-white/30", h)}>
+        <Link href={href} className={cn("pill pill-dark text-sm", h)}>
           <Layers className="size-3.5" aria-hidden />
           Compare {selected ? compare.items.length : compare.items.length + 1}
           <ArrowRight className="size-3.5" aria-hidden />

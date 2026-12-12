@@ -2,9 +2,8 @@ import Link from "next/link";
 import type { Archive } from "@/lib/data";
 import type { Domain } from "@/lib/data/types";
 import { Container, SectionHeading } from "@/components/ui/Section";
-import { Stage, StageCta } from "@/components/ui/Stage";
-import { CategoryTile, StageSubject, pickSubject } from "@/components/ui/StageSubject";
-import { Marquee } from "@/components/ui/Marquee";
+import { SplitStage } from "@/components/ui/Stage";
+import { CategoryTile, StageSubject, homeLead, pickSubject } from "@/components/ui/StageSubject";
 import { Reveal, RevealGroup, RevealItem } from "@/components/fx/Reveal";
 import { Explore } from "./Explore";
 import { exploreProps } from "./explore-data";
@@ -28,15 +27,15 @@ export function DomainLanding({
   const countries = new Set(weapons.flatMap((w) => w.countryIds)).size;
   const makers = new Set(weapons.flatMap((w) => w.manufacturers.map((m) => m.manufacturerId))).size;
   const light = domain === "firearms";
-  const subject = pickSubject(archive, archive.featured().filter((w) => w.domain === domain).concat(weapons), light);
+  // Don't repeat the home page's hero record here.
+  const lead = homeLead(archive);
+  const subject = pickSubject(archive, archive.featured().filter((w) => w.domain === domain).concat(weapons), light, lead ? [lead.id] : []);
   const subjectCat = subject ? archive.category(subject.categoryId) : null;
 
   return (
     <>
-      <Stage
+      <SplitStage
         tone={light ? "grey" : "blue"}
-        titleAs="h1"
-        className="mt-[var(--gutter)] min-h-[640px] pt-[calc(var(--nav-h)-1rem)] lg:min-h-[calc(100svh-2*var(--gutter))]"
         eyebrow={
           <nav aria-label="Breadcrumb">
             <ol className="flex items-center gap-1.5">
@@ -57,31 +56,19 @@ export function DomainLanding({
           </nav>
         }
         title={title}
-        lead={<p className="max-w-xl text-base leading-relaxed">{description}</p>}
-        aside={
-          <dl className="flex gap-6 md:justify-end">
-            {[
-              ["Records", weapons.length],
-              ["Countries", countries],
-              ["Makers", makers],
-            ].map(([k, v]) => (
-              <div key={k}>
-                <dd className="text-3xl font-bold tracking-[-0.04em] tabular-nums">{v}</dd>
-                <dt className="text-xs font-medium opacity-75">{k}</dt>
-              </div>
-            ))}
-          </dl>
-        }
-        bodyClassName="min-h-[300px]"
-        cta={subject && <StageCta label={subject.name} href={`/weapons/${subject.slug}`} action="view" />}
-      >
-        {subject && <StageSubject image={archive.imageFor(subject.id) ?? null} icon={subjectCat?.icon ?? ""} light={light} priority />}
-      </Stage>
+        lead={<p>{description}</p>}
+        stats={[
+          { label: "Records", value: weapons.length },
+          { label: "Countries", value: countries },
+          { label: "Manufacturers", value: makers },
+        ]}
+        media={subject && <StageSubject image={archive.imageFor(subject.id) ?? null} icon={subjectCat?.icon ?? ""} light={light} priority split />}
+        mediaLink={subject ? { href: `/weapons/${subject.slug}`, label: `View ${subject.name}` } : undefined}
+      />
 
-      <Marquee className="my-6 text-white sm:my-10">{`${cats.length} categories –`}</Marquee>
-
-      <Container>
-        <RevealGroup className="grid gap-x-[var(--gutter)] gap-y-7 sm:grid-cols-2 lg:grid-cols-3" step={0.04}>
+      <Container className="pt-12 sm:pt-16">
+        <SectionHeading eyebrow="Categories" title={`${cats.length} categories`} />
+        <RevealGroup className="mt-8 grid gap-x-[var(--gutter)] gap-y-7 sm:grid-cols-2 lg:grid-cols-3" step={0.04}>
           {cats.map((c) => {
             const rep = pickSubject(archive, archive.weaponsInCategory(c.id, false), true);
             return (

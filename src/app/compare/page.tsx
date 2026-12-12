@@ -29,7 +29,6 @@ export default async function ComparePage() {
         crumbs={[{ href: "/", label: "Home" }, { label: "Compare" }]}
         eyebrow="Side by side"
         title="Compare records"
-        marquee="Side by side"
         description="Compare up to four records on documented, non-operational facts. Rows where the records differ are highlighted. Missing values are shown as “Not documented” and contested values are flagged “Disputed”, never filled in."
       />
       <Container className="pb-10">

@@ -29,20 +29,17 @@ interface Props {
  */
 export function WeaponImage({ image, icon, sizes = "(min-width: 1024px) 33vw, 100vw", className, imgClassName, priority, fit, surface = "dark" }: Props) {
   const [failed, setFailed] = useState(false);
-  const [loaded, setLoaded] = useState(false);
   const ref = useRef<HTMLImageElement>(null);
   const well = surface === "well";
   // cn() only joins classes, so leave positioning to the caller when it sets one.
   const positioned = /(^|\s)(absolute|fixed|sticky)(\s|$)/.test(className ?? "");
   const plain = image?.backdrop === "plain";
 
-  // Images that finish loading before hydration never fire React's onLoad; catch them here.
+  // The image is visible straight from the server HTML. An image that already
+  // failed before hydration never fires React's onError, so catch that here.
   useEffect(() => {
     const img = ref.current;
-    if (img?.complete) {
-      if (img.naturalWidth > 0) setLoaded(true);
-      else setFailed(true);
-    }
+    if (img?.complete && img.naturalWidth === 0) setFailed(true);
   }, [image?.url]);
 
   if (!image || failed) {
@@ -57,7 +54,6 @@ export function WeaponImage({ image, icon, sizes = "(min-width: 1024px) 33vw, 10
   const { src, srcSet } = wikimediaSrcSet(image.url, image.width);
   return (
     <div className={cn(!positioned && "relative", "overflow-hidden", className)}>
-      {!loaded && <div className={cn("absolute inset-0 animate-pulse-soft", well ? "bg-black/5" : "bg-white/5")} aria-hidden />}
       <img
         ref={ref}
         src={src}
@@ -70,13 +66,11 @@ export function WeaponImage({ image, icon, sizes = "(min-width: 1024px) 33vw, 10
         fetchPriority={priority ? "high" : "auto"}
         decoding="async"
         referrerPolicy="no-referrer"
-        onLoad={() => setLoaded(true)}
         onError={() => setFailed(true)}
         className={cn(
-          "h-full w-full transition-opacity duration-700",
+          "h-full w-full",
           resolvedFit === "contain" ? "object-contain" : "object-cover",
           well && plain && "blend-plain p-[8%]",
-          loaded ? "opacity-100" : "opacity-0",
           imgClassName,
         )}
       />

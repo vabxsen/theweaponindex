@@ -14,6 +14,9 @@ export function useClientValue<T>(get: () => T, server: T): T {
   return useSyncExternalStore(subscribeNever, get, () => server);
 }
 
+/** Apple keyboards show ⌘ for the palette shortcut; everything else shows Ctrl. */
+export const detectMac = () => /Mac|iPhone|iPad/.test(navigator.platform || navigator.userAgent);
+
 let webgl: boolean | undefined;
 export function detectWebGL(): boolean {
   if (webgl === undefined) {

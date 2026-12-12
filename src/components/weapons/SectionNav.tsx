@@ -21,7 +21,7 @@ export function SectionNav({ sections }: { sections: { id: string; label: string
   }, [sections]);
 
   return (
-    <nav aria-label="On this page" className="sticky top-[72px] z-20 rounded-full bg-[#1a1a1a]/85 p-1.5 shadow-[0_20px_50px_-20px_rgb(0_0_0/0.9)] ring-1 ring-white/10 backdrop-blur-xl">
+    <nav aria-label="On this page" className="sticky top-[72px] z-20 rounded-full bg-[#1a1a1a] p-1.5 shadow-[0_20px_50px_-20px_rgb(0_0_0/0.9)] ring-1 ring-white/12">
       <ul className="flex gap-1 overflow-x-auto [scrollbar-width:none]">
         {sections.map((s) => (
           <li key={s.id} className="shrink-0">

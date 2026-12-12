@@ -10,7 +10,7 @@ export default function ErrorPage({ error, reset }: { error: Error & { digest?: 
   }, [error]);
 
   return (
-    <section className="px-[var(--gutter)] pt-[calc(var(--nav-h)+1rem)]">
+    <section className="px-[var(--gutter)] pt-[var(--gutter)]">
       <div className="stage stage-grey surface-light grid min-h-[60svh] place-items-center px-6 py-16 text-center">
       <div className="max-w-md">
         <AlertTriangle className="mx-auto size-10 text-ink" aria-hidden />

@@ -52,7 +52,7 @@ export default async function ManufacturersPage() {
         title="Manufacturers"
         description="A manufacturer is linked to a record only where the relationship is documented: designer, manufacturer, developer or licensed producer. Where attribution could not be confirmed, the record says so instead of guessing."
         stats={[
-          { label: "Makers", value: rows.length },
+          { label: "Manufacturers", value: rows.length },
           { label: "Countries", value: countries },
           { label: "Records", value: archive.weapons.length },
         ]}

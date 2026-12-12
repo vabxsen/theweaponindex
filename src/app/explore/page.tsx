@@ -19,12 +19,11 @@ export default async function ExplorePage() {
         crumbs={[{ href: "/", label: "Home" }, { label: "Explore" }]}
         eyebrow="Full archive"
         title="Explore the archive"
-        marquee="Explore all"
         description="Search by name, alias, manufacturer or country. Spellings like “ak47”, “m4a1” or “skorpion” work too. Combine filters to narrow the index; the URL updates so you can share any view."
         stats={[
           { label: "Records", value: s.weapons },
           { label: "Countries", value: s.countries },
-          { label: "Makers", value: s.manufacturers },
+          { label: "Manufacturers", value: s.manufacturers },
         ]}
       />
       <Container className="pb-10">

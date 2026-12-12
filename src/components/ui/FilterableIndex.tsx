@@ -47,7 +47,7 @@ export function FilterableIndex({ entries, noun, placeholder, groupLabel }: { en
 
   return (
     <div>
-      <div className="flex flex-wrap items-center gap-1.5 rounded-[1.75rem] bg-[#1a1a1a]/85 p-1.5 ring-1 ring-white/10 sm:rounded-full">
+      <div className="flex flex-wrap items-center gap-1.5 rounded-[1.75rem] bg-[#1a1a1a] p-1.5 ring-1 ring-white/12 sm:rounded-full">
         <label className="relative flex min-w-0 flex-1 basis-64 items-center">
           <span className="sr-only">Search {noun}s</span>
           <Search className="pointer-events-none absolute left-4 size-4 text-smoke" aria-hidden />
@@ -67,7 +67,7 @@ export function FilterableIndex({ entries, noun, placeholder, groupLabel }: { en
             </button>
           ))}
         </div>
-        <button type="button" aria-pressed={grouped} onClick={() => setGrouped((g) => !g)} className={cn("pill h-11 px-4 text-sm transition-colors", grouped ? "pill-volt" : "bg-white/[0.06] text-ash hover:text-white")}>
+        <button type="button" aria-pressed={grouped} onClick={() => setGrouped((g) => !g)} className={cn("pill h-11 px-4 text-sm transition-colors", grouped ? "pill-light font-semibold" : "pill-dark")}>
           Group by {groupLabel}
         </button>
       </div>
@@ -80,7 +80,7 @@ export function FilterableIndex({ entries, noun, placeholder, groupLabel }: { en
       {groups.map((g) => (
         <section key={g.name || "all"} className="mt-6" aria-label={g.name || undefined}>
           {g.name && <h2 className="mb-4 mt-10 display-md text-white">{g.name}</h2>}
-          <ul className="grid gap-x-[var(--gutter)] gap-y-7 sm:grid-cols-2 lg:grid-cols-3">
+          <ul className="grid grid-cols-1 gap-x-[var(--gutter)] gap-y-7 sm:grid-cols-2 lg:grid-cols-3">
             {g.items.map((e) => (
               <li key={e.id}>
                 <Link href={e.href} className="group block rounded-md">

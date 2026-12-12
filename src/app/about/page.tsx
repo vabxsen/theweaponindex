@@ -16,14 +16,14 @@ export const metadata: Metadata = {
 function Block({ id, n, title, children }: { id: string; n: string; title: string; children: React.ReactNode }) {
   return (
     <Reveal>
-      <section id={id} aria-labelledby={`${id}-t`} className="scroll-mt-28 grid gap-6 border-t border-white/10 py-14 lg:grid-cols-[16rem_1fr]">
-        <div>
+      <section id={id} aria-labelledby={`${id}-t`} className="scroll-mt-28 grid grid-cols-[minmax(0,1fr)] gap-6 border-t border-white/10 py-14 lg:grid-cols-[16rem_minmax(0,1fr)]">
+        <div className="min-w-0">
           <span className="grid h-7 w-fit min-w-9 place-items-center rounded-full bg-white/10 px-2 text-xs font-bold tabular-nums text-white">{n}</span>
           <h2 id={`${id}-t`} className="mt-3 display-md text-white">
             {title}
           </h2>
         </div>
-        <div className="prose-twi max-w-3xl">{children}</div>
+        <div className="prose-twi min-w-0 max-w-3xl">{children}</div>
       </section>
     </Reveal>
   );
@@ -67,7 +67,7 @@ export default async function AboutPage() {
             ["add-records", "Add records"],
             ["add-models", "Add 3D models"],
           ].map(([id, label]) => (
-            <a key={id} href={`#${id}`} className="pill h-10 bg-white/[0.07] px-4 text-sm text-white hover:bg-signal hover:text-black">
+            <a key={id} href={`#${id}`} className="pill pill-dark h-10 px-4 text-sm">
               {label}
             </a>
           ))}
@@ -120,7 +120,7 @@ export default async function AboutPage() {
 
         <Block id="sources" n="03" title="Sources">
           <p>Sources are cited in this order of preference: official manufacturer and government publications, then independent research institutions and reference works, then Wikipedia and Wikidata.</p>
-          <div className="not-prose mt-6 grid gap-[var(--gutter)] sm:grid-cols-2">
+          <div className="not-prose mt-6 grid grid-cols-1 gap-[var(--gutter)] sm:grid-cols-2">
             <div className="rounded-md bg-graphite p-5">
               <div className="text-base font-bold text-white">By type</div>
               <ul className="mt-3 space-y-1.5 text-sm">
@@ -167,7 +167,7 @@ export default async function AboutPage() {
 
         <Block id="entities" n="05" title="Record types">
           <p>Missile programmes in particular are often discussed loosely, so every record states what kind of thing it describes:</p>
-          <div className="not-prose mt-5 grid gap-[var(--gutter)] sm:grid-cols-2">
+          <div className="not-prose mt-5 grid grid-cols-1 gap-[var(--gutter)] sm:grid-cols-2">
             {types.map((t) => (
               <div key={t} className="rounded-md bg-graphite p-5">
                 <div className="flex items-baseline justify-between">

@@ -1,6 +1,5 @@
 import Link from "next/link";
 import { Container } from "./Section";
-import { Marquee } from "./Marquee";
 import { cn } from "@/lib/utils";
 
 export interface Crumb {
@@ -8,16 +7,12 @@ export interface Crumb {
   label: string;
 }
 
-/**
- * Inner-page header: a giant scrolling title band, then a bold breadcrumb,
- * a short lede and headline numbers.
- */
+/** Inner-page header: breadcrumb, title, a short lede and headline numbers. */
 export function PageHero({
   crumbs,
   code,
   eyebrow,
   title,
-  marquee,
   description,
   stats,
   children,
@@ -28,8 +23,6 @@ export function PageHero({
   code?: string;
   eyebrow?: string;
   title: React.ReactNode;
-  /** Text for the scrolling band; defaults to the title */
-  marquee?: React.ReactNode;
   description?: React.ReactNode;
   stats?: { label: string; value: React.ReactNode }[];
   children?: React.ReactNode;
@@ -38,12 +31,8 @@ export function PageHero({
   aside?: React.ReactNode;
 }) {
   return (
-    <header className={cn("relative pt-[calc(var(--nav-h)+0.5rem)]", className)}>
-      <Marquee className="text-white">
-        {marquee ?? title}
-        <span className="text-[0.5em] align-super">©</span> –
-      </Marquee>
-      <Container className="pb-10 pt-6 sm:pb-14">
+    <header className={cn("relative", className)}>
+      <Container className="pb-10 pt-10 sm:pb-12 sm:pt-14">
         <nav aria-label="Breadcrumb">
           <ol className="flex flex-wrap items-center gap-1.5 text-base font-bold text-white">
             {crumbs.map((c, i) => (
@@ -68,7 +57,7 @@ export function PageHero({
                 {eyebrow && <span className="font-medium text-ash">{eyebrow}</span>}
               </div>
             )}
-            <h1 className="display-lg text-white">{title}</h1>
+            <h1 className="display-xl text-white">{title}</h1>
             {description && <div className="mt-4 max-w-2xl text-base leading-relaxed text-ash sm:text-lg">{description}</div>}
             {children}
           </div>

@@ -5,7 +5,7 @@ import { getArchive } from "@/lib/data";
 import { Explore } from "@/components/explore/Explore";
 import { exploreProps } from "@/components/explore/explore-data";
 import { Container } from "@/components/ui/Section";
-import { Stage, StageCta } from "@/components/ui/Stage";
+import { SplitStage } from "@/components/ui/Stage";
 import { StageSubject, pickSubject } from "@/components/ui/StageSubject";
 import { cn } from "@/lib/utils";
 
@@ -45,10 +45,8 @@ export default async function CategoryPage({ params }: PageProps<"/category/[slu
 
   return (
     <>
-      <Stage
+      <SplitStage
         tone={light ? "grey" : "blue"}
-        titleAs="h1"
-        className="mt-[var(--gutter)] min-h-[600px] pt-[calc(var(--nav-h)-1rem)] lg:min-h-[760px]"
         eyebrow={
           <nav aria-label="Breadcrumb">
             <ol className="flex flex-wrap items-center gap-1.5">
@@ -70,7 +68,7 @@ export default async function CategoryPage({ params }: PageProps<"/category/[slu
         }
         title={category.name}
         lead={
-          <div className="max-w-xl text-base leading-relaxed">
+          <div>
             <p>{category.description}</p>
             {weapons.length > primary && (
               <p className="mt-2 text-sm opacity-80">
@@ -79,24 +77,13 @@ export default async function CategoryPage({ params }: PageProps<"/category/[slu
             )}
           </div>
         }
-        aside={
-          <dl className="flex gap-6 md:justify-end">
-            {[
-              ["Records", weapons.length],
-              ["Countries", countries],
-            ].map(([k, v]) => (
-              <div key={k}>
-                <dd className="text-3xl font-bold tracking-[-0.04em] tabular-nums">{v}</dd>
-                <dt className="text-xs font-medium opacity-75">{k}</dt>
-              </div>
-            ))}
-          </dl>
-        }
-        bodyClassName="min-h-[280px]"
-        cta={subject && <StageCta label={subject.name} href={`/weapons/${subject.slug}`} action="view" />}
-      >
-        {subject && <StageSubject image={archive.imageFor(subject.id) ?? null} icon={category.icon} light={light} priority />}
-      </Stage>
+        stats={[
+          { label: "Records", value: weapons.length },
+          { label: "Countries", value: countries },
+        ]}
+        media={subject && <StageSubject image={archive.imageFor(subject.id) ?? null} icon={category.icon} light={light} priority split />}
+        mediaLink={subject ? { href: `/weapons/${subject.slug}`, label: `View ${subject.name}` } : undefined}
+      />
 
       <Container className="pt-8">
         <nav aria-label={`Other ${domainLabel.toLowerCase()} categories`} className="-mx-1 flex gap-1.5 overflow-x-auto px-1 pb-2 [scrollbar-width:none]">
@@ -105,7 +92,7 @@ export default async function CategoryPage({ params }: PageProps<"/category/[slu
               key={c.id}
               href={`/category/${c.slug}`}
               aria-current={c.id === category.id ? "page" : undefined}
-              className={cn("pill h-11 shrink-0 px-4 text-sm", c.id === category.id ? "pill-volt" : "bg-white/[0.07] text-white hover:bg-white/15")}
+              className={cn("pill h-11 shrink-0 px-4 text-sm", c.id === category.id ? "pill-volt font-semibold" : "pill-dark")}
             >
               {c.name} <span className={c.id === category.id ? "text-black/60" : "text-smoke"}>{archive.categoryCount(c.id)}</span>
             </Link>

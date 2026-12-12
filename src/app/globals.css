@@ -78,6 +78,8 @@
 
   html {
     background: #000;
+    /* anchor jumps land below the sticky header */
+    scroll-padding-top: calc(var(--nav-h) + 1rem);
     color: var(--color-bone);
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
@@ -212,9 +214,25 @@
     radial-gradient(26% 14% at 90% 34%, rgb(255 255 255 / 0.22), transparent 70%),
     linear-gradient(180deg, #2b78d0 0%, #5aa6ef 38%, #a9d6ff 70%, #f5f5f5 100%);
 }
-/* Light-to-dark grey studio sweep */
+/* Home hero sky: deep blue where the text sits (top on phones, left on desktop),
+   light sky where the photo floats, so white text stays readable */
+.stage-hero {
+  background:
+    radial-gradient(55% 30% at 50% 100%, rgb(255 255 255 / 0.75), transparent 70%),
+    linear-gradient(180deg, #154c9a 0%, #2366c2 42%, #6aaef0 72%, #b8dcff 100%);
+}
+@media (min-width: 64rem) {
+  .stage-hero {
+    background:
+      radial-gradient(45% 38% at 78% 100%, rgb(255 255 255 / 0.85), transparent 70%),
+      radial-gradient(30% 22% at 96% 20%, rgb(255 255 255 / 0.35), transparent 70%),
+      linear-gradient(100deg, #154c9a 0%, #2366c2 36%, #5aa2ec 60%, #b8dcff 100%);
+  }
+}
+
+/* Flat light-grey studio panel: dark text reads the same from top to bottom */
 @utility stage-grey {
-  background: linear-gradient(180deg, #e3e3e3 0%, #cdcdcd 55%, #5c5c5c 84%, #212121 100%);
+  background: linear-gradient(180deg, #e8e8e8 0%, #d6d6d6 100%);
 }
 /* Electric blue fading into black */
 @utility stage-blue {
@@ -263,19 +281,24 @@
     background: #f6ff6b;
   }
 }
-@utility pill-glass {
-  background: rgb(255 255 255 / 0.22);
-  color: #fff;
-  backdrop-filter: blur(18px) saturate(150%);
-  -webkit-backdrop-filter: blur(18px) saturate(150%);
-  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.18);
+/* Three solid button styles, nothing see-through:
+   pill-volt  primary   yellow, black text
+   pill-light secondary white, black text
+   pill-dark  tertiary  near-black, white text, visible edge */
+@utility pill-light {
+  background: #fff;
+  color: #000;
+  &:hover {
+    background: #e6e6e6;
+  }
 }
 @utility pill-dark {
-  background: rgb(20 20 20 / 0.72);
+  background: #1c1c1c;
   color: #fff;
-  backdrop-filter: blur(18px) saturate(150%);
-  -webkit-backdrop-filter: blur(18px) saturate(150%);
-  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.1);
+  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.18);
+  &:hover {
+    background: #2a2a2a;
+  }
 }
 
 /* ──────────────────────────────────────────────────────────────
@@ -346,18 +369,6 @@
   }
 }
 
-/* Words light up as the passage scrolls through view */
-@supports (animation-timeline: view()) {
-  .scroll-words > span {
-    animation: word-lit linear both;
-    animation-timeline: view();
-    animation-range: entry 30% cover 42%;
-  }
-}
-@keyframes word-lit {
-  from { opacity: 0.22; }
-  to { opacity: 1; }
-}
 
 /* Reduced motion — kill non-essential animation globally */
 @media (prefers-reduced-motion: reduce) {
@@ -368,9 +379,6 @@
     animation-iteration-count: 1 !important;
     transition-duration: 0.001ms !important;
     scroll-behavior: auto !important;
-  }
-  .scroll-words > span {
-    animation: none !important;
   }
   .marquee-track {
     animation: none !important;
@@ -384,8 +392,9 @@
 @keyframes dialog-in {
   from { opacity: 0; transform: translateY(8px) scale(0.98); }
 }
+/* The phone menu is opaque from its first frame: it slides, never fades */
 @keyframes sheet-in {
-  from { opacity: 0; transform: translateY(-12px); }
+  from { transform: translateY(-10px); }
 }
 .dialog-overlay[data-state="open"] {
   animation: overlay-in 0.2s ease-out;
@@ -397,20 +406,13 @@
   animation: sheet-in 0.35s var(--ease-out-expo);
 }
 
-/* Nav dropdown: pills drop in one after another */
+/* Nav dropdown panel drops in as one solid piece */
 @keyframes menu-in {
-  from { opacity: 0; transform: translateY(-6px); }
+  from { opacity: 0; transform: translateY(-4px); }
 }
-.nav-drop[data-state="open"] > * > * {
-  animation: menu-in 0.32s var(--ease-out-expo) both;
+.nav-drop[data-state="open"] > * {
+  animation: menu-in 0.18s var(--ease-out-expo) both;
 }
-.nav-drop[data-state="open"] > * > *:nth-child(2) { animation-delay: 30ms; }
-.nav-drop[data-state="open"] > * > *:nth-child(3) { animation-delay: 60ms; }
-.nav-drop[data-state="open"] > * > *:nth-child(4) { animation-delay: 90ms; }
-.nav-drop[data-state="open"] > * > *:nth-child(5) { animation-delay: 120ms; }
-.nav-drop[data-state="open"] > * > *:nth-child(6) { animation-delay: 150ms; }
-.nav-drop[data-state="open"] > * > *:nth-child(7) { animation-delay: 180ms; }
-.nav-drop[data-state="open"] > * > *:nth-child(n + 8) { animation-delay: 210ms; }
 
 @keyframes fade-up {
   from { opacity: 0; transform: translateY(14px); }

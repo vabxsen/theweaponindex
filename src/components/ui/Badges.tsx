@@ -4,10 +4,11 @@ import { ENTITY_LABELS, ENTITY_SHORT, STATUS_LABELS, VERIFICATION_LABELS } from 
 import { cn } from "@/lib/utils";
 
 /** Small rounded badge. Solid tones read on both light wells and black. */
-export function Chip({ children, className, tone = "default" }: { children: React.ReactNode; className?: string; tone?: "default" | "signal" | "amber" | "alert" | "steel" }) {
+export function Chip({ children, className, tone = "default" }: { children: React.ReactNode; className?: string; tone?: "default" | "signal" | "light" | "amber" | "alert" | "steel" }) {
   const tones = {
     default: "bg-white/10 text-ash [.surface-light_&]:bg-black/[0.08] [.surface-light_&]:text-ink",
     signal: "bg-signal text-black",
+    light: "bg-white text-black [.surface-light_&]:bg-ink [.surface-light_&]:text-white",
     amber: "bg-amber text-black",
     alert: "bg-alert text-black",
     steel: "bg-volt text-white",
@@ -17,7 +18,7 @@ export function Chip({ children, className, tone = "default" }: { children: Reac
 
 export function VerificationBadge({ status, className, compact = false }: { status: VerificationStatus; className?: string; compact?: boolean }) {
   const map = {
-    verified: { Icon: ShieldCheck, tone: "signal" as const },
+    verified: { Icon: ShieldCheck, tone: "light" as const },
     partial: { Icon: ShieldAlert, tone: "amber" as const },
     "needs-verification": { Icon: ShieldQuestion, tone: "default" as const },
   }[status];
@@ -31,10 +32,10 @@ export function VerificationBadge({ status, className, compact = false }: { stat
 
 export function StatusBadge({ status, className }: { status: OperationalStatus | null; className?: string }) {
   if (!status) return <Chip className={className}>Status not documented</Chip>;
-  const tone = status === "in-service" ? "signal" : status === "retired" || status === "cancelled" ? "default" : "steel";
+  const tone = status === "in-service" || status === "retired" || status === "cancelled" ? "default" : "steel";
   return (
     <Chip tone={tone} className={className}>
-      <span className={cn("size-1.5 rounded-full bg-current", status === "in-service" && "animate-pulse-soft")} aria-hidden />
+      <span className={cn("size-1.5 rounded-full", status === "in-service" ? "bg-[#2fd27a]" : "bg-current")} aria-hidden />
       {STATUS_LABELS[status]}
     </Chip>
   );

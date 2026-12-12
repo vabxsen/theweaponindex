@@ -28,7 +28,7 @@ export default async function MissilesPage() {
           <h2 className="display-md text-white">Missile, family or system?</h2>
           <div className="mt-6 grid gap-[var(--gutter)] sm:grid-cols-2 lg:grid-cols-4">
             {types.map((t, i) => (
-              <div key={t} className={i === 0 ? "rounded-md bg-signal p-6 text-ink" : "rounded-md bg-graphite p-6 text-white"}>
+              <div key={t} className="rounded-md bg-graphite p-6 text-white ring-1 ring-white/10">
                 <div className="flex items-baseline justify-between">
                   <span className="text-lg font-bold tracking-[-0.03em]">{ENTITY_LABELS[t]}</span>
                   <span className="text-4xl font-bold tracking-[-0.05em] tabular-nums">{count(t)}</span>

@@ -247,7 +247,7 @@ export default function ModelViewer({ model, name, onError }: { model: ViewerMod
 
       {/* Controls */}
       <div className="absolute inset-x-3 bottom-3 flex flex-wrap items-center justify-between gap-2" role="toolbar" aria-label="Viewer controls">
-        <div className="flex gap-0.5 rounded-full bg-black/70 p-1 backdrop-blur-md" role="group" aria-label="View presets">
+        <div className="flex gap-0.5 rounded-full bg-black p-1 ring-1 ring-white/20" role="group" aria-label="View presets">
           {PRESETS.map((p) => (
             <button
               key={p.id}
@@ -261,7 +261,7 @@ export default function ModelViewer({ model, name, onError }: { model: ViewerMod
             </button>
           ))}
         </div>
-        <div className="flex gap-0.5 rounded-full bg-black/70 p-1 backdrop-blur-md">
+        <div className="flex gap-0.5 rounded-full bg-black p-1 ring-1 ring-white/20">
           <ToolButton label="Zoom out (−)" onClick={() => zoom(-1)}>
             <Minus className="size-4" />
           </ToolButton>

@@ -62,7 +62,7 @@ export function LinkButton({
 }) {
   const styles = {
     primary: "pill-volt",
-    ghost: "pill-glass hover:bg-white/30",
+    ghost: "pill-dark",
     subtle: "text-ash hover:text-white",
   } as const;
   return (

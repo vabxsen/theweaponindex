@@ -141,7 +141,7 @@ function ExploreView({ weapons, categories, countries, manufacturers, preset = {
     <div>
       <div className="min-w-0">
         {/* Toolbar */}
-        <div className="sticky top-[72px] z-20 rounded-[1.75rem] bg-[#1a1a1a]/85 p-1.5 shadow-[0_20px_50px_-20px_rgb(0_0_0/0.9)] ring-1 ring-white/10 backdrop-blur-xl sm:rounded-full">
+        <div className="sticky top-[72px] z-20 rounded-[1.75rem] bg-[#1a1a1a] p-1.5 shadow-[0_20px_50px_-20px_rgb(0_0_0/0.9)] ring-1 ring-white/12 sm:rounded-full">
           <div className="flex flex-wrap items-center gap-2">
             <label className="relative flex min-w-0 flex-1 basis-60 items-center">
               <span className="sr-only">Search records</span>
@@ -163,7 +163,7 @@ function ExploreView({ weapons, categories, countries, manufacturers, preset = {
             <button
               type="button"
               onClick={() => setDrawer(true)}
-              className="pill pill-volt h-11 px-4 text-sm"
+              className="pill pill-light h-11 px-4 text-sm font-semibold"
             >
               <SlidersHorizontal className="size-4" aria-hidden /> Filters
               {filterCount > 0 && <span className="grid size-5 place-items-center rounded-full border-[1.5px] border-black text-xs font-bold">{filterCount}</span>}
@@ -298,13 +298,13 @@ function ExploreView({ weapons, categories, countries, manufacturers, preset = {
               <VisuallyHidden.Root>
                 <Dialog.Description>Narrow the archive by category, country, manufacturer, era and more.</Dialog.Description>
               </VisuallyHidden.Root>
-              <Dialog.Close className="pill pill-glass size-11 justify-center p-0" aria-label="Close filters">
+              <Dialog.Close className="pill pill-dark size-11 justify-center p-0" aria-label="Close filters">
                 <X className="size-4" />
               </Dialog.Close>
             </div>
             <div className="flex-1 overflow-y-auto px-5 py-4">{panel}</div>
             <div className="flex gap-2 p-3">
-              <button type="button" onClick={clearAll} className="pill pill-glass h-12 flex-1 justify-center text-sm">
+              <button type="button" onClick={clearAll} className="pill pill-dark h-12 flex-1 justify-center text-sm">
                 Clear
               </button>
               <Dialog.Close className="pill pill-volt h-12 flex-[2] justify-center text-sm">Show {result.items.length} records</Dialog.Close>
