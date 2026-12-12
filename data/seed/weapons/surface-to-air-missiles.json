@@ -1,0 +1,648 @@
+[
+  {
+    "slug": "akash",
+    "name": "Akash",
+    "aliases": [
+      "Akash missile",
+      "Akash Prime",
+      "Akash-NG",
+      "Akash-1S"
+    ],
+    "category": "surface-to-air-missiles",
+    "countries": [
+      "in"
+    ],
+    "manufacturers": [
+      {
+        "id": "drdo",
+        "role": "developer"
+      },
+      {
+        "id": "bdl",
+        "role": "manufacturer"
+      },
+      {
+        "id": "bel",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Medium-range surface-to-air missile (ramjet sustainer)",
+    "status": "in-service",
+    "description": "Akash ('sky') is an Indian medium-range, mobile surface-to-air missile system that uses ramjet propulsion. It is operated by the Indian Air Force and Indian Army.",
+    "historicalOverview": "Akash was developed by DRDO under the Integrated Guided Missile Development Programme, with a long test history from the 1990s. It entered service with the Indian Air Force and then the Indian Army in the 2010s. Improved Akash-1S and Akash Prime versions and a new-generation Akash-NG followed, and the system has also been offered for export.",
+    "variants": [
+      {
+        "name": "Akash-1S",
+        "note": "Indigenous seeker"
+      },
+      {
+        "name": "Akash Prime",
+        "note": null
+      },
+      {
+        "name": "Akash-NG",
+        "note": "New generation"
+      }
+    ],
+    "related": [
+      "barak-8",
+      "s-400"
+    ],
+    "wikipedia": "Akash (missile)",
+    "wikidata": "Q2652759",
+    "refs": [],
+    "introductionYear": 2009,
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "s-300",
+    "name": "S-300 family",
+    "aliases": [
+      "S-300",
+      "S-300P",
+      "S-300V",
+      "S-300PMU",
+      "SA-10 Grumble",
+      "SA-20 Gargoyle",
+      "48N6",
+      "5V55"
+    ],
+    "entityType": "family",
+    "category": "surface-to-air-missiles",
+    "countries": [
+      "ru"
+    ],
+    "historicalOrigin": "Soviet Union",
+    "manufacturers": [
+      {
+        "id": "almaz-antey",
+        "role": "developer"
+      }
+    ],
+    "classification": "Family of long-range surface-to-air missile systems",
+    "introductionYear": 1978,
+    "status": "in-service",
+    "description": "S-300 is a family of long-range surface-to-air missile systems rather than a single missile. Its branches (S-300P, S-300V and the naval S-300F) each combine radars, command posts and launchers, and they use several different interceptor missiles such as the 5V55 and 48N6.",
+    "historicalOverview": "Developed in the Soviet Union from the late 1960s, the first S-300P systems entered service in the late 1970s. The family was progressively upgraded through PMU, PMU-1 and PMU-2 versions and exported widely. It was succeeded by the S-400.",
+    "variants": [
+      {
+        "name": "S-300P / PMU",
+        "note": "Air-defence forces branch (NPO Almaz)"
+      },
+      {
+        "name": "S-300V",
+        "note": "Army branch"
+      },
+      {
+        "name": "S-300F (Fort)",
+        "note": "Naval version"
+      },
+      {
+        "name": "S-400",
+        "note": "Successor system",
+        "linkedSlug": "s-400"
+      }
+    ],
+    "related": [
+      "s-400",
+      "patriot",
+      "hq-9"
+    ],
+    "wikipedia": "S-300 missile system",
+    "wikidata": "Q48446",
+    "refs": [],
+    "disputed": {
+      "manufacturer": "Wikidata and Wikipedia name the Kalinin Machine-Building Plant (MZiK) as manufacturer; this record names Almaz-Antey, whose NPO Almaz design bureau developed the S-300P branch."
+    },
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "year"
+      ],
+      "notes": "manufacturer differs from Wikidata (Wikidata: Kalinin Machine-Building Plant, Aviatek); no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "s-400",
+    "name": "S-400 Triumf",
+    "aliases": [
+      "S-400",
+      "SA-21 Growler",
+      "Triumf",
+      "40N6",
+      "Sudarshan Chakra"
+    ],
+    "entityType": "system",
+    "category": "surface-to-air-missiles",
+    "countries": [
+      "ru"
+    ],
+    "manufacturers": [
+      {
+        "id": "almaz-antey",
+        "role": "developer"
+      }
+    ],
+    "classification": "Long-range surface-to-air missile system",
+    "introductionYear": 2007,
+    "status": "in-service",
+    "description": "The S-400 Triumf is a Russian long-range air-defence system that combines radars, a command post and launchers firing several missile types, including members of the 48N6 family and the 40N6. It is a weapon system, not a single missile.",
+    "historicalOverview": "Developed by Almaz-Antey as a successor to the S-300, the S-400 entered Russian service in 2007. It has been exported to China, Turkey and India, which ordered five regiments in 2018 and began receiving deliveries in 2021.",
+    "variants": [
+      {
+        "name": "48N6 family",
+        "note": "Long-range interceptors"
+      },
+      {
+        "name": "40N6",
+        "note": "Very long-range interceptor"
+      },
+      {
+        "name": "9M96 family",
+        "note": "Medium-range interceptors"
+      }
+    ],
+    "related": [
+      "s-300",
+      "patriot",
+      "akash"
+    ],
+    "wikipedia": "S-400 missile system",
+    "wikidata": "Q861006",
+    "refs": [
+      {
+        "title": "S-400 Triumf — Missile Threat",
+        "publisher": "Center for Strategic and International Studies",
+        "url": "https://missilethreat.csis.org/defsys/s-400-triumf/",
+        "type": "publication"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": null
+    }
+  },
+  {
+    "slug": "patriot",
+    "name": "MIM-104 Patriot interceptor family",
+    "aliases": [
+      "Patriot",
+      "MIM-104",
+      "PAC-2",
+      "PAC-3",
+      "PAC-3 MSE",
+      "GEM-T"
+    ],
+    "entityType": "family",
+    "category": "surface-to-air-missiles",
+    "countries": [
+      "us"
+    ],
+    "manufacturers": [
+      {
+        "id": "raytheon",
+        "role": "developer"
+      },
+      {
+        "id": "raytheon",
+        "role": "manufacturer"
+      },
+      {
+        "id": "lockheed-martin",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Family of surface-to-air and anti-ballistic-missile interceptors (Patriot system)",
+    "status": "in-service",
+    "description": "This record covers the family of interceptor missiles used by the Patriot air- and missile-defence system. Raytheon's MIM-104 missiles (PAC-2, GEM-T) and Lockheed Martin's hit-to-kill PAC-3 and PAC-3 MSE share the system's radars and launchers.",
+    "historicalOverview": "Patriot was developed by Raytheon for the US Army and entered service in the early 1980s as an anti-aircraft system. It was adapted for missile defence and first used against ballistic missiles in the 1991 Gulf War. Successive interceptor generations followed, and the system is operated by the United States and many allies.",
+    "variants": [
+      {
+        "name": "MIM-104A",
+        "note": "Original anti-aircraft missile"
+      },
+      {
+        "name": "PAC-2 / MIM-104C",
+        "note": null
+      },
+      {
+        "name": "GEM-T / MIM-104E",
+        "note": null
+      },
+      {
+        "name": "PAC-3 / PAC-3 MSE",
+        "note": "Hit-to-kill interceptors (Lockheed Martin)"
+      }
+    ],
+    "related": [
+      "s-400",
+      "nasams",
+      "aster-30"
+    ],
+    "wikipedia": "MIM-104 Patriot",
+    "wikidata": "Q339025",
+    "refs": [
+      {
+        "title": "PAC-3 MSE — product page",
+        "publisher": "Lockheed Martin",
+        "url": "https://www.lockheedmartin.com/en-us/products/pac-3-advanced-air-defense-missile.html",
+        "type": "manufacturer"
+      },
+      {
+        "title": "Patriot — Missile Threat",
+        "publisher": "Center for Strategic and International Studies",
+        "url": "https://missilethreat.csis.org/system/patriot/",
+        "type": "publication"
+      }
+    ],
+    "introductionYear": 1981,
+    "verification": {
+      "status": "verified",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": null
+    }
+  },
+  {
+    "slug": "nasams",
+    "name": "NASAMS",
+    "aliases": [
+      "National Advanced Surface-to-Air Missile System",
+      "NASAMS 3",
+      "AMRAAM-ER"
+    ],
+    "entityType": "system",
+    "category": "surface-to-air-missiles",
+    "countries": [
+      "no",
+      "us"
+    ],
+    "manufacturers": [
+      {
+        "id": "kongsberg",
+        "role": "developer"
+      },
+      {
+        "id": "raytheon",
+        "role": "developer"
+      }
+    ],
+    "classification": "Short- to medium-range air-defence system",
+    "status": "in-service",
+    "description": "NASAMS is a networked air-defence system that combines radars, fire-distribution centres and launchers. It fires missiles from other programmes, chiefly the AIM-120 AMRAAM, along with the AMRAAM-ER and AIM-9X. It is a weapon system, not a missile.",
+    "historicalOverview": "Developed by Norway's Kongsberg with Raytheon, NASAMS entered Norwegian service in the 1990s. It is used by several NATO countries and to defend the US National Capital Region, and it was supplied to Ukraine from 2022.",
+    "variants": [
+      {
+        "name": "NASAMS 2",
+        "note": null
+      },
+      {
+        "name": "NASAMS 3",
+        "note": null
+      },
+      {
+        "name": "AMRAAM-ER",
+        "note": "Extended-range missile developed for ground launch"
+      }
+    ],
+    "related": [
+      "aim-120-amraam",
+      "aim-9-sidewinder",
+      "patriot"
+    ],
+    "wikipedia": "NASAMS",
+    "wikidata": "Q2590112",
+    "refs": [],
+    "introductionYear": 1998,
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "fim-92-stinger",
+    "name": "FIM-92 Stinger",
+    "aliases": [
+      "Stinger",
+      "FIM-92",
+      "Stinger RMP"
+    ],
+    "category": "surface-to-air-missiles",
+    "countries": [
+      "us"
+    ],
+    "manufacturers": [
+      {
+        "id": "general-dynamics",
+        "role": "developer"
+      },
+      {
+        "id": "raytheon",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Man-portable air-defence system (MANPADS), infrared homing",
+    "introductionYear": 1981,
+    "status": "in-service",
+    "description": "Stinger is a shoulder-fired, infrared-homing surface-to-air missile. It is also fitted to vehicles and helicopters.",
+    "historicalOverview": "Developed by General Dynamics as a successor to the FIM-43 Redeye, Stinger entered US service in the early 1980s. It was supplied to Afghan mujahideen in the 1980s and was later produced by Raytheon in successive improved versions.",
+    "variants": [
+      {
+        "name": "Stinger-POST",
+        "note": null
+      },
+      {
+        "name": "Stinger-RMP",
+        "note": "Reprogrammable microprocessor"
+      }
+    ],
+    "related": [
+      "igla",
+      "nasams"
+    ],
+    "wikipedia": "FIM-92 Stinger",
+    "wikidata": "Q223697",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "barak-8",
+    "name": "Barak 8",
+    "aliases": [
+      "Barak-8",
+      "MRSAM",
+      "LRSAM",
+      "Barak MX"
+    ],
+    "category": "surface-to-air-missiles",
+    "countries": [
+      "il",
+      "in"
+    ],
+    "manufacturers": [
+      {
+        "id": "iai",
+        "role": "developer"
+      },
+      {
+        "id": "drdo",
+        "role": "developer"
+      },
+      {
+        "id": "bdl",
+        "role": "manufacturer"
+      },
+      {
+        "id": "rafael",
+        "role": "manufacturer"
+      },
+      {
+        "id": "bel",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Medium- to long-range surface-to-air missile (naval and land-based)",
+    "status": "in-service",
+    "description": "Barak 8 is a medium- to long-range surface-to-air missile jointly developed by Israel and India. It is used aboard warships and in land-based configurations; in India it is known as MRSAM and LRSAM.",
+    "historicalOverview": "Developed by Israel Aerospace Industries and India's DRDO, Barak 8 entered service with the Israeli and Indian navies in the 2010s. It was later adopted in land-based form by the Indian Air Force and Army. It also forms part of IAI's wider Barak MX family.",
+    "variants": [
+      {
+        "name": "MRSAM / LRSAM",
+        "note": "Indian designations"
+      },
+      {
+        "name": "Barak MX",
+        "note": "Wider IAI family"
+      }
+    ],
+    "related": [
+      "akash",
+      "aster-30"
+    ],
+    "wikipedia": "Barak 8",
+    "wikidata": "Q16695097",
+    "refs": [],
+    "disputed": {},
+    "introductionYear": 2015,
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "aster-30",
+    "name": "Aster 30",
+    "aliases": [
+      "Aster",
+      "Aster 30 Block 1",
+      "Aster 30 Block 1NT",
+      "SAMP/T",
+      "PAAMS"
+    ],
+    "category": "surface-to-air-missiles",
+    "countries": [
+      "fr",
+      "it"
+    ],
+    "manufacturers": [
+      {
+        "id": "mbda",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Long-range surface-to-air missile (naval and land-based)",
+    "status": "in-service",
+    "description": "Aster 30 is a Franco-Italian surface-to-air missile used in the land-based SAMP/T system and the naval PAAMS system. It has a booster stage and a highly manoeuvrable terminal dart.",
+    "historicalOverview": "Developed through Eurosam, a consortium of MBDA and Thales, the Aster family entered service in the 2000s with France, Italy and the United Kingdom, which uses it on Type 45 destroyers. Block 1NT and Block 2 upgrades extend its capability against ballistic missiles.",
+    "variants": [
+      {
+        "name": "Aster 15",
+        "note": "Shorter-range sibling"
+      },
+      {
+        "name": "Aster 30 Block 1NT",
+        "note": null
+      },
+      {
+        "name": "Aster 30 Block 2",
+        "note": "In development"
+      }
+    ],
+    "related": [
+      "patriot",
+      "barak-8",
+      "mica"
+    ],
+    "wikipedia": "Aster (missile family)",
+    "wikidata": "Q747354",
+    "refs": [
+      {
+        "title": "Aster family — product page",
+        "publisher": "MBDA",
+        "url": "https://www.mbda-systems.com/products/area-protection/aster-family",
+        "type": "manufacturer"
+      }
+    ],
+    "introductionYear": 2001,
+    "verification": {
+      "status": "verified",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": null
+    }
+  },
+  {
+    "slug": "igla",
+    "name": "9K38 Igla",
+    "aliases": [
+      "Igla",
+      "SA-18 Grouse",
+      "Igla-S",
+      "SA-24",
+      "9K38"
+    ],
+    "category": "surface-to-air-missiles",
+    "countries": [
+      "ru"
+    ],
+    "historicalOrigin": "Soviet Union",
+    "manufacturers": [
+      {
+        "id": "kbm",
+        "role": "developer"
+      }
+    ],
+    "classification": "Man-portable air-defence system (MANPADS), infrared homing",
+    "status": "in-service",
+    "description": "The 9K38 Igla ('needle') is a Soviet and Russian shoulder-fired, infrared-homing surface-to-air missile system.",
+    "historicalOverview": "Developed by the Kolomna design bureau as a successor to the Strela-2 and Strela-3, the Igla entered Soviet service in the early 1980s. It was widely exported, and the improved Igla-S followed in the 2000s.",
+    "variants": [
+      {
+        "name": "9K310 Igla-1",
+        "note": "Simplified initial version"
+      },
+      {
+        "name": "9K338 Igla-S",
+        "note": "Improved version"
+      }
+    ],
+    "related": [
+      "fim-92-stinger"
+    ],
+    "wikipedia": "9K38 Igla",
+    "wikidata": "Q147847",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "hq-9",
+    "name": "HQ-9",
+    "aliases": [
+      "Hongqi-9",
+      "HQ-9B",
+      "FD-2000"
+    ],
+    "category": "surface-to-air-missiles",
+    "countries": [
+      "cn"
+    ],
+    "classification": "Long-range surface-to-air missile system",
+    "status": "in-service",
+    "description": "The HQ-9 ('Red Banner 9') is a Chinese long-range surface-to-air missile system, used on land and, in naval form, aboard destroyers.",
+    "historicalOverview": "Developed in China from the 1980s and 1990s, the HQ-9 entered People's Liberation Army service around the turn of the 2000s. Improved HQ-9B versions followed, and it has been offered for export as the FD-2000. Developer attribution is not confirmed in the sources consulted.",
+    "variants": [
+      {
+        "name": "HQ-9B",
+        "note": null
+      },
+      {
+        "name": "HHQ-9",
+        "note": "Naval version"
+      },
+      {
+        "name": "FD-2000",
+        "note": "Export version"
+      }
+    ],
+    "related": [
+      "s-300"
+    ],
+    "wikipedia": "HQ-9",
+    "wikidata": "Q169261",
+    "refs": [],
+    "introductionYear": 1997,
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  }
+]

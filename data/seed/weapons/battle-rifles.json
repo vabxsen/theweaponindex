@@ -1,0 +1,500 @@
+[
+  {
+    "slug": "fn-fal",
+    "name": "FN FAL",
+    "aliases": [
+      "FAL",
+      "Fusil Automatique Léger",
+      "L1A1 SLR",
+      "1A SLR",
+      "C1"
+    ],
+    "category": "battle-rifles",
+    "countries": [
+      "be"
+    ],
+    "manufacturers": [
+      {
+        "id": "fn-herstal",
+        "role": "designer"
+      },
+      {
+        "id": "fn-herstal",
+        "role": "manufacturer"
+      },
+      {
+        "id": "ordnance-factory-board",
+        "role": "licensed-producer"
+      }
+    ],
+    "designers": [
+      "Dieudonné Saive",
+      "Ernest Vervier"
+    ],
+    "classification": "Battle rifle (gas-operated, tilting breechblock)",
+    "cartridge": "7.62×51mm NATO",
+    "introductionYear": 1953,
+    "status": "limited-service",
+    "description": "The FAL ('light automatic rifle') is a 7.62mm battle rifle that was adopted by so many countries during the Cold War that it became known as 'the right arm of the free world'.",
+    "historicalOverview": "Designed at FN by Dieudonné Saive and Ernest Vervier after the Second World War and finalised around the 7.62×51mm NATO cartridge, the FAL entered production in the early 1950s. Commonwealth nations adopted semi-automatic inch-pattern versions such as the British L1A1 SLR. India produced its own derivative, the 1A SLR, at the Rifle Factory Ishapore.",
+    "variants": [
+      {
+        "name": "L1A1 SLR",
+        "note": "Commonwealth inch-pattern rifle"
+      },
+      {
+        "name": "C1",
+        "note": "Canadian version"
+      },
+      {
+        "name": "FAL 50.63 / 50.64",
+        "note": "Paratrooper models"
+      },
+      {
+        "name": "1A SLR",
+        "note": "Indian derivative"
+      }
+    ],
+    "related": [
+      "hk-g3",
+      "m14",
+      "insas"
+    ],
+    "featured": false,
+    "wikipedia": "FN FAL",
+    "wikidata": "Q329844",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "hk-g3",
+    "name": "Heckler & Koch G3",
+    "aliases": [
+      "G3",
+      "G3A3",
+      "Gewehr 3",
+      "HK91"
+    ],
+    "category": "battle-rifles",
+    "countries": [
+      "de"
+    ],
+    "historicalOrigin": "West Germany (derived from Spain's CETME design)",
+    "manufacturers": [
+      {
+        "id": "heckler-koch",
+        "role": "designer"
+      },
+      {
+        "id": "heckler-koch",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Battle rifle (roller-delayed blowback)",
+    "cartridge": "7.62×51mm NATO",
+    "introductionYear": 1959,
+    "status": "limited-service",
+    "description": "The G3 is a 7.62mm battle rifle using a roller-delayed blowback action derived from the Spanish CETME rifle. It was West Germany's standard service rifle until the 1990s.",
+    "historicalOverview": "Heckler & Koch developed the G3 from the CETME design in the late 1950s, and the Bundeswehr adopted it in 1959. It was licence-produced in many countries and widely exported. The same roller-delayed principle was used in the MP5, the HK21 machine gun and the PSG1. The G36 replaced it in German service.",
+    "variants": [
+      {
+        "name": "G3A3",
+        "note": "Fixed stock"
+      },
+      {
+        "name": "G3A4",
+        "note": "Retractable stock"
+      },
+      {
+        "name": "G3SG/1",
+        "note": "Marksman version"
+      },
+      {
+        "name": "HK91",
+        "note": "Semi-automatic civilian version"
+      }
+    ],
+    "related": [
+      "fn-fal",
+      "hk-mp5",
+      "hk-psg1"
+    ],
+    "wikipedia": "Heckler & Koch G3",
+    "wikidata": "Q211791",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "m14",
+    "name": "M14 rifle",
+    "aliases": [
+      "M14",
+      "Rifle, 7.62 mm, M14",
+      "Mk 14 EBR",
+      "M21"
+    ],
+    "category": "battle-rifles",
+    "countries": [
+      "us"
+    ],
+    "manufacturers": [
+      {
+        "id": "springfield-armory-arsenal",
+        "role": "designer"
+      },
+      {
+        "id": "springfield-armory-arsenal",
+        "role": "manufacturer"
+      },
+      {
+        "id": "winchester",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Battle rifle (gas-operated, rotating bolt)",
+    "cartridge": "7.62×51mm NATO",
+    "introductionYear": 1959,
+    "status": "limited-service",
+    "description": "The M14 is a selective-fire 7.62mm rifle developed from the M1 Garand. It was briefly the standard US infantry rifle and later served as the basis for marksman and sniper rifles.",
+    "historicalOverview": "Developed at the Springfield Armory and adopted in 1959, the M14 was produced by Springfield Armory, Winchester and other contractors. The M16 replaced it as the standard rifle during the 1960s, but modified versions such as the M21 sniper rifle and the Mk 14 Enhanced Battle Rifle remained in service.",
+    "variants": [
+      {
+        "name": "M21",
+        "note": "Sniper rifle"
+      },
+      {
+        "name": "Mk 14 EBR",
+        "note": "Enhanced Battle Rifle"
+      },
+      {
+        "name": "M39 EMR",
+        "note": "US Marine Corps marksman rifle"
+      }
+    ],
+    "related": [
+      "springfield-m1a",
+      "fn-fal",
+      "m16"
+    ],
+    "wikipedia": "M14 rifle",
+    "wikidata": "Q15082",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "fn-scar-h",
+    "name": "FN SCAR-H",
+    "aliases": [
+      "SCAR-H",
+      "Mk 17",
+      "SCAR 17"
+    ],
+    "category": "battle-rifles",
+    "countries": [
+      "be",
+      "us"
+    ],
+    "manufacturers": [
+      {
+        "id": "fn-herstal",
+        "role": "designer"
+      },
+      {
+        "id": "fn-herstal",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Battle rifle (short-stroke gas piston)",
+    "cartridge": "7.62×51mm NATO",
+    "developmentPeriod": {
+      "start": 2004,
+      "end": null
+    },
+    "status": "in-service",
+    "description": "The SCAR-H is the 7.62mm version of FN's SCAR family, designated Mk 17 by US Special Operations Command.",
+    "historicalOverview": "Developed with the SCAR-L for USSOCOM's SCAR competition, the 7.62mm SCAR-H became the version USSOCOM chose to procure in quantity. It has also been adopted by other armed forces, and the SCAR family includes a designated marksman variant, the SSR (Mk 20).",
+    "variants": [
+      {
+        "name": "Mk 17",
+        "note": "USSOCOM designation"
+      },
+      {
+        "name": "Mk 20 SSR",
+        "note": "Sniper support rifle"
+      }
+    ],
+    "related": [
+      "fn-scar-l",
+      "hk417"
+    ],
+    "wikipedia": "FN SCAR",
+    "wikidata": "Q27671",
+    "refs": [],
+    "introductionYear": 2009,
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "hk417",
+    "name": "Heckler & Koch HK417",
+    "aliases": [
+      "HK417",
+      "G28",
+      "M110A1"
+    ],
+    "category": "battle-rifles",
+    "countries": [
+      "de"
+    ],
+    "manufacturers": [
+      {
+        "id": "heckler-koch",
+        "role": "designer"
+      },
+      {
+        "id": "heckler-koch",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Battle rifle / designated marksman rifle (short-stroke gas piston)",
+    "cartridge": "7.62×51mm NATO",
+    "status": "in-service",
+    "description": "The HK417 is the 7.62mm counterpart of the HK416. It is used as a battle rifle and, in accurised forms, as a designated marksman rifle.",
+    "historicalOverview": "Heckler & Koch introduced the HK417 in the mid-2000s. The Bundeswehr adopted a civilian-derived variant as the G28 designated marksman rifle, and a version based on the G28 was selected by the US Army as the M110A1 Compact Semi-Automatic Sniper System.",
+    "variants": [
+      {
+        "name": "G28",
+        "note": "Bundeswehr marksman rifle"
+      },
+      {
+        "name": "M110A1 CSASS",
+        "note": "US Army compact semi-automatic sniper system"
+      }
+    ],
+    "related": [
+      "hk416",
+      "fn-scar-h"
+    ],
+    "wikipedia": "Heckler & Koch HK417",
+    "wikidata": "Q1064917",
+    "refs": [],
+    "introductionYear": 2005,
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "springfield-m1a",
+    "name": "Springfield Armory M1A",
+    "aliases": [
+      "M1A",
+      "Springfield M1A"
+    ],
+    "category": "battle-rifles",
+    "countries": [
+      "us"
+    ],
+    "manufacturers": [
+      {
+        "id": "springfield-armory-inc",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Semi-automatic rifle (civilian M14 derivative)",
+    "cartridge": "7.62×51mm NATO / .308 Winchester",
+    "introductionYear": 1974,
+    "status": null,
+    "description": "The M1A is a semi-automatic civilian rifle based on the M14, produced by Springfield Armory, Inc. It is popular in competition and sporting use.",
+    "historicalOverview": "Springfield Armory, Inc., a private company unrelated to the former US government armory, introduced the M1A in the 1970s. The rifle reproduces the M14 design in semi-automatic form and has been offered in numerous configurations, including match-grade and short-barrelled models.",
+    "variants": [
+      {
+        "name": "M1A National Match",
+        "note": "Competition model"
+      },
+      {
+        "name": "M1A SOCOM 16",
+        "note": "Short-barrelled model"
+      }
+    ],
+    "related": [
+      "m14"
+    ],
+    "wikipedia": "Springfield Armory M1A",
+    "wikidata": "Q6713655",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "sig716",
+    "name": "SIG716",
+    "aliases": [
+      "SIG 716",
+      "SIG716i",
+      "SIG716 G2"
+    ],
+    "category": "battle-rifles",
+    "countries": [
+      "us"
+    ],
+    "manufacturers": [
+      {
+        "id": "sig-sauer",
+        "role": "designer"
+      },
+      {
+        "id": "sig-sauer",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Battle rifle (short-stroke gas piston)",
+    "cartridge": "7.62×51mm NATO",
+    "status": "in-service",
+    "description": "The SIG716 is a piston-operated 7.62mm rifle built on the AR-10 pattern by SIG Sauer.",
+    "historicalOverview": "SIG Sauer developed the SIG716 as a 7.62mm piston-driven rifle for military and law-enforcement users. In 2019 India contracted for the SIG716i to equip front-line Indian Army units alongside the INSAS and AK-203.",
+    "variants": [
+      {
+        "name": "SIG716i",
+        "note": "Indian Army version"
+      },
+      {
+        "name": "SIG716 G2",
+        "note": null
+      }
+    ],
+    "related": [
+      "insas",
+      "ak-203",
+      "sig-mcx"
+    ],
+    "wikipedia": "SIG Sauer SIG516",
+    "wikidata": "Q4048777",
+    "refs": [],
+    "introductionYear": 2010,
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "ar-10",
+    "name": "ArmaLite AR-10",
+    "aliases": [
+      "AR-10",
+      "AR10"
+    ],
+    "category": "battle-rifles",
+    "countries": [
+      "us"
+    ],
+    "manufacturers": [
+      {
+        "id": "armalite",
+        "role": "designer"
+      },
+      {
+        "id": "armalite",
+        "role": "manufacturer"
+      }
+    ],
+    "designers": [
+      "Eugene Stoner"
+    ],
+    "classification": "Battle rifle (gas-operated, direct impingement)",
+    "cartridge": "7.62×51mm NATO",
+    "developmentPeriod": {
+      "start": 1955,
+      "end": 1956
+    },
+    "status": null,
+    "description": "The AR-10 is Eugene Stoner's 7.62mm rifle design, which introduced the aluminium receivers, composite furniture and direct-impingement gas system later used in the AR-15 and M16.",
+    "historicalOverview": "Stoner developed the AR-10 at ArmaLite in the mid-1950s for US Army trials, which it lost to the rifle that became the M14. It was licence-produced in the Netherlands and adopted only in small numbers. Its scaled-down derivative, the AR-15, became the M16. The AR-10 pattern remains the basis for many modern 7.62mm rifles.",
+    "variants": [
+      {
+        "name": "AR-15",
+        "note": "Scaled-down 5.56mm derivative",
+        "linkedSlug": "m16"
+      }
+    ],
+    "related": [
+      "m16",
+      "hk417",
+      "sig716"
+    ],
+    "wikipedia": "ArmaLite AR-10",
+    "wikidata": "Q676863",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  }
+]

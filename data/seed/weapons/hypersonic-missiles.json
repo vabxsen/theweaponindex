@@ -1,0 +1,188 @@
+[
+  {
+    "slug": "zircon",
+    "name": "3M22 Zircon",
+    "aliases": [
+      "Zircon",
+      "Tsirkon",
+      "3M22",
+      "SS-N-33"
+    ],
+    "category": "hypersonic-missiles",
+    "secondaryCategories": [
+      "anti-ship-missiles",
+      "cruise-missiles"
+    ],
+    "countries": [
+      "ru"
+    ],
+    "manufacturers": [
+      {
+        "id": "npo-mashinostroyeniya",
+        "role": "developer"
+      }
+    ],
+    "classification": "Hypersonic anti-ship cruise missile (scramjet, ship- and submarine-launched)",
+    "status": null,
+    "description": "The 3M22 Zircon is a Russian ship- and submarine-launched cruise missile that Russia describes as hypersonic and scramjet-powered. Independent verification of its claimed performance is limited.",
+    "historicalOverview": "Developed by NPO Mashinostroyeniya, the Zircon was tested from 2015 onward. Russia announced in January 2023 that the frigate Admiral Gorshkov had deployed with the missile. Russian claims about its performance have not been independently confirmed.",
+    "variants": [],
+    "related": [
+      "p-800-oniks",
+      "kinzhal",
+      "avangard"
+    ],
+    "disputed": {
+      "performance": "Russian performance claims have not been independently verified."
+    },
+    "wikipedia": "3M22 Zircon",
+    "wikidata": "Q29413411",
+    "refs": [],
+    "introductionYear": 2023,
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "kinzhal",
+    "name": "Kh-47M2 Kinzhal",
+    "aliases": [
+      "Kinzhal",
+      "Kh-47M2",
+      "AS-24 Killjoy"
+    ],
+    "category": "hypersonic-missiles",
+    "secondaryCategories": [
+      "ballistic-missiles",
+      "air-to-surface-missiles"
+    ],
+    "countries": [
+      "ru"
+    ],
+    "classification": "Air-launched ballistic (aeroballistic) missile",
+    "status": null,
+    "description": "The Kh-47M2 Kinzhal ('dagger') is a Russian air-launched ballistic missile carried by modified MiG-31K interceptors. It is widely reported to be derived from the Iskander system's 9M723 missile.",
+    "historicalOverview": "Kinzhal was publicly announced by the Russian president in March 2018. Russia reported its first combat use in Ukraine in March 2022. Ukrainian forces reported intercepting Kinzhal missiles with Patriot systems from May 2023, which challenged claims that the missile was unstoppable. Developer attribution is not confirmed in the sources consulted.",
+    "variants": [],
+    "related": [
+      "iskander",
+      "zircon"
+    ],
+    "disputed": {
+      "performance": "Russian claims about the missile's invulnerability are contested by reported interceptions."
+    },
+    "wikipedia": "Kh-47M2 Kinzhal",
+    "wikidata": "Q50379192",
+    "refs": [],
+    "introductionYear": 2017,
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "df-17",
+    "name": "DF-17",
+    "aliases": [
+      "Dong Feng 17",
+      "DF-ZF",
+      "CSS-22"
+    ],
+    "category": "hypersonic-missiles",
+    "secondaryCategories": [
+      "ballistic-missiles"
+    ],
+    "countries": [
+      "cn"
+    ],
+    "classification": "Medium-range ballistic missile carrying a hypersonic glide vehicle (DF-ZF)",
+    "status": null,
+    "description": "The DF-17 is a Chinese road-mobile medium-range ballistic missile that carries the DF-ZF hypersonic glide vehicle rather than a conventional re-entry vehicle.",
+    "historicalOverview": "Flight tests of the glide vehicle were reported from 2014 onward, and the DF-17 was first displayed publicly at the October 2019 National Day parade in Beijing. Developer attribution is not confirmed in the sources consulted.",
+    "variants": [],
+    "related": [
+      "df-21",
+      "df-26",
+      "avangard"
+    ],
+    "wikipedia": "DF-17",
+    "wikidata": "Q69871079",
+    "refs": [
+      {
+        "title": "DF-17 — Missile Threat",
+        "publisher": "Center for Strategic and International Studies",
+        "url": "https://missilethreat.csis.org/missile/df-17/",
+        "type": "publication"
+      }
+    ],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country"
+      ],
+      "notes": null
+    }
+  },
+  {
+    "slug": "avangard",
+    "name": "Avangard",
+    "aliases": [
+      "Avangard HGV",
+      "Yu-71",
+      "Objekt 4202"
+    ],
+    "category": "hypersonic-missiles",
+    "countries": [
+      "ru"
+    ],
+    "manufacturers": [
+      {
+        "id": "npo-mashinostroyeniya",
+        "role": "developer"
+      }
+    ],
+    "classification": "Hypersonic glide vehicle (ICBM-launched)",
+    "status": "in-service",
+    "description": "Avangard is a Russian hypersonic glide vehicle launched by an intercontinental ballistic missile. It is designed to manoeuvre in the atmosphere instead of following a purely ballistic path.",
+    "historicalOverview": "Developed by NPO Mashinostroyeniya over several decades, Avangard was announced publicly in 2018. Russia's Ministry of Defence stated that the first unit was placed on combat duty in December 2019, mounted on modified UR-100N UTTKh missiles. Its claimed performance has not been independently verified.",
+    "variants": [],
+    "related": [
+      "zircon",
+      "df-17"
+    ],
+    "disputed": {
+      "performance": "Claimed performance figures have not been independently verified.",
+      "manufacturer": "Attribution differs between sources: NPO Mashinostroyeniya is widely reported as the developer, while Wikidata and the Wikipedia infobox list the Votkinsk Machine Building Plant as manufacturer.",
+      "status": "Service entry is based on the Russian Ministry of Defence statement of December 2019."
+    },
+    "wikipedia": "Avangard (hypersonic glide vehicle)",
+    "wikidata": "Q55604542",
+    "refs": [],
+    "introductionYear": 2019,
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country"
+      ],
+      "notes": "manufacturer differs from Wikidata (Wikidata: Votkinsk Machine Building Plant); no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  }
+]

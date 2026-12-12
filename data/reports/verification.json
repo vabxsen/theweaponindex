@@ -1,0 +1,3642 @@
+{
+  "generatedAt": "2026-12-12T07:12:10.311Z",
+  "summary": {
+    "verified": 36,
+    "partial": 121,
+    "needsVerification": 0
+  },
+  "suggestions": [
+    "exocet: Wikidata service entry 1973",
+    "kornet: Wikidata service entry 1994",
+    "nag: Wikidata service entry 2015",
+    "agni-missile-family: Wikidata service entry 1999",
+    "agni-i: Wikidata service entry 2002",
+    "agni-ii: Wikidata service entry 1999",
+    "agni-iii: Wikidata service entry 2012",
+    "agni-v: Wikidata service entry 2012",
+    "ar-10: Wikidata service entry 1960",
+    "kh-101: Wikidata service entry 2013",
+    "beretta-92fs: Wikidata service entry 1980",
+    "fn-minimi: Wikidata service entry 1975",
+    "mg3: Wikidata service entry 1960",
+    "ai-arctic-warfare: Wikidata service entry 1982",
+    "sako-trg: Wikidata service entry 2000",
+    "k-15-sagarika: Wikidata service entry 2010",
+    "bulava: Wikidata service entry 2013",
+    "jl-2: Wikidata service entry 2011",
+    "igla: Wikidata service entry 1981"
+  ],
+  "rows": [
+    {
+      "slug": "aim-9-sidewinder",
+      "qid": "Q235396",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "United States"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Raytheon, RTX"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1956 · record 1956"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "aim-120-amraam",
+      "qid": "Q293743",
+      "status": "verified",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "United States"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Raytheon"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1991 · record 1991"
+        }
+      ],
+      "independentRefs": 1
+    },
+    {
+      "slug": "meteor",
+      "qid": "Q1147665",
+      "status": "verified",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "France, United Kingdom, Italy, Germany, Spain, Sweden"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: MBDA"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 2016 · record 2016"
+        }
+      ],
+      "independentRefs": 1
+    },
+    {
+      "slug": "r-73",
+      "qid": "Q752536",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Soviet Union"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Vympel"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1982 · record 1982"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "r-77",
+      "qid": "Q828225",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Russia"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Vympel"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1994 · record 1994"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "mica",
+      "qid": "Q585436",
+      "status": "verified",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "France"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: MBDA"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1996 · record 1996"
+        }
+      ],
+      "independentRefs": 1
+    },
+    {
+      "slug": "astra",
+      "qid": "Q1137096",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "India"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Bharat Dynamics Limited"
+        },
+        {
+          "field": "year",
+          "result": "no-data",
+          "detail": "no comparable year"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "python-5",
+      "qid": "Q15728",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Israel"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Rafael Advanced Defense Systems"
+        },
+        {
+          "field": "year",
+          "result": "no-data",
+          "detail": "no comparable year"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "pl-15",
+      "qid": "Q60752665",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "People's Republic of China"
+        },
+        {
+          "field": "manufacturer",
+          "result": "no-data",
+          "detail": "record has no manufacturer"
+        },
+        {
+          "field": "year",
+          "result": "no-data",
+          "detail": "no comparable year"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "iris-t",
+      "qid": "Q432650",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Germany, Italy, Sweden, Greece"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Diehl Defence"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 2005 · record 2005"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "agm-114-hellfire",
+      "qid": "Q271930",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "United States"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Lockheed Martin"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1984 · record 1984"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "agm-65-maverick",
+      "qid": "Q292553",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "United States"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Hughes Aircraft Company, Raytheon"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1972 · record 1972"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "brimstone",
+      "qid": "Q917305",
+      "status": "verified",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "United Kingdom"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: MBDA"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 2005 · record 2005"
+        }
+      ],
+      "independentRefs": 1
+    },
+    {
+      "slug": "agm-88-harm",
+      "qid": "Q292601",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "United States"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Raytheon"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1985 · record 1985"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "harpoon",
+      "qid": "Q331436",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "United States"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Boeing Defense, Space & Security, McDonnell Douglas"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1977 · record 1977"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "exocet",
+      "qid": "Q150570",
+      "status": "verified",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "France"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Aérospatiale, MBDA"
+        },
+        {
+          "field": "year",
+          "result": "no-data",
+          "detail": "record has no introduction year; Wikidata P729 1973"
+        }
+      ],
+      "independentRefs": 1
+    },
+    {
+      "slug": "p-800-oniks",
+      "qid": "Q1475405",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Russia"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: NPO Mashinostroyeniya"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 2002 · record 2002"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "naval-strike-missile",
+      "qid": "Q282470",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Norway"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Kongsberg Defence & Aerospace, Raytheon Missiles & Defense"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 2012 · record 2012"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "rbs-15",
+      "qid": "Q913591",
+      "status": "verified",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Sweden"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Saab Dynamics"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1985 · record 1985"
+        }
+      ],
+      "independentRefs": 1
+    },
+    {
+      "slug": "fgm-148-javelin",
+      "qid": "Q634188",
+      "status": "verified",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "United States"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Raytheon, Lockheed Martin"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1996 · record 1996"
+        }
+      ],
+      "independentRefs": 1
+    },
+    {
+      "slug": "spike",
+      "qid": "Q1063142",
+      "status": "verified",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Israel"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Rafael Advanced Defense Systems"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1997 · record 1997"
+        }
+      ],
+      "independentRefs": 1
+    },
+    {
+      "slug": "milan",
+      "qid": "Q1463375",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "France, West Germany"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Aérospatiale, DASA"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1972 · record 1972"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "kornet",
+      "qid": "Q59200",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Russia"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: KBP Instrument Design Bureau, Degtyarev plant"
+        },
+        {
+          "field": "year",
+          "result": "no-data",
+          "detail": "record has no introduction year; Wikidata P729 1994"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "bgm-71-tow",
+      "qid": "Q747313",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "United States"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Raytheon"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1970 · record 1970"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "nlaw",
+      "qid": "Q3112988",
+      "status": "verified",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Sweden, United Kingdom"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Thales Air Defence"
+        },
+        {
+          "field": "year",
+          "result": "mismatch",
+          "detail": "P729 2007 · record 2009"
+        }
+      ],
+      "independentRefs": 1
+    },
+    {
+      "slug": "nag",
+      "qid": "Q2497073",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "India"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Bharat Dynamics Limited"
+        },
+        {
+          "field": "year",
+          "result": "no-data",
+          "detail": "record has no introduction year; Wikidata P729 2015"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "malyutka",
+      "qid": "Q277443",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Soviet Union"
+        },
+        {
+          "field": "manufacturer",
+          "result": "mismatch",
+          "detail": "Wikidata: Soviet Union, Degtyarev plant"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1963 · record 1963"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "ak-47",
+      "qid": "Q37116",
+      "status": "verified",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Soviet Union"
+        },
+        {
+          "field": "manufacturer",
+          "result": "no-data",
+          "detail": "Wikidata has no P176"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1949 · record 1949"
+        }
+      ],
+      "independentRefs": 1
+    },
+    {
+      "slug": "akm",
+      "qid": "Q432662",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Soviet Union"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Tula Arms Plant, Kalashnikov Concern"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1959 · record 1959"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "ak-74",
+      "qid": "Q156229",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Soviet Union"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Kalashnikov Concern"
+        },
+        {
+          "field": "year",
+          "result": "mismatch",
+          "detail": "P729 1978 · record 1974"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "ak-12",
+      "qid": "Q1902575",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Russia"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Kalashnikov Concern, Izhmash"
+        },
+        {
+          "field": "year",
+          "result": "mismatch",
+          "detail": "P729 2015 · record 2018"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "m16",
+      "qid": "Q170318",
+      "status": "verified",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "United States"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Colt's Manufacturing Company, SNT Motiv, FN Herstal, Bushmaster Firearms International, H & R Firearms"
+        },
+        {
+          "field": "year",
+          "result": "mismatch",
+          "detail": "P729 1962 · record 1964"
+        }
+      ],
+      "independentRefs": 1
+    },
+    {
+      "slug": "m4-carbine",
+      "qid": "Q214688",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "United States"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Colt's Manufacturing Company, Lewis Machine & Tool Company, Bushmaster Firearms International, U.S. Ordnance, Remington Arms, SME Ordnance, FN Herstal"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1994 · record 1994"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "fn-f2000",
+      "qid": "Q498361",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Belgium"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: FN Herstal"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P571 2001 · record 2001 / dev —"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "fn-scar-l",
+      "qid": "Q27671",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Belgium, United States"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: FN Herstal"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 2009 · record 2009"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "steyr-aug",
+      "qid": "Q221711",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Austria"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Steyr Arms"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1978 · record 1977"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "famas",
+      "qid": "Q219757",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "France"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: KNDS France"
+        },
+        {
+          "field": "year",
+          "result": "mismatch",
+          "detail": "P729 1981 · record 1978"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "tavor-tar-21",
+      "qid": "Q458763",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Israel"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Israel Weapon Industries"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 2001 · record 2001"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "qbz-95",
+      "qid": "Q290942",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "People's Republic of China"
+        },
+        {
+          "field": "manufacturer",
+          "result": "no-data",
+          "detail": "record has no manufacturer"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1997 · record 1997"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "insas",
+      "qid": "Q1356080",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "India"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Ordnance Factory Board (OFB)"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1998 · record 1998"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "sig-mcx",
+      "qid": "Q24894226",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "United States"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: SIG Sauer"
+        },
+        {
+          "field": "year",
+          "result": "no-data",
+          "detail": "no comparable year"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "hk416",
+      "qid": "Q741107",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Germany"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Heckler & Koch"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 2005 · record 2005"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "hk-g36",
+      "qid": "Q172295",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Germany"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Heckler & Koch"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1997 · record 1997"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "imi-galil",
+      "qid": "Q276093",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Israel"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: IMI Systems"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1972 · record 1972"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "sa80",
+      "qid": "Q749038",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "United Kingdom"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: BAE Systems"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1985 · record 1985"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "stg-44",
+      "qid": "Q151877",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Nazi Germany"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: C. G. Haenel, Steyr-Daimler-Puch, Sauer & Sohn"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1942 · record 1943"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "howa-type-89",
+      "qid": "Q241837",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Japan"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Howa Machinery"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1989 · record 1989"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "daewoo-k2",
+      "qid": "Q486020",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "South Korea"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: SNT Motiv, Daewoo"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1985 · record 1985"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "ak-203",
+      "qid": "Q109236235",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Russia"
+        },
+        {
+          "field": "manufacturer",
+          "result": "no-data",
+          "detail": "Wikidata has no P176"
+        },
+        {
+          "field": "year",
+          "result": "no-data",
+          "detail": "no comparable year"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "agni-missile-family",
+      "qid": "Q142645",
+      "status": "verified",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "India"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Bharat Dynamics Limited"
+        },
+        {
+          "field": "year",
+          "result": "no-data",
+          "detail": "record has no introduction year; Wikidata P729 1999"
+        }
+      ],
+      "independentRefs": 1
+    },
+    {
+      "slug": "agni-i",
+      "qid": "Q3520540",
+      "status": "verified",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "India"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Bharat Dynamics Limited"
+        },
+        {
+          "field": "year",
+          "result": "no-data",
+          "detail": "record has no introduction year; Wikidata P729 2002"
+        }
+      ],
+      "independentRefs": 1
+    },
+    {
+      "slug": "agni-ii",
+      "qid": "Q2067918",
+      "status": "verified",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "India"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Defence Research and Development Organisation"
+        },
+        {
+          "field": "year",
+          "result": "no-data",
+          "detail": "record has no introduction year; Wikidata P729 1999"
+        }
+      ],
+      "independentRefs": 1
+    },
+    {
+      "slug": "agni-iii",
+      "qid": "Q11540244",
+      "status": "verified",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "India"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Defence Research and Development Organisation"
+        },
+        {
+          "field": "year",
+          "result": "no-data",
+          "detail": "record has no introduction year; Wikidata P729 2012"
+        }
+      ],
+      "independentRefs": 1
+    },
+    {
+      "slug": "agni-iv",
+      "qid": "Q3523231",
+      "status": "verified",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "India"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Bharat Dynamics Limited"
+        },
+        {
+          "field": "year",
+          "result": "no-data",
+          "detail": "no comparable year"
+        }
+      ],
+      "independentRefs": 1
+    },
+    {
+      "slug": "agni-v",
+      "qid": "Q1046130",
+      "status": "verified",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "India"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Bharat Dynamics Limited"
+        },
+        {
+          "field": "year",
+          "result": "no-data",
+          "detail": "record has no introduction year; Wikidata P729 2012"
+        }
+      ],
+      "independentRefs": 1
+    },
+    {
+      "slug": "prithvi",
+      "qid": "Q1194780",
+      "status": "verified",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "India"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Defence Research and Development Organisation"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1994 · record 1994"
+        }
+      ],
+      "independentRefs": 1
+    },
+    {
+      "slug": "iskander",
+      "qid": "Q483042",
+      "status": "verified",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Russia"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Votkinsk Machine Building Plant"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 2006 · record 2006"
+        }
+      ],
+      "independentRefs": 1
+    },
+    {
+      "slug": "trident-ii",
+      "qid": "Q484374",
+      "status": "verified",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "United States"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Lockheed Martin"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1990 · record 1990"
+        }
+      ],
+      "independentRefs": 2
+    },
+    {
+      "slug": "minuteman-iii",
+      "qid": "Q4044343",
+      "status": "verified",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "United States"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Boeing"
+        },
+        {
+          "field": "year",
+          "result": "no-data",
+          "detail": "no comparable year"
+        }
+      ],
+      "independentRefs": 2
+    },
+    {
+      "slug": "df-21",
+      "qid": "Q425558",
+      "status": "verified",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "People's Republic of China"
+        },
+        {
+          "field": "manufacturer",
+          "result": "no-data",
+          "detail": "Wikidata has no P176"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1991 · record 1991"
+        }
+      ],
+      "independentRefs": 1
+    },
+    {
+      "slug": "df-26",
+      "qid": "Q20900616",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "People's Republic of China"
+        },
+        {
+          "field": "manufacturer",
+          "result": "no-data",
+          "detail": "record has no manufacturer"
+        },
+        {
+          "field": "year",
+          "result": "no-data",
+          "detail": "no comparable year"
+        }
+      ],
+      "independentRefs": 1
+    },
+    {
+      "slug": "shaurya",
+      "qid": "Q7491058",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "India"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Defence Research and Development Organisation"
+        },
+        {
+          "field": "year",
+          "result": "no-data",
+          "detail": "no comparable year"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "r-17-elbrus",
+      "qid": "Q1968094",
+      "status": "verified",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Soviet Union"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Makeyev Rocket Design Bureau"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1964 · record 1964"
+        }
+      ],
+      "independentRefs": 1
+    },
+    {
+      "slug": "v-2",
+      "qid": "Q174640",
+      "status": "verified",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Germany"
+        },
+        {
+          "field": "manufacturer",
+          "result": "no-data",
+          "detail": "record has no manufacturer"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1944 · record 1944"
+        }
+      ],
+      "independentRefs": 1
+    },
+    {
+      "slug": "fn-fal",
+      "qid": "Q329844",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Belgium"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: FN Herstal, Steyr-Daimler-Puch"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1954 · record 1953"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "hk-g3",
+      "qid": "Q211791",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Germany"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Heckler & Koch"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1959 · record 1959"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "m14",
+      "qid": "Q15082",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "United States"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Springfield Armory"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1959 · record 1959"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "fn-scar-h",
+      "qid": "Q27671",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Belgium, United States"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: FN Herstal"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 2009 · record 2009"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "hk417",
+      "qid": "Q1064917",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Germany"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Heckler & Koch"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 2005 · record 2005"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "springfield-m1a",
+      "qid": "Q6713655",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "United States"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Springfield Armory"
+        },
+        {
+          "field": "year",
+          "result": "no-data",
+          "detail": "no comparable year"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "sig716",
+      "qid": "Q4048777",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Switzerland, United States"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: SIG Sauer"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 2010 · record 2010"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "ar-10",
+      "qid": "Q676863",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "United States"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: ArmaLite"
+        },
+        {
+          "field": "year",
+          "result": "no-data",
+          "detail": "record has no introduction year; Wikidata P729 1960"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "brahmos",
+      "qid": "Q856699",
+      "status": "verified",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "India, Russia"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: BrahMos Aerospace Private Limited"
+        },
+        {
+          "field": "year",
+          "result": "no-data",
+          "detail": "no comparable year"
+        }
+      ],
+      "independentRefs": 2
+    },
+    {
+      "slug": "tomahawk",
+      "qid": "Q150115",
+      "status": "verified",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "United States"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: General Dynamics, Raytheon, McDonnell Douglas"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1983 · record 1983"
+        }
+      ],
+      "independentRefs": 1
+    },
+    {
+      "slug": "kalibr",
+      "qid": "Q1333260",
+      "status": "verified",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Russia"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: NPO Novator"
+        },
+        {
+          "field": "year",
+          "result": "no-data",
+          "detail": "no comparable year"
+        }
+      ],
+      "independentRefs": 1
+    },
+    {
+      "slug": "storm-shadow-scalp",
+      "qid": "Q1200222",
+      "status": "verified",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "France, United Kingdom"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: MBDA"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 2002 · record 2002"
+        }
+      ],
+      "independentRefs": 1
+    },
+    {
+      "slug": "jassm",
+      "qid": "Q292456",
+      "status": "verified",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "United States"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Lockheed Martin"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 2009 · record 2009"
+        }
+      ],
+      "independentRefs": 1
+    },
+    {
+      "slug": "nirbhay",
+      "qid": "Q3348056",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "India"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Defence Research and Development Organisation"
+        },
+        {
+          "field": "year",
+          "result": "no-data",
+          "detail": "no comparable year"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "kh-101",
+      "qid": "Q3562874",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Russia"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: MKB Raduga"
+        },
+        {
+          "field": "year",
+          "result": "no-data",
+          "detail": "record has no introduction year; Wikidata P729 2013"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "taurus-kepd-350",
+      "qid": "Q1063607",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Sweden, Germany"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Saab Dynamics, MBDA"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 2005 · record 2005"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "glock-17",
+      "qid": "Q172172",
+      "status": "verified",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Austria"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Glock Ges.m.b.H."
+        },
+        {
+          "field": "year",
+          "result": "mismatch",
+          "detail": "P729 1980 · record 1982"
+        }
+      ],
+      "independentRefs": 1
+    },
+    {
+      "slug": "glock-19",
+      "qid": "Q740503",
+      "status": "verified",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Austria"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Glock Ges.m.b.H."
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P571 1988 · record 1988 / dev —"
+        }
+      ],
+      "independentRefs": 1
+    },
+    {
+      "slug": "beretta-92fs",
+      "qid": "Q211333",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Italy"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Beretta"
+        },
+        {
+          "field": "year",
+          "result": "no-data",
+          "detail": "record has no introduction year; Wikidata P729 1980"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "sig-sauer-p226",
+      "qid": "Q866367",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Switzerland, Germany"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: SIG Sauer"
+        },
+        {
+          "field": "year",
+          "result": "inconclusive",
+          "detail": "P571 1981 · record 1984 / dev —"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "sig-sauer-p320",
+      "qid": "Q20892682",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "United States"
+        },
+        {
+          "field": "manufacturer",
+          "result": "no-data",
+          "detail": "Wikidata has no P176"
+        },
+        {
+          "field": "year",
+          "result": "no-data",
+          "detail": "no comparable year"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "colt-m1911",
+      "qid": "Q201419",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "United States"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Colt's Manufacturing Company"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1911 · record 1911"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "fn-five-seven",
+      "qid": "Q861158",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Belgium"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: FN Herstal"
+        },
+        {
+          "field": "year",
+          "result": "mismatch",
+          "detail": "P729 2000 · record 1998"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "cz-75",
+      "qid": "Q588894",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Czech Republic, Czechoslovakia"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Česká zbrojovka Uherský Brod"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1976 · record 1975"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "desert-eagle",
+      "qid": "Q217278",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Israel, United States"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Magnum Research, Israel Weapon Industries"
+        },
+        {
+          "field": "year",
+          "result": "no-data",
+          "detail": "no comparable year"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "walther-p99",
+      "qid": "Q577173",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Germany"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Carl Walther GmbH"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1996 · record 1997"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "browning-hi-power",
+      "qid": "Q248874",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Belgium"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: FN Herstal, John Inglis Company"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1935 · record 1935"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "hk-usp",
+      "qid": "Q209709",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Germany"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Heckler & Koch"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1993 · record 1993"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "makarov-pm",
+      "qid": "Q513478",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Soviet Union"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Izhevsk Mechanical Plant"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1951 · record 1951"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "tokarev-tt-33",
+      "qid": "Q494249",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Soviet Union"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Tula Arms Plant, Kalashnikov Concern, China North Industries Group Corporation Limited"
+        },
+        {
+          "field": "year",
+          "result": "mismatch",
+          "detail": "P729 1930 · record 1933"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "luger-p08",
+      "qid": "Q154199",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "German Empire"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: German Arms and Ammunition Factory, Waffenfabrik Bern, Krieghoff, Mauser, Spandau Arsenal, Simson, Vickers, Royal Prussian Rifle Factory Erfurt, Colt's Manufacturing Company"
+        },
+        {
+          "field": "year",
+          "result": "mismatch",
+          "detail": "P729 1898 · record 1908"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "zircon",
+      "qid": "Q29413411",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Russia"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: NPO Mashinostroyeniya"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 2023 · record 2023"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "kinzhal",
+      "qid": "Q50379192",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Russia"
+        },
+        {
+          "field": "manufacturer",
+          "result": "no-data",
+          "detail": "record has no manufacturer"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 2017 · record 2017"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "df-17",
+      "qid": "Q69871079",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "People's Republic of China"
+        },
+        {
+          "field": "manufacturer",
+          "result": "no-data",
+          "detail": "Wikidata has no P176"
+        },
+        {
+          "field": "year",
+          "result": "no-data",
+          "detail": "no comparable year"
+        }
+      ],
+      "independentRefs": 1
+    },
+    {
+      "slug": "avangard",
+      "qid": "Q55604542",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Russia"
+        },
+        {
+          "field": "manufacturer",
+          "result": "mismatch",
+          "detail": "Wikidata: Votkinsk Machine Building Plant"
+        },
+        {
+          "field": "year",
+          "result": "no-data",
+          "detail": "no comparable year"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "fn-minimi",
+      "qid": "Q844707",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Belgium"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: FN Herstal"
+        },
+        {
+          "field": "year",
+          "result": "no-data",
+          "detail": "record has no introduction year; Wikidata P729 1975"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "fn-mag",
+      "qid": "Q842066",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Belgium"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: FN Herstal"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1958 · record 1958"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "pk-machine-gun",
+      "qid": "Q159495",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Soviet Union"
+        },
+        {
+          "field": "manufacturer",
+          "result": "no-data",
+          "detail": "record has no manufacturer"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1961 · record 1961"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "rpk",
+      "qid": "Q741087",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Soviet Union"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Vyatskiye Polyany Machine-Building Plant"
+        },
+        {
+          "field": "year",
+          "result": "mismatch",
+          "detail": "P729 1959 · record 1961"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "m2-browning",
+      "qid": "Q218932",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "United States"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: General Dynamics, U.S. Ordnance, FN Herstal"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1933 · record 1933"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "mg3",
+      "qid": "Q842031",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "West Germany, Germany"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Rheinmetall AG, Beretta"
+        },
+        {
+          "field": "year",
+          "result": "no-data",
+          "detail": "record has no introduction year; Wikidata P729 1960"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "nsv",
+      "qid": "Q429727",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Soviet Union"
+        },
+        {
+          "field": "manufacturer",
+          "result": "no-data",
+          "detail": "Wikidata has no P176"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1971 · record 1971"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "mg-42",
+      "qid": "Q153596",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Nazi Germany"
+        },
+        {
+          "field": "manufacturer",
+          "result": "no-data",
+          "detail": "Wikidata has no P176"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1942 · record 1942"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "m60",
+      "qid": "Q494361",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "United States"
+        },
+        {
+          "field": "manufacturer",
+          "result": "no-data",
+          "detail": "record has no manufacturer"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1957 · record 1957"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "bren",
+      "qid": "Q482428",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Czechoslovakia"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Royal Small Arms Factory, John Inglis and Company"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1938 · record 1938"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "dshk",
+      "qid": "Q477863",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Soviet Union"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Tula Arms Plant"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1938 · record 1938"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "negev",
+      "qid": "Q1078239",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Israel"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Israel Weapon Industries"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1997 · record 1997"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "remington-870",
+      "qid": "Q171908",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "United States"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Remington Arms"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1951 · record 1950"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "mossberg-500",
+      "qid": "Q1949466",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "United States"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: O.F. Mossberg & Sons"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1961 · record 1960"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "benelli-m4",
+      "qid": "Q1076688",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Italy"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Benelli Armi"
+        },
+        {
+          "field": "year",
+          "result": "no-data",
+          "detail": "no comparable year"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "franchi-spas-12",
+      "qid": "Q634756",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Italy"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Franchi"
+        },
+        {
+          "field": "year",
+          "result": "mismatch",
+          "detail": "P729 1982 · record 1979"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "aa-12",
+      "qid": "Q753977",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "United States"
+        },
+        {
+          "field": "manufacturer",
+          "result": "no-data",
+          "detail": "Wikidata has no P176"
+        },
+        {
+          "field": "year",
+          "result": "no-data",
+          "detail": "no comparable year"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "saiga-12",
+      "qid": "Q1278439",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Russia"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Kalashnikov Concern"
+        },
+        {
+          "field": "year",
+          "result": "no-data",
+          "detail": "no comparable year"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "winchester-1897",
+      "qid": "Q1085180",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "United States"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Winchester Repeating Arms Company"
+        },
+        {
+          "field": "year",
+          "result": "no-data",
+          "detail": "no comparable year"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "barrett-m82",
+      "qid": "Q505226",
+      "status": "verified",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "United States"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Barrett Firearms Manufacturing"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1989 · record 1989"
+        }
+      ],
+      "independentRefs": 1
+    },
+    {
+      "slug": "ai-arctic-warfare",
+      "qid": "Q638202",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "United Kingdom"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Accuracy International"
+        },
+        {
+          "field": "year",
+          "result": "no-data",
+          "detail": "record has no introduction year; Wikidata P729 1982"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "svd-dragunov",
+      "qid": "Q159509",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Soviet Union"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Kalashnikov Concern"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1963 · record 1963"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "remington-m24",
+      "qid": "Q1054077",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "United States"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Remington Arms"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1988 · record 1988"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "cheytac-m200",
+      "qid": "Q1071406",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "United States"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: CheyTac USA"
+        },
+        {
+          "field": "year",
+          "result": "no-data",
+          "detail": "no comparable year"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "mcmillan-tac-50",
+      "qid": "Q660141",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "United States"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: McMillan Firearms Manufacturing"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 2000 · record 2000"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "hk-psg1",
+      "qid": "Q309370",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Germany"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Heckler & Koch"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1972 · record 1972"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "barrett-mrad",
+      "qid": "Q4863436",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "United States"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Barrett Firearms Manufacturing"
+        },
+        {
+          "field": "year",
+          "result": "no-data",
+          "detail": "no comparable year"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "sako-trg",
+      "qid": "Q167911",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Finland"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: SAKO"
+        },
+        {
+          "field": "year",
+          "result": "no-data",
+          "detail": "record has no introduction year; Wikidata P729 2000"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "steyr-ssg-69",
+      "qid": "Q876160",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Austria"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Steyr Arms"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1969 · record 1969"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "vidhwansak",
+      "qid": "Q3532111",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "India"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Ordnance Factory Tiruchirappalli"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 2007 · record 2007"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "hk-mp5",
+      "qid": "Q155901",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Germany"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Heckler & Koch"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1966 · record 1966"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "uzi",
+      "qid": "Q155644",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Israel"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: IMI Systems, FN Herstal, China North Industries Group Corporation Limited, Q2826721"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1954 · record 1954"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "fn-p90",
+      "qid": "Q318588",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Belgium"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: FN Herstal"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1991 · record 1990"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "hk-ump",
+      "qid": "Q461510",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Germany"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Heckler & Koch"
+        },
+        {
+          "field": "year",
+          "result": "no-data",
+          "detail": "no comparable year"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "mac-10",
+      "qid": "Q864465",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "United States"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Military Armament Corporation"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1970 · record 1970"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "sterling-smg",
+      "qid": "Q1473976",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "United Kingdom"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Sterling Armaments Company"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1953 · record 1953"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "pp-19-bizon",
+      "qid": "Q1323550",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Russia"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Kalashnikov Concern"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1996 · record 1996"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "hk-mp7",
+      "qid": "Q815469",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Germany"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Heckler & Koch"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 2001 · record 2001"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "skorpion-vz-61",
+      "qid": "Q835135",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Czechoslovakia, Socialist Federal Republic of Yugoslavia"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Česká zbrojovka Uherský Brod"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1961 · record 1961"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "thompson-submachine-gun",
+      "qid": "Q269593",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "United States"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Auto-Ordnance Company"
+        },
+        {
+          "field": "year",
+          "result": "mismatch",
+          "detail": "P729 1938 · record 1921"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "mp40",
+      "qid": "Q151044",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Nazi Germany"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Erma Werke, Steyr Arms, C. G. Haenel"
+        },
+        {
+          "field": "year",
+          "result": "mismatch",
+          "detail": "P729 1938 · record 1940"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "ppsh-41",
+      "qid": "Q153932",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Soviet Union"
+        },
+        {
+          "field": "manufacturer",
+          "result": "no-data",
+          "detail": "Wikidata has no P176"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1941 · record 1941"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "sten",
+      "qid": "Q211782",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "United Kingdom"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Royal Small Arms Factory"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1941 · record 1941"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "k-4",
+      "qid": "Q6322610",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "India"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Defence Research and Development Organisation"
+        },
+        {
+          "field": "year",
+          "result": "no-data",
+          "detail": "no comparable year"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "k-15-sagarika",
+      "qid": "Q932044",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "India"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Defence Research and Development Organisation"
+        },
+        {
+          "field": "year",
+          "result": "no-data",
+          "detail": "record has no introduction year; Wikidata P729 2010"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "bulava",
+      "qid": "Q587835",
+      "status": "verified",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Russia"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Votkinsk Machine Building Plant"
+        },
+        {
+          "field": "year",
+          "result": "no-data",
+          "detail": "record has no introduction year; Wikidata P729 2013"
+        }
+      ],
+      "independentRefs": 1
+    },
+    {
+      "slug": "m51",
+      "qid": "Q1204239",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "France"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: EADS Astrium Space Transportation"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 2010 · record 2010"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "jl-2",
+      "qid": "Q1209066",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "People's Republic of China"
+        },
+        {
+          "field": "manufacturer",
+          "result": "no-data",
+          "detail": "record has no manufacturer"
+        },
+        {
+          "field": "year",
+          "result": "no-data",
+          "detail": "record has no introduction year; Wikidata P729 2011"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "akash",
+      "qid": "Q2652759",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "India"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Bharat Dynamics Limited, Bharat Electronics"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 2009 · record 2009"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "s-300",
+      "qid": "Q48446",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Soviet Union, Russia"
+        },
+        {
+          "field": "manufacturer",
+          "result": "mismatch",
+          "detail": "Wikidata: Kalinin Machine-Building Plant, Aviatek"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1978 · record 1978"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "s-400",
+      "qid": "Q861006",
+      "status": "verified",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Soviet Union, Russia"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Almaz-Antey"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 2007 · record 2007"
+        }
+      ],
+      "independentRefs": 1
+    },
+    {
+      "slug": "patriot",
+      "qid": "Q339025",
+      "status": "verified",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "United States"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Raytheon"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1981 · record 1981"
+        }
+      ],
+      "independentRefs": 2
+    },
+    {
+      "slug": "nasams",
+      "qid": "Q2590112",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Norway, United States"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Kongsberg Defence & Aerospace, Raytheon Missiles & Defense"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1998 · record 1998"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "fim-92-stinger",
+      "qid": "Q223697",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "United States"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: General Dynamics, Raytheon"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1981 · record 1981"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "barak-8",
+      "qid": "Q16695097",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "India, Israel"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: Rafael Advanced Defense Systems"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 2015 · record 2015"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "aster-30",
+      "qid": "Q747354",
+      "status": "verified",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "France, Italy"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: MBDA, Eurosam"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 2001 · record 2001"
+        }
+      ],
+      "independentRefs": 1
+    },
+    {
+      "slug": "igla",
+      "qid": "Q147847",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "Soviet Union"
+        },
+        {
+          "field": "manufacturer",
+          "result": "match",
+          "detail": "Wikidata: KBM"
+        },
+        {
+          "field": "year",
+          "result": "no-data",
+          "detail": "record has no introduction year; Wikidata P729 1981"
+        }
+      ],
+      "independentRefs": 0
+    },
+    {
+      "slug": "hq-9",
+      "qid": "Q169261",
+      "status": "partial",
+      "fields": [
+        {
+          "field": "country",
+          "result": "match",
+          "detail": "People's Republic of China"
+        },
+        {
+          "field": "manufacturer",
+          "result": "no-data",
+          "detail": "record has no manufacturer"
+        },
+        {
+          "field": "year",
+          "result": "match",
+          "detail": "P729 1997 · record 1997"
+        }
+      ],
+      "independentRefs": 0
+    }
+  ]
+}

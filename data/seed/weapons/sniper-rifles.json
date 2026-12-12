@@ -1,0 +1,635 @@
+[
+  {
+    "slug": "barrett-m82",
+    "name": "Barrett M82",
+    "aliases": [
+      "M82",
+      "M82A1",
+      "M107",
+      "Light Fifty"
+    ],
+    "category": "sniper-rifles",
+    "countries": [
+      "us"
+    ],
+    "manufacturers": [
+      {
+        "id": "barrett",
+        "role": "designer"
+      },
+      {
+        "id": "barrett",
+        "role": "manufacturer"
+      }
+    ],
+    "designers": [
+      "Ronnie Barrett"
+    ],
+    "classification": "Anti-materiel rifle (short-recoil, semi-automatic)",
+    "cartridge": ".50 BMG (12.7×99mm NATO)",
+    "status": "in-service",
+    "description": "The M82 is a semi-automatic, recoil-operated anti-materiel rifle chambered for the .50 BMG cartridge. It is used by the US military as the M107 and by armed forces in dozens of other countries.",
+    "historicalOverview": "Ronnie Barrett developed the rifle in the early 1980s, founding Barrett Firearms to produce it. Sweden was an early military customer, and the US armed forces bought the M82A1 around the time of the 1991 Gulf War. A revised version was standardised by the US Army as the M107.",
+    "variants": [
+      {
+        "name": "M82A1",
+        "note": null
+      },
+      {
+        "name": "M82A2",
+        "note": "Bullpup shoulder-fired model"
+      },
+      {
+        "name": "M107",
+        "note": "US Army designation"
+      }
+    ],
+    "related": [
+      "barrett-mrad",
+      "mcmillan-tac-50"
+    ],
+    "featured": true,
+    "wikipedia": "Barrett M82",
+    "wikidata": "Q505226",
+    "refs": [
+      {
+        "title": "Model 82A1 — product page",
+        "publisher": "Barrett Firearms",
+        "url": "https://barrett.net/products/firearms/model-82a1/",
+        "type": "manufacturer"
+      }
+    ],
+    "introductionYear": 1989,
+    "verification": {
+      "status": "verified",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": null
+    }
+  },
+  {
+    "slug": "ai-arctic-warfare",
+    "name": "Accuracy International Arctic Warfare",
+    "aliases": [
+      "Arctic Warfare",
+      "AW",
+      "AWM",
+      "L96A1",
+      "L115A3",
+      "L118A1",
+      "PSG 90"
+    ],
+    "category": "sniper-rifles",
+    "countries": [
+      "gb"
+    ],
+    "manufacturers": [
+      {
+        "id": "accuracy-international",
+        "role": "designer"
+      },
+      {
+        "id": "accuracy-international",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Bolt-action sniper rifle",
+    "cartridge": "7.62×51mm NATO (AWM: .338 Lapua Magnum, .300 Win Mag)",
+    "status": "in-service",
+    "description": "The Arctic Warfare is a family of bolt-action precision rifles with an aluminium chassis inside a polymer stock. It is used by the British Army and many other forces.",
+    "historicalOverview": "Accuracy International followed its earlier PM rifle, adopted by the British Army as the L96A1, with the Arctic Warfare in the late 1980s. The new rifle was developed to work in extreme cold for the Swedish Army, which adopted it as the PSG 90. Magnum-calibre AWM variants, including the British L115A3, followed.",
+    "variants": [
+      {
+        "name": "AWP",
+        "note": "Police model"
+      },
+      {
+        "name": "AWM / L115A3",
+        "note": ".338 Lapua Magnum"
+      },
+      {
+        "name": "AW50",
+        "note": ".50 BMG"
+      },
+      {
+        "name": "PSG 90",
+        "note": "Swedish Army"
+      }
+    ],
+    "related": [
+      "remington-m24",
+      "sako-trg"
+    ],
+    "wikipedia": "Accuracy International Arctic Warfare",
+    "wikidata": "Q638202",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "svd-dragunov",
+    "name": "SVD Dragunov",
+    "aliases": [
+      "SVD",
+      "Dragunov",
+      "Snayperskaya Vintovka Dragunova",
+      "SVDS"
+    ],
+    "category": "sniper-rifles",
+    "countries": [
+      "ru"
+    ],
+    "historicalOrigin": "Soviet Union",
+    "manufacturers": [
+      {
+        "id": "kalashnikov-concern",
+        "role": "manufacturer"
+      }
+    ],
+    "designers": [
+      "Yevgeny Dragunov"
+    ],
+    "classification": "Designated marksman rifle (gas-operated, semi-automatic)",
+    "cartridge": "7.62×54mmR",
+    "introductionYear": 1963,
+    "status": "in-service",
+    "description": "The SVD is a semi-automatic marksman rifle designed to extend the effective range of an infantry squad. It is recognisable by its skeletonised stock.",
+    "historicalOverview": "Yevgeny Dragunov's design won a Soviet competition and was adopted in 1963. It was mass-produced by Izhmash and widely exported and copied. It remains in service with Russian and many other armed forces.",
+    "variants": [
+      {
+        "name": "SVDS",
+        "note": "Folding stock"
+      },
+      {
+        "name": "SVU",
+        "note": "Bullpup derivative"
+      },
+      {
+        "name": "SVDM",
+        "note": "Modernised model"
+      }
+    ],
+    "related": [
+      "ak-47"
+    ],
+    "wikipedia": "SVD (rifle)",
+    "wikidata": "Q159509",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "remington-m24",
+    "name": "Remington M24",
+    "aliases": [
+      "M24",
+      "M24 SWS",
+      "M24A2",
+      "M2010"
+    ],
+    "category": "sniper-rifles",
+    "countries": [
+      "us"
+    ],
+    "manufacturers": [
+      {
+        "id": "remington",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Bolt-action sniper rifle",
+    "cartridge": "7.62×51mm NATO",
+    "introductionYear": 1988,
+    "status": "limited-service",
+    "description": "The M24 Sniper Weapon System is a bolt-action rifle based on the Remington Model 700 action. It was the US Army's standard sniper rifle from the late 1980s.",
+    "historicalOverview": "The US Army adopted the M24 in 1988. Many rifles were later rebuilt as the M2010 Enhanced Sniper Rifle, chambered for .300 Winchester Magnum, and the M24 was gradually replaced by newer systems.",
+    "variants": [
+      {
+        "name": "M24A2",
+        "note": null
+      },
+      {
+        "name": "M24A3",
+        "note": ".338 Lapua Magnum"
+      },
+      {
+        "name": "M2010 ESR",
+        "note": "Rebuilt in .300 Winchester Magnum"
+      }
+    ],
+    "related": [
+      "ai-arctic-warfare",
+      "barrett-mrad"
+    ],
+    "wikipedia": "M24 Sniper Weapon System",
+    "wikidata": "Q1054077",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "cheytac-m200",
+    "name": "CheyTac M200 Intervention",
+    "aliases": [
+      "M200",
+      "Intervention",
+      "CheyTac Intervention"
+    ],
+    "category": "sniper-rifles",
+    "countries": [
+      "us"
+    ],
+    "manufacturers": [
+      {
+        "id": "cheytac",
+        "role": "designer"
+      },
+      {
+        "id": "cheytac",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Bolt-action long-range rifle",
+    "cartridge": ".408 CheyTac",
+    "status": null,
+    "description": "The M200 Intervention is a long-range rifle system designed around the proprietary .408 CheyTac cartridge. It was offered with a ballistic computer as part of a complete system.",
+    "historicalOverview": "CheyTac USA introduced the M200 in the early 2000s together with its .408 cartridge, aiming to bridge the gap between magnum rifle calibres and .50 BMG. It has been purchased in limited quantities by military and police users in several countries.",
+    "variants": [
+      {
+        "name": "M300",
+        "note": null
+      },
+      {
+        "name": "M310",
+        "note": null
+      }
+    ],
+    "related": [
+      "mcmillan-tac-50",
+      "barrett-m82"
+    ],
+    "wikipedia": "CheyTac Intervention",
+    "wikidata": "Q1071406",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "mcmillan-tac-50",
+    "name": "McMillan TAC-50",
+    "aliases": [
+      "TAC-50",
+      "C15",
+      "Mk 15"
+    ],
+    "category": "sniper-rifles",
+    "countries": [
+      "us"
+    ],
+    "manufacturers": [
+      {
+        "id": "mcmillan",
+        "role": "designer"
+      },
+      {
+        "id": "mcmillan",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Bolt-action anti-materiel rifle",
+    "cartridge": ".50 BMG (12.7×99mm NATO)",
+    "status": "in-service",
+    "description": "The TAC-50 is a bolt-action .50 BMG rifle with a fibreglass stock. It is used by the Canadian Armed Forces as the C15 and by US Navy special warfare units as the Mk 15.",
+    "historicalOverview": "McMillan developed its .50-calibre bolt-action rifles from designs originally used in long-range target shooting. The Canadian Armed Forces adopted the TAC-50 as the C15 Long Range Sniper Weapon around 2000.",
+    "variants": [
+      {
+        "name": "C15",
+        "note": "Canadian designation"
+      },
+      {
+        "name": "Mk 15",
+        "note": "US Navy designation"
+      }
+    ],
+    "related": [
+      "barrett-m82",
+      "cheytac-m200"
+    ],
+    "wikipedia": "McMillan TAC-50",
+    "wikidata": "Q660141",
+    "refs": [],
+    "introductionYear": 2000,
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "hk-psg1",
+    "name": "Heckler & Koch PSG1",
+    "aliases": [
+      "PSG1",
+      "PSG-1",
+      "Präzisionsschützengewehr",
+      "MSG90"
+    ],
+    "category": "sniper-rifles",
+    "countries": [
+      "de"
+    ],
+    "historicalOrigin": "West Germany",
+    "manufacturers": [
+      {
+        "id": "heckler-koch",
+        "role": "designer"
+      },
+      {
+        "id": "heckler-koch",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Semi-automatic sniper rifle (roller-delayed blowback)",
+    "cartridge": "7.62×51mm NATO",
+    "status": null,
+    "description": "The PSG1 is a semi-automatic precision rifle derived from the G3 action. It was designed mainly for police marksmen.",
+    "historicalOverview": "Heckler & Koch developed the PSG1 in the 1970s, a development commonly linked to the West German police's experience during the 1972 Munich Olympics hostage crisis. Its heavy free-floating barrel and adjustable stock made it one of the most accurate semi-automatic rifles of its era. The lighter MSG90 was developed for military users.",
+    "variants": [
+      {
+        "name": "PSG1A1",
+        "note": "Revised model"
+      },
+      {
+        "name": "MSG90",
+        "note": "Military derivative"
+      }
+    ],
+    "related": [
+      "hk-g3"
+    ],
+    "wikipedia": "Heckler & Koch PSG1",
+    "wikidata": "Q309370",
+    "refs": [],
+    "introductionYear": 1972,
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "barrett-mrad",
+    "name": "Barrett MRAD",
+    "aliases": [
+      "MRAD",
+      "Mk 22",
+      "Multi-Role Adaptive Design"
+    ],
+    "category": "sniper-rifles",
+    "countries": [
+      "us"
+    ],
+    "manufacturers": [
+      {
+        "id": "barrett",
+        "role": "designer"
+      },
+      {
+        "id": "barrett",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Bolt-action multi-calibre sniper rifle",
+    "cartridge": ".338 Norma Magnum, .300 Norma Magnum, 7.62×51mm NATO",
+    "status": "in-service",
+    "description": "The MRAD (Multi-Role Adaptive Design) is a bolt-action sniper rifle whose barrel can be changed by the user to switch calibre.",
+    "historicalOverview": "Barrett developed the MRAD in response to US Special Operations Command's Precision Sniper Rifle requirement, introducing it around 2011. In 2019 USSOCOM selected a version as its Advanced Sniper Rifle, the Mk 22, which was subsequently also adopted by the US Army and Marine Corps.",
+    "variants": [
+      {
+        "name": "Mk 22",
+        "note": "US military Advanced Sniper Rifle"
+      }
+    ],
+    "related": [
+      "barrett-m82",
+      "remington-m24"
+    ],
+    "wikipedia": "Barrett MRAD",
+    "wikidata": "Q4863436",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "sako-trg",
+    "name": "Sako TRG",
+    "aliases": [
+      "TRG",
+      "TRG-22",
+      "TRG-42",
+      "TRG M10"
+    ],
+    "category": "sniper-rifles",
+    "countries": [
+      "fi"
+    ],
+    "manufacturers": [
+      {
+        "id": "sako",
+        "role": "designer"
+      },
+      {
+        "id": "sako",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Bolt-action sniper rifle",
+    "cartridge": ".308 Winchester (TRG-22), .338 Lapua Magnum (TRG-42)",
+    "status": "in-service",
+    "description": "The TRG series are Finnish bolt-action precision rifles used by military and police units in many countries. They are noted for their adjustable stocks and smooth bolt operation.",
+    "historicalOverview": "Sako developed the TRG line in Riihimäki in the late 1980s, and the TRG-22 and TRG-42 later became the main models. A modular, multi-calibre successor, the TRG M10, followed in the 2010s.",
+    "variants": [
+      {
+        "name": "TRG-22",
+        "note": ".308 Winchester"
+      },
+      {
+        "name": "TRG-42",
+        "note": ".338 Lapua Magnum / .300 Win Mag"
+      },
+      {
+        "name": "TRG M10",
+        "note": "Multi-calibre successor"
+      }
+    ],
+    "related": [
+      "ai-arctic-warfare"
+    ],
+    "wikipedia": "Sako TRG",
+    "wikidata": "Q167911",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "steyr-ssg-69",
+    "name": "Steyr SSG 69",
+    "aliases": [
+      "SSG 69",
+      "Scharfschützengewehr 69"
+    ],
+    "category": "sniper-rifles",
+    "countries": [
+      "at"
+    ],
+    "manufacturers": [
+      {
+        "id": "steyr-mannlicher",
+        "role": "designer"
+      },
+      {
+        "id": "steyr-mannlicher",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Bolt-action sniper rifle",
+    "cartridge": "7.62×51mm NATO",
+    "introductionYear": 1969,
+    "status": null,
+    "description": "The SSG 69 is an Austrian bolt-action sniper rifle with a synthetic stock and a rotary magazine. It was adopted by the Austrian Army in 1969.",
+    "historicalOverview": "Steyr developed the SSG 69 for the Austrian Bundesheer, which adopted it in 1969, as its name indicates. It was also used by police and military units in other countries and was later followed by the SSG 04 and SSG 08.",
+    "variants": [
+      {
+        "name": "SSG 69 PII",
+        "note": "Police model"
+      }
+    ],
+    "related": [
+      "steyr-aug"
+    ],
+    "wikipedia": "Steyr SSG 69",
+    "wikidata": "Q876160",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "vidhwansak",
+    "name": "Vidhwansak",
+    "aliases": [
+      "OFT Vidhwansak",
+      "Vidhwansak AMR"
+    ],
+    "category": "sniper-rifles",
+    "countries": [
+      "in"
+    ],
+    "manufacturers": [
+      {
+        "id": "ordnance-factory-board",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Bolt-action anti-materiel rifle (multi-calibre)",
+    "cartridge": "14.5×114mm, 12.7×108mm, 20×82mm",
+    "status": null,
+    "description": "The Vidhwansak ('destroyer') is an Indian multi-calibre, bolt-action anti-materiel rifle developed at Ordnance Factory Tiruchirappalli.",
+    "historicalOverview": "Developed in India in the 2000s, the Vidhwansak can be configured for three cartridges by changing the barrel and bolt. It has been supplied in limited numbers to Indian security forces.",
+    "variants": [],
+    "related": [
+      "barrett-m82"
+    ],
+    "wikipedia": "Vidhwansak",
+    "wikidata": "Q3532111",
+    "refs": [],
+    "disputed": {},
+    "introductionYear": 2007,
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  }
+]

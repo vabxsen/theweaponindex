@@ -1,0 +1,233 @@
+[
+  {
+    "slug": "k-4",
+    "name": "K-4",
+    "aliases": [
+      "K4",
+      "K-4 SLBM"
+    ],
+    "category": "submarine-launched-ballistic-missiles",
+    "countries": [
+      "in"
+    ],
+    "manufacturers": [
+      {
+        "id": "drdo",
+        "role": "developer"
+      }
+    ],
+    "classification": "Submarine-launched ballistic missile (SLBM), two-stage, solid-fuel",
+    "status": null,
+    "description": "K-4 is an Indian two-stage, solid-fuel submarine-launched ballistic missile developed by DRDO for the Arihant class of nuclear-powered ballistic-missile submarines.",
+    "historicalOverview": "Part of DRDO's 'K' family of submarine-launched missiles, the K-4 underwent flight tests, including from submerged platforms, during the 2010s and 2020s. Many programme details have not been officially disclosed.",
+    "variants": [],
+    "related": [
+      "k-15-sagarika",
+      "agni-missile-family"
+    ],
+    "wikipedia": "K-4 (missile)",
+    "wikidata": "Q6322610",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "k-15-sagarika",
+    "name": "K-15 Sagarika",
+    "aliases": [
+      "K-15",
+      "Sagarika",
+      "B-05"
+    ],
+    "category": "submarine-launched-ballistic-missiles",
+    "countries": [
+      "in"
+    ],
+    "manufacturers": [
+      {
+        "id": "drdo",
+        "role": "developer"
+      }
+    ],
+    "classification": "Short-range submarine-launched ballistic missile (SLBM), two-stage, solid-fuel",
+    "status": null,
+    "description": "K-15 Sagarika ('oceanic') is an Indian short-range submarine-launched ballistic missile. It was developed to arm the first Arihant-class submarine.",
+    "historicalOverview": "Developed by DRDO and tested from submerged pontoons in the late 2000s and early 2010s, the K-15 was developed to arm INS Arihant, commissioned in 2016. The land-based Shaurya is widely described as its derivative.",
+    "variants": [
+      {
+        "name": "Shaurya",
+        "note": "Land-based derivative",
+        "linkedSlug": "shaurya"
+      }
+    ],
+    "related": [
+      "k-4",
+      "shaurya"
+    ],
+    "wikipedia": "Sagarika (missile)",
+    "wikidata": "Q932044",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "bulava",
+    "name": "RSM-56 Bulava",
+    "aliases": [
+      "Bulava",
+      "RSM-56",
+      "SS-N-32",
+      "3M30"
+    ],
+    "category": "submarine-launched-ballistic-missiles",
+    "countries": [
+      "ru"
+    ],
+    "manufacturers": [
+      {
+        "id": "mitt",
+        "role": "developer"
+      },
+      {
+        "id": "votkinsk-plant",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Submarine-launched ballistic missile (SLBM), three-stage, solid-fuel",
+    "status": "in-service",
+    "description": "The RSM-56 Bulava ('mace') is a Russian solid-fuel submarine-launched ballistic missile that arms the Borei-class submarines.",
+    "historicalOverview": "Developed by the Moscow Institute of Thermal Technology, the Bulava had a troubled test programme with several failures during the 2000s. Testing later stabilised, and Russia officially accepted the missile into service in 2018.",
+    "variants": [],
+    "related": [
+      "trident-ii",
+      "m51",
+      "jl-2"
+    ],
+    "wikipedia": "RSM-56 Bulava",
+    "wikidata": "Q587835",
+    "refs": [
+      {
+        "title": "SS-N-32 (Bulava) — Missile Threat",
+        "publisher": "Center for Strategic and International Studies",
+        "url": "https://missilethreat.csis.org/missile/ss-n-32/",
+        "type": "publication"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer"
+      ],
+      "notes": null
+    }
+  },
+  {
+    "slug": "m51",
+    "name": "M51",
+    "aliases": [
+      "M51 SLBM",
+      "M51.1",
+      "M51.2",
+      "M51.3"
+    ],
+    "category": "submarine-launched-ballistic-missiles",
+    "countries": [
+      "fr"
+    ],
+    "manufacturers": [
+      {
+        "id": "arianegroup",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Submarine-launched ballistic missile (SLBM), three-stage, solid-fuel",
+    "introductionYear": 2010,
+    "status": "in-service",
+    "description": "The M51 is a French three-stage, solid-fuel submarine-launched ballistic missile carried by the Triomphant-class submarines.",
+    "historicalOverview": "Developed by EADS Astrium (now ArianeGroup), the M51 entered service in 2010 aboard Le Terrible, replacing the M45. Upgraded M51.2 and M51.3 versions followed.",
+    "variants": [
+      {
+        "name": "M51.1",
+        "note": null
+      },
+      {
+        "name": "M51.2",
+        "note": null
+      },
+      {
+        "name": "M51.3",
+        "note": null
+      }
+    ],
+    "related": [
+      "trident-ii",
+      "bulava"
+    ],
+    "wikipedia": "M51 (missile)",
+    "wikidata": "Q1204239",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "jl-2",
+    "name": "JL-2",
+    "aliases": [
+      "Julang-2",
+      "CSS-N-14"
+    ],
+    "category": "submarine-launched-ballistic-missiles",
+    "countries": [
+      "cn"
+    ],
+    "classification": "Submarine-launched ballistic missile (SLBM), solid-fuel",
+    "status": "in-service",
+    "description": "The JL-2 ('Giant Wave 2') is a Chinese submarine-launched ballistic missile carried by the Type 094 (Jin-class) submarines and widely reported to be derived from the land-based DF-31.",
+    "historicalOverview": "Developed over a long and difficult programme, the JL-2 is reported to have reached initial operational capability in the mid-2010s, allowing the Type 094 submarines to begin deterrence patrols. It is being supplemented by the newer JL-3. Developer attribution is not confirmed in the sources consulted.",
+    "variants": [],
+    "related": [
+      "df-21",
+      "bulava"
+    ],
+    "wikipedia": "JL-2",
+    "wikidata": "Q1209066",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  }
+]

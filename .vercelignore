@@ -1,0 +1,10 @@
+# Never upload local secrets or raw downloads to Vercel.
+.env
+.env.local
+.env.*.local
+.model-cache/
+
+# Research reports and local tooling are not needed to build the site.
+data/reports/
+coverage/
+.claude/

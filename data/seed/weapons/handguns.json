@@ -1,0 +1,972 @@
+[
+  {
+    "slug": "glock-17",
+    "name": "Glock 17",
+    "aliases": [
+      "G17",
+      "P80",
+      "Pistole 80"
+    ],
+    "category": "handguns",
+    "countries": [
+      "at"
+    ],
+    "manufacturers": [
+      {
+        "id": "glock",
+        "role": "designer"
+      },
+      {
+        "id": "glock",
+        "role": "manufacturer"
+      }
+    ],
+    "designers": [
+      "Gaston Glock"
+    ],
+    "classification": "Semi-automatic pistol (striker-fired, polymer frame)",
+    "cartridge": "9×19mm Parabellum",
+    "developmentPeriod": {
+      "start": 1980,
+      "end": 1982
+    },
+    "introductionYear": 1982,
+    "status": "in-service",
+    "description": "The Glock 17 is a full-size, striker-fired semi-automatic pistol with a polymer frame. Its simple design and light weight made it one of the most widely used service pistols in the world.",
+    "historicalOverview": "Glock, previously a maker of field knives and entrenching tools, designed the pistol for an Austrian Army trial in the early 1980s. The Army adopted it as the P80 in 1982. Police agencies in the United States and elsewhere took it up later in the decade, and its polymer construction was widely imitated. The design has passed through several generations, the most recent being Gen 5.",
+    "variants": [
+      {
+        "name": "Glock 17L",
+        "note": "Long-slide competition model"
+      },
+      {
+        "name": "Glock 17C",
+        "note": "Compensated barrel and slide"
+      },
+      {
+        "name": "Glock 17 Gen 5",
+        "note": "Fifth-generation update"
+      },
+      {
+        "name": "Glock 19",
+        "note": "Compact derivative",
+        "linkedSlug": "glock-19"
+      }
+    ],
+    "related": [
+      "glock-19",
+      "walther-p99"
+    ],
+    "featured": true,
+    "wikipedia": "Glock",
+    "wikidata": "Q172172",
+    "refs": [
+      {
+        "title": "G17 Gen5 — product page",
+        "publisher": "Glock",
+        "url": "https://us.glock.com/en/products/law-enforcement/pistols/g17-gen5",
+        "type": "manufacturer"
+      }
+    ],
+    "disputed": {
+      "year": "Wikidata gives 1980 for service entry; this record uses 1982, when the Austrian Army adopted the pistol as the P80."
+    },
+    "verification": {
+      "status": "verified",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer"
+      ],
+      "notes": "year differs from Wikidata (P729 1980 · record 1982)"
+    }
+  },
+  {
+    "slug": "glock-19",
+    "name": "Glock 19",
+    "aliases": [
+      "G19",
+      "Glock 19X"
+    ],
+    "category": "handguns",
+    "countries": [
+      "at"
+    ],
+    "manufacturers": [
+      {
+        "id": "glock",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Compact semi-automatic pistol (striker-fired, polymer frame)",
+    "cartridge": "9×19mm Parabellum",
+    "introductionYear": 1988,
+    "status": "in-service",
+    "description": "The Glock 19 is a compact version of the Glock 17, with a shorter barrel, slide and grip. It is used by military and police forces as well as civilian owners.",
+    "historicalOverview": "Introduced in 1988, the Glock 19 kept the operating system of the Glock 17 in a smaller package better suited to concealed carry and general issue. It became one of Glock's best-selling models. Derivatives include the Glock 19X, a civilian version of the model Glock submitted to the US Army's Modular Handgun System competition.",
+    "variants": [
+      {
+        "name": "Glock 19 Gen 5",
+        "note": "Fifth-generation update"
+      },
+      {
+        "name": "Glock 19X",
+        "note": "Full-size grip with compact slide"
+      },
+      {
+        "name": "Glock 19 MOS",
+        "note": "Optics-ready slide"
+      }
+    ],
+    "family": null,
+    "related": [
+      "glock-17"
+    ],
+    "wikipedia": "Glock",
+    "wikidata": "Q740503",
+    "refs": [
+      {
+        "title": "G19 Gen5 — product page",
+        "publisher": "Glock",
+        "url": "https://us.glock.com/en/products/law-enforcement/pistols/g19-gen5",
+        "type": "manufacturer"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": null
+    }
+  },
+  {
+    "slug": "beretta-92fs",
+    "name": "Beretta 92FS",
+    "aliases": [
+      "Beretta 92",
+      "M9",
+      "Beretta M9",
+      "92F"
+    ],
+    "category": "handguns",
+    "countries": [
+      "it"
+    ],
+    "manufacturers": [
+      {
+        "id": "beretta",
+        "role": "designer"
+      },
+      {
+        "id": "beretta",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Semi-automatic pistol (short-recoil, open-slide)",
+    "cartridge": "9×19mm Parabellum",
+    "status": "in-service",
+    "description": "The Beretta 92FS is a double-action/single-action 9mm service pistol known for its distinctive open-top slide. It is part of the Beretta 92 line that served as the standard US military sidearm under the designation M9.",
+    "historicalOverview": "The Beretta 92 line entered production in the mid-1970s. A 92F variant was selected by the US armed forces in 1985 and designated the M9. The 92FS revision followed with a modified slide and hammer pin intended to retain the slide in the event of a failure. The M9 was later supplemented and then replaced in US Army service by the SIG Sauer M17/M18, but the 92 family remains in wide use.",
+    "variants": [
+      {
+        "name": "Beretta 92",
+        "note": "Original production model"
+      },
+      {
+        "name": "Beretta 92SB",
+        "note": "Added slide-mounted safety and firing-pin block"
+      },
+      {
+        "name": "Beretta 92F / M9",
+        "note": "US military service pistol"
+      },
+      {
+        "name": "M9A1",
+        "note": "US variant with accessory rail"
+      }
+    ],
+    "related": [
+      "sig-sauer-p226",
+      "sig-sauer-p320"
+    ],
+    "featured": false,
+    "wikipedia": "Beretta 92",
+    "wikidata": "Q211333",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "sig-sauer-p226",
+    "name": "SIG Sauer P226",
+    "aliases": [
+      "P226",
+      "Mk 25"
+    ],
+    "category": "handguns",
+    "countries": [
+      "de",
+      "ch"
+    ],
+    "historicalOrigin": "West Germany / Switzerland",
+    "manufacturers": [
+      {
+        "id": "sig-sauer",
+        "role": "designer"
+      },
+      {
+        "id": "sig-sauer",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Semi-automatic pistol (short-recoil, DA/SA)",
+    "cartridge": "9×19mm Parabellum (also .40 S&W and .357 SIG)",
+    "introductionYear": 1984,
+    "status": "in-service",
+    "description": "The P226 is a full-size, hammer-fired service pistol with an aluminium-alloy frame. It is widely used by police, military and special-operations units.",
+    "historicalOverview": "SIG Sauer developed the P226 in the early 1980s, initially as an entry in US military trials to replace the M1911. The Beretta 92F won that contract, but the P226 built a strong reputation for reliability. It was adopted by numerous law-enforcement agencies and special-operations units; the US Navy uses a variant designated Mk 25.",
+    "variants": [
+      {
+        "name": "P226 Mk 25",
+        "note": "US Navy variant"
+      },
+      {
+        "name": "P226 Legion",
+        "note": "Enhanced commercial model"
+      },
+      {
+        "name": "P226 X-Five",
+        "note": "Competition model"
+      }
+    ],
+    "related": [
+      "sig-sauer-p320",
+      "beretta-92fs"
+    ],
+    "wikipedia": "SIG Sauer P226",
+    "wikidata": "Q866367",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "sig-sauer-p320",
+    "name": "SIG Sauer P320",
+    "aliases": [
+      "P320",
+      "M17",
+      "M18",
+      "Modular Handgun System"
+    ],
+    "category": "handguns",
+    "countries": [
+      "us"
+    ],
+    "manufacturers": [
+      {
+        "id": "sig-sauer",
+        "role": "designer"
+      },
+      {
+        "id": "sig-sauer",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Modular semi-automatic pistol (striker-fired)",
+    "cartridge": "9×19mm Parabellum (also .40 S&W, .357 SIG, .45 ACP)",
+    "introductionYear": 2014,
+    "status": "in-service",
+    "description": "The P320 is a modular, striker-fired pistol built around a removable, serialised fire-control unit. Grips, slides and barrels can be swapped to change the pistol's size and calibre.",
+    "historicalOverview": "SIG Sauer introduced the P320 in 2014. In 2017 a version of it won the US Army's Modular Handgun System competition and was adopted as the M17 (full size) and M18 (compact), replacing the Beretta M9 across the US armed forces.",
+    "variants": [
+      {
+        "name": "M17",
+        "note": "US military full-size variant"
+      },
+      {
+        "name": "M18",
+        "note": "US military compact variant"
+      },
+      {
+        "name": "P320 Compact",
+        "note": null
+      },
+      {
+        "name": "P320 Subcompact",
+        "note": null
+      }
+    ],
+    "related": [
+      "sig-sauer-p226",
+      "beretta-92fs"
+    ],
+    "featured": false,
+    "wikipedia": "SIG Sauer P320",
+    "wikidata": "Q20892682",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "colt-m1911",
+    "name": "Colt M1911",
+    "aliases": [
+      "M1911",
+      "M1911A1",
+      "Government Model",
+      "Colt 1911"
+    ],
+    "category": "handguns",
+    "countries": [
+      "us"
+    ],
+    "manufacturers": [
+      {
+        "id": "colt",
+        "role": "manufacturer"
+      }
+    ],
+    "designers": [
+      "John Browning"
+    ],
+    "classification": "Semi-automatic pistol (short-recoil, single-action)",
+    "cartridge": ".45 ACP",
+    "developmentPeriod": {
+      "start": 1904,
+      "end": 1911
+    },
+    "introductionYear": 1911,
+    "status": "limited-service",
+    "description": "The M1911 is a single-action, recoil-operated .45-calibre pistol designed by John Browning. It served as the standard US service pistol for more than seven decades.",
+    "historicalOverview": "After trials in the late 1900s, the US Army adopted Browning's design in March 1911. It saw service in both World Wars, Korea and Vietnam, receiving minor improvements as the M1911A1 in the 1920s. It was replaced as the standard US sidearm by the Beretta M9 in 1985, though variants remained with specialised units and the design is still widely produced for the civilian market.",
+    "variants": [
+      {
+        "name": "M1911A1",
+        "note": "Improved model adopted in the 1920s"
+      },
+      {
+        "name": "M45A1 CQBP",
+        "note": "Modern US Marine Corps variant"
+      }
+    ],
+    "related": [
+      "browning-hi-power",
+      "thompson-submachine-gun"
+    ],
+    "featured": false,
+    "wikipedia": "M1911 pistol",
+    "wikidata": "Q201419",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "fn-five-seven",
+    "name": "FN Five-seveN",
+    "aliases": [
+      "Five-seveN",
+      "Five-seven",
+      "FN 57"
+    ],
+    "category": "handguns",
+    "countries": [
+      "be"
+    ],
+    "manufacturers": [
+      {
+        "id": "fn-herstal",
+        "role": "designer"
+      },
+      {
+        "id": "fn-herstal",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Semi-automatic pistol (delayed blowback, polymer frame)",
+    "cartridge": "5.7×28mm",
+    "introductionYear": 1998,
+    "status": "in-service",
+    "description": "The Five-seveN is a polymer-framed pistol chambered for FN's small-calibre, high-velocity 5.7×28mm cartridge. It shares that cartridge with the P90 personal defence weapon.",
+    "historicalOverview": "FN Herstal developed the Five-seveN in the 1990s as a companion to the P90, following NATO interest in personal defence weapons for non-infantry personnel. It has since been revised several times, culminating in the MK2 and MK3 models, and is used by military and police forces in dozens of countries.",
+    "variants": [
+      {
+        "name": "Five-seveN USG",
+        "note": "Revised trigger guard and controls"
+      },
+      {
+        "name": "Five-seveN MK2",
+        "note": null
+      },
+      {
+        "name": "Five-seveN MK3 MRD",
+        "note": "Optics-ready model"
+      }
+    ],
+    "related": [
+      "fn-p90"
+    ],
+    "wikipedia": "FN Five-seven",
+    "wikidata": "Q861158",
+    "refs": [],
+    "disputed": {
+      "year": "Wikidata gives 2000 for service entry; production began in 1998, the year this record uses."
+    },
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer"
+      ],
+      "notes": "year differs from Wikidata (P729 2000 · record 1998); no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "cz-75",
+    "name": "CZ 75",
+    "aliases": [
+      "CZ75",
+      "Česká zbrojovka 75"
+    ],
+    "category": "handguns",
+    "countries": [
+      "cz"
+    ],
+    "historicalOrigin": "Czechoslovakia",
+    "manufacturers": [
+      {
+        "id": "ceska-zbrojovka",
+        "role": "designer"
+      },
+      {
+        "id": "ceska-zbrojovka",
+        "role": "manufacturer"
+      }
+    ],
+    "designers": [
+      "František Koucký",
+      "Josef Koucký"
+    ],
+    "classification": "Semi-automatic pistol (short-recoil, DA/SA)",
+    "cartridge": "9×19mm Parabellum",
+    "introductionYear": 1975,
+    "status": "in-service",
+    "description": "The CZ 75 is an all-steel, double-action 9mm pistol noted for its ergonomics and its slide that runs inside the frame rails. It is one of the most widely copied pistol designs.",
+    "historicalOverview": "The CZ 75 was designed by the brothers František and Josef Koucký at Česká zbrojovka in Czechoslovakia and introduced in 1975, initially mainly for export. Its design was widely cloned, and the pistol family has been continually developed into compact, competition and polymer-framed models.",
+    "variants": [
+      {
+        "name": "CZ 75 B",
+        "note": "Added firing-pin block"
+      },
+      {
+        "name": "CZ 75 Compact",
+        "note": null
+      },
+      {
+        "name": "CZ 75 SP-01",
+        "note": "Accessory rail and full-length dust cover"
+      },
+      {
+        "name": "CZ 85",
+        "note": "Ambidextrous controls"
+      }
+    ],
+    "related": [
+      "browning-hi-power"
+    ],
+    "wikipedia": "CZ 75",
+    "wikidata": "Q588894",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "desert-eagle",
+    "name": "Desert Eagle",
+    "aliases": [
+      "Desert Eagle Mark XIX",
+      "Deagle"
+    ],
+    "category": "handguns",
+    "countries": [
+      "us",
+      "il"
+    ],
+    "manufacturers": [
+      {
+        "id": "magnum-research",
+        "role": "designer"
+      },
+      {
+        "id": "imi",
+        "role": "manufacturer"
+      },
+      {
+        "id": "magnum-research",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Semi-automatic pistol (gas-operated, rotating bolt)",
+    "cartridge": ".50 Action Express, .44 Magnum, .357 Magnum",
+    "status": null,
+    "description": "The Desert Eagle is a large, gas-operated semi-automatic pistol chambered for magnum revolver cartridges. It is primarily a civilian sporting and collector's firearm rather than a military service weapon.",
+    "historicalOverview": "The pistol was designed in the United States by Magnum Research in the early 1980s. Development and production were carried out in Israel by Israel Military Industries and later by IWI. Production moved to the United States in the late 2000s. Its unusual rifle-style gas-operated mechanism allows it to fire cartridges more powerful than most semi-automatic pistols can handle.",
+    "variants": [
+      {
+        "name": "Mark I",
+        "note": null
+      },
+      {
+        "name": "Mark VII",
+        "note": null
+      },
+      {
+        "name": "Mark XIX",
+        "note": "Interchangeable-barrel platform"
+      }
+    ],
+    "related": [],
+    "wikipedia": "Desert Eagle",
+    "wikidata": "Q217278",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "walther-p99",
+    "name": "Walther P99",
+    "aliases": [
+      "P99",
+      "P99 AS",
+      "P99c"
+    ],
+    "category": "handguns",
+    "countries": [
+      "de"
+    ],
+    "manufacturers": [
+      {
+        "id": "walther",
+        "role": "designer"
+      },
+      {
+        "id": "walther",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Semi-automatic pistol (striker-fired, polymer frame)",
+    "cartridge": "9×19mm Parabellum (also .40 S&W)",
+    "introductionYear": 1997,
+    "status": "in-service",
+    "description": "The P99 is Walther's polymer-framed, striker-fired service pistol, with interchangeable backstraps and a decocker. It is used by several European police forces.",
+    "historicalOverview": "Walther introduced the P99 in the late 1990s as a modern, polymer-framed successor to its earlier steel pistols. The design was offered in several trigger systems and was produced under licence in the United States by Smith & Wesson as the SW99. Walther later followed it with the PPQ.",
+    "variants": [
+      {
+        "name": "P99 AS",
+        "note": "Anti-stress trigger"
+      },
+      {
+        "name": "P99 QA",
+        "note": "Quick-action trigger"
+      },
+      {
+        "name": "P99c",
+        "note": "Compact model"
+      }
+    ],
+    "related": [
+      "glock-17",
+      "hk-usp"
+    ],
+    "wikipedia": "Walther P99",
+    "wikidata": "Q577173",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "browning-hi-power",
+    "name": "Browning Hi-Power",
+    "aliases": [
+      "Hi-Power",
+      "High Power",
+      "P-35",
+      "GP 35",
+      "Grande Puissance",
+      "Pistol Auto 9mm 1A"
+    ],
+    "category": "handguns",
+    "countries": [
+      "be"
+    ],
+    "manufacturers": [
+      {
+        "id": "fn-herstal",
+        "role": "designer"
+      },
+      {
+        "id": "fn-herstal",
+        "role": "manufacturer"
+      },
+      {
+        "id": "ordnance-factory-board",
+        "role": "licensed-producer"
+      }
+    ],
+    "designers": [
+      "John Browning",
+      "Dieudonné Saive"
+    ],
+    "classification": "Semi-automatic pistol (short-recoil, single-action)",
+    "cartridge": "9×19mm Parabellum",
+    "introductionYear": 1935,
+    "status": "limited-service",
+    "description": "The Hi-Power is a single-action 9mm pistol with a high-capacity double-stack magazine. It was among the most widely issued military sidearms of the 20th century.",
+    "historicalOverview": "John Browning began the design for FN. After his death in 1926 it was completed by FN engineer Dieudonné Saive, and the pistol was introduced in 1935. It was produced by both sides during the Second World War, including in Canada by John Inglis and Company, and was later adopted by more than 50 armed forces. India's Ordnance Factories produced a licensed version as the Pistol Auto 9mm 1A.",
+    "variants": [
+      {
+        "name": "Inglis No. 2 Mk 1",
+        "note": "Canadian wartime production"
+      },
+      {
+        "name": "Mk II",
+        "note": null
+      },
+      {
+        "name": "Mk III",
+        "note": null
+      },
+      {
+        "name": "Pistol Auto 9mm 1A",
+        "note": "Indian licensed production"
+      }
+    ],
+    "related": [
+      "colt-m1911",
+      "cz-75"
+    ],
+    "wikipedia": "Browning Hi-Power",
+    "wikidata": "Q248874",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "hk-usp",
+    "name": "Heckler & Koch USP",
+    "aliases": [
+      "USP",
+      "Universal Self-loading Pistol",
+      "P8"
+    ],
+    "category": "handguns",
+    "countries": [
+      "de"
+    ],
+    "manufacturers": [
+      {
+        "id": "heckler-koch",
+        "role": "designer"
+      },
+      {
+        "id": "heckler-koch",
+        "role": "manufacturer"
+      }
+    ],
+    "designers": [
+      "Helmut Weldle"
+    ],
+    "classification": "Semi-automatic pistol (short-recoil, polymer frame)",
+    "cartridge": ".40 S&W, 9×19mm Parabellum, .45 ACP",
+    "introductionYear": 1993,
+    "status": "in-service",
+    "description": "The USP (Universal Self-loading Pistol) is a polymer-framed, hammer-fired pistol with a modular trigger system. It was designed first for the .40 S&W cartridge.",
+    "historicalOverview": "Heckler & Koch introduced the USP in 1993, initially in .40 S&W for the US law-enforcement market, followed by 9mm and .45 ACP versions. The Bundeswehr adopted a 9mm variant as the P8, and the design spawned compact, tactical and match models.",
+    "variants": [
+      {
+        "name": "USP Compact",
+        "note": null
+      },
+      {
+        "name": "USP Tactical",
+        "note": "Threaded barrel"
+      },
+      {
+        "name": "P8",
+        "note": "Bundeswehr service pistol"
+      }
+    ],
+    "related": [
+      "walther-p99"
+    ],
+    "wikipedia": "Heckler & Koch USP",
+    "wikidata": "Q209709",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "makarov-pm",
+    "name": "Makarov PM",
+    "aliases": [
+      "PM",
+      "Pistolet Makarova",
+      "Makarov"
+    ],
+    "category": "handguns",
+    "countries": [
+      "ru"
+    ],
+    "historicalOrigin": "Soviet Union",
+    "manufacturers": [
+      {
+        "id": "izhevsk-mechanical-plant",
+        "role": "manufacturer"
+      }
+    ],
+    "designers": [
+      "Nikolay Makarov"
+    ],
+    "classification": "Semi-automatic pistol (straight blowback, DA/SA)",
+    "cartridge": "9×18mm Makarov",
+    "introductionYear": 1951,
+    "status": "limited-service",
+    "description": "The Makarov PM is a compact, blowback-operated pistol that served as the standard Soviet military and police sidearm for decades.",
+    "historicalOverview": "Designed by Nikolay Makarov, the PM was adopted by the Soviet Union in 1951 to replace the Tokarev TT-33. It was produced in very large numbers and widely exported or licence-built across the Warsaw Pact. In Russian service it has been partly supplanted by newer pistols such as the MP-443 Grach.",
+    "variants": [
+      {
+        "name": "PMM",
+        "note": "Modernised, higher-capacity model"
+      },
+      {
+        "name": "IJ-70",
+        "note": "Commercial export model"
+      }
+    ],
+    "related": [
+      "tokarev-tt-33"
+    ],
+    "wikipedia": "Makarov pistol",
+    "wikidata": "Q513478",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "tokarev-tt-33",
+    "name": "Tokarev TT-33",
+    "aliases": [
+      "TT-33",
+      "TT",
+      "Tula-Tokarev"
+    ],
+    "category": "handguns",
+    "countries": [
+      "ru"
+    ],
+    "historicalOrigin": "Soviet Union",
+    "manufacturers": [
+      {
+        "id": "tula-arms-plant",
+        "role": "manufacturer"
+      }
+    ],
+    "designers": [
+      "Fedor Tokarev"
+    ],
+    "classification": "Semi-automatic pistol (short-recoil, single-action)",
+    "cartridge": "7.62×25mm Tokarev",
+    "developmentPeriod": {
+      "start": 1930,
+      "end": 1933
+    },
+    "introductionYear": 1933,
+    "status": null,
+    "description": "The TT-33 is a single-action, short-recoil pistol designed by Fedor Tokarev and produced at the Tula Arms Plant. It was the Soviet Union's principal service pistol during the Second World War.",
+    "historicalOverview": "Developed from the TT-30 of 1930, the TT-33 simplified production and was issued widely to the Red Army. It was replaced in Soviet service by the Makarov PM in the 1950s, but licensed and unlicensed copies were made in China, Yugoslavia, Poland, Hungary and elsewhere.",
+    "variants": [
+      {
+        "name": "TT-30",
+        "note": "Initial model"
+      },
+      {
+        "name": "Type 54",
+        "note": "Chinese copy"
+      },
+      {
+        "name": "Zastava M57",
+        "note": "Yugoslav derivative"
+      }
+    ],
+    "related": [
+      "makarov-pm",
+      "ppsh-41"
+    ],
+    "wikipedia": "TT pistol",
+    "wikidata": "Q494249",
+    "refs": [],
+    "disputed": {
+      "year": "Wikidata's 1930 is the adoption of the original TT-30; the simplified TT-33 dates from 1933."
+    },
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer"
+      ],
+      "notes": "year differs from Wikidata (P729 1930 · record 1933); no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "luger-p08",
+    "name": "Luger P08",
+    "aliases": [
+      "Pistole 08",
+      "Parabellum-Pistole",
+      "Luger"
+    ],
+    "category": "handguns",
+    "countries": [
+      "de"
+    ],
+    "historicalOrigin": "German Empire",
+    "manufacturers": [
+      {
+        "id": "dwm",
+        "role": "manufacturer"
+      }
+    ],
+    "designers": [
+      "Georg Luger"
+    ],
+    "classification": "Semi-automatic pistol (toggle-locked, short-recoil)",
+    "cartridge": "9×19mm Parabellum",
+    "introductionYear": 1908,
+    "status": "retired",
+    "description": "The Luger is a toggle-locked semi-automatic pistol designed by Georg Luger. The 9×19mm Parabellum cartridge, now the most widely used pistol cartridge in the world, was developed for it.",
+    "historicalOverview": "Developed from Hugo Borchardt's earlier C-93 design, Luger's Parabellum pistol was first adopted by Switzerland in 1900 in 7.65mm. The German Army adopted the 9mm Pistole 08 in 1908, and it served through both World Wars before being largely replaced by the Walther P38.",
+    "variants": [
+      {
+        "name": "Pistole 1900",
+        "note": "Swiss 7.65mm model"
+      },
+      {
+        "name": "Lange Pistole 08",
+        "note": "Long-barrelled artillery model"
+      }
+    ],
+    "related": [
+      "mp40"
+    ],
+    "wikipedia": "Luger pistol",
+    "wikidata": "Q154199",
+    "refs": [],
+    "disputed": {
+      "year": "Wikidata gives 1898, the design date; the Pistole 08 designation dates from German Army adoption in 1908 (the German Navy adopted an earlier Luger model in 1904)."
+    },
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer"
+      ],
+      "notes": "year differs from Wikidata (P729 1898 · record 1908); no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  }
+]

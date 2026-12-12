@@ -1,0 +1,864 @@
+[
+  {
+    "slug": "agni-missile-family",
+    "name": "Agni missile family",
+    "aliases": [
+      "Agni",
+      "Agni series"
+    ],
+    "entityType": "family",
+    "category": "ballistic-missiles",
+    "countries": [
+      "in"
+    ],
+    "manufacturers": [
+      {
+        "id": "drdo",
+        "role": "developer"
+      },
+      {
+        "id": "bdl",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Family of land-based ballistic missiles (medium range to intercontinental class)",
+    "status": "in-service",
+    "description": "Agni ('fire') is India's family of land-based ballistic missiles, developed by DRDO. Its members range from the medium-range Agni-I to the long-range Agni-V. This record describes the family; each missile has its own record.",
+    "historicalOverview": "The Agni programme grew out of India's Integrated Guided Missile Development Programme, with a technology demonstrator first flown in 1989. Successive missiles were developed from the late 1990s onward and are operated by India's Strategic Forces Command. Newer members include the Agni-P (Prime) and canister-launched configurations.",
+    "variants": [
+      {
+        "name": "Agni-I",
+        "linkedSlug": "agni-i"
+      },
+      {
+        "name": "Agni-II",
+        "linkedSlug": "agni-ii"
+      },
+      {
+        "name": "Agni-III",
+        "linkedSlug": "agni-iii"
+      },
+      {
+        "name": "Agni-IV",
+        "linkedSlug": "agni-iv"
+      },
+      {
+        "name": "Agni-V",
+        "linkedSlug": "agni-v"
+      },
+      {
+        "name": "Agni-P (Prime)",
+        "note": "New-generation canisterised missile"
+      }
+    ],
+    "related": [
+      "prithvi",
+      "k-4"
+    ],
+    "wikipedia": "Agni (missile family)",
+    "wikidata": "Q142645",
+    "refs": [
+      {
+        "title": "Agni-I / Agni-II / Agni-III / Agni-IV / Agni-V — Missile Threat",
+        "publisher": "Center for Strategic and International Studies",
+        "url": "https://missilethreat.csis.org/country/india/",
+        "type": "publication"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer"
+      ],
+      "notes": null
+    }
+  },
+  {
+    "slug": "agni-i",
+    "name": "Agni-I",
+    "aliases": [
+      "Agni 1",
+      "Agni-1"
+    ],
+    "category": "ballistic-missiles",
+    "countries": [
+      "in"
+    ],
+    "family": "agni-missile-family",
+    "manufacturers": [
+      {
+        "id": "drdo",
+        "role": "developer"
+      },
+      {
+        "id": "bdl",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Medium-range ballistic missile (MRBM), single-stage, solid-fuel",
+    "status": "in-service",
+    "description": "Agni-I is a single-stage, solid-fuel, road- and rail-mobile medium-range ballistic missile. It is the shortest-range member of India's Agni family.",
+    "historicalOverview": "Agni-I was developed by DRDO to fill the gap between the short-range Prithvi and the longer-range Agni-II. It was first flight-tested as a distinct missile in 2002 and was later inducted into India's Strategic Forces Command.",
+    "variants": [],
+    "related": [
+      "agni-ii",
+      "prithvi"
+    ],
+    "wikipedia": "Agni-I",
+    "wikidata": "Q3520540",
+    "refs": [
+      {
+        "title": "Agni-1 — Missile Threat",
+        "publisher": "Center for Strategic and International Studies",
+        "url": "https://missilethreat.csis.org/missile/agni-1/",
+        "type": "publication"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer"
+      ],
+      "notes": null
+    }
+  },
+  {
+    "slug": "agni-ii",
+    "name": "Agni-II",
+    "aliases": [
+      "Agni 2",
+      "Agni-2"
+    ],
+    "category": "ballistic-missiles",
+    "countries": [
+      "in"
+    ],
+    "family": "agni-missile-family",
+    "manufacturers": [
+      {
+        "id": "drdo",
+        "role": "developer"
+      },
+      {
+        "id": "bdl",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Medium-range ballistic missile (MRBM), two-stage, solid-fuel",
+    "status": "in-service",
+    "description": "Agni-II is a two-stage, solid-fuel medium-range ballistic missile developed by DRDO and operated by India's Strategic Forces Command.",
+    "historicalOverview": "Agni-II was first flight-tested in April 1999 and became the first member of the operational Agni family to be inducted. It has since been test-fired periodically during user training launches.",
+    "variants": [],
+    "related": [
+      "agni-i",
+      "agni-iii"
+    ],
+    "wikipedia": "Agni-II",
+    "wikidata": "Q2067918",
+    "refs": [
+      {
+        "title": "Agni-2 — Missile Threat",
+        "publisher": "Center for Strategic and International Studies",
+        "url": "https://missilethreat.csis.org/missile/agni-2/",
+        "type": "publication"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer"
+      ],
+      "notes": null
+    }
+  },
+  {
+    "slug": "agni-iii",
+    "name": "Agni-III",
+    "aliases": [
+      "Agni 3",
+      "Agni-3"
+    ],
+    "category": "ballistic-missiles",
+    "countries": [
+      "in"
+    ],
+    "family": "agni-missile-family",
+    "manufacturers": [
+      {
+        "id": "drdo",
+        "role": "developer"
+      },
+      {
+        "id": "bdl",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Intermediate-range ballistic missile (IRBM), two-stage, solid-fuel",
+    "status": "in-service",
+    "description": "Agni-III is a two-stage, solid-fuel intermediate-range ballistic missile and a significant step up in range class from Agni-II.",
+    "historicalOverview": "The first Agni-III test in 2006 was unsuccessful. Subsequent tests from 2007 succeeded, and the missile was later inducted into service with the Strategic Forces Command.",
+    "variants": [],
+    "related": [
+      "agni-ii",
+      "agni-iv"
+    ],
+    "wikipedia": "Agni-III",
+    "wikidata": "Q11540244",
+    "refs": [
+      {
+        "title": "Agni-3 — Missile Threat",
+        "publisher": "Center for Strategic and International Studies",
+        "url": "https://missilethreat.csis.org/missile/agni-3/",
+        "type": "publication"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer"
+      ],
+      "notes": null
+    }
+  },
+  {
+    "slug": "agni-iv",
+    "name": "Agni-IV",
+    "aliases": [
+      "Agni 4",
+      "Agni-4"
+    ],
+    "category": "ballistic-missiles",
+    "countries": [
+      "in"
+    ],
+    "family": "agni-missile-family",
+    "manufacturers": [
+      {
+        "id": "drdo",
+        "role": "developer"
+      },
+      {
+        "id": "bdl",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Intermediate-range ballistic missile (IRBM), two-stage, solid-fuel",
+    "status": null,
+    "description": "Agni-IV is a two-stage, solid-fuel intermediate-range ballistic missile that introduced lighter composite motor casings and updated avionics to the Agni family.",
+    "historicalOverview": "Developed by DRDO and first tested successfully in 2011, Agni-IV served as a technology bridge to the longer-range Agni-V. It has since undergone user-trial launches by the Strategic Forces Command.",
+    "variants": [],
+    "related": [
+      "agni-iii",
+      "agni-v"
+    ],
+    "wikipedia": "Agni-IV",
+    "wikidata": "Q3523231",
+    "refs": [
+      {
+        "title": "Agni-4 — Missile Threat",
+        "publisher": "Center for Strategic and International Studies",
+        "url": "https://missilethreat.csis.org/missile/agni-4/",
+        "type": "publication"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer"
+      ],
+      "notes": null
+    }
+  },
+  {
+    "slug": "agni-v",
+    "name": "Agni-V",
+    "aliases": [
+      "Agni 5",
+      "Agni-5"
+    ],
+    "category": "ballistic-missiles",
+    "countries": [
+      "in"
+    ],
+    "family": "agni-missile-family",
+    "manufacturers": [
+      {
+        "id": "drdo",
+        "role": "developer"
+      },
+      {
+        "id": "bdl",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Long-range ballistic missile (intercontinental class), three-stage, solid-fuel, canisterised",
+    "status": null,
+    "description": "Agni-V is a three-stage, solid-fuel, road-mobile long-range ballistic missile launched from a sealed canister. It is the longest-range member of India's Agni family.",
+    "historicalOverview": "Agni-V was first flight-tested in April 2012, with later tests validating canister-based launch. In March 2024 India announced a test flight of an Agni-V carrying multiple independently targetable re-entry vehicles (MIRV), designated Mission Divyastra.",
+    "variants": [
+      {
+        "name": "Agni-V MIRV",
+        "note": "Tested in 2024 (Mission Divyastra)"
+      }
+    ],
+    "related": [
+      "agni-iv",
+      "k-4"
+    ],
+    "featured": true,
+    "wikipedia": "Agni-V",
+    "wikidata": "Q1046130",
+    "refs": [
+      {
+        "title": "Agni-5 — Missile Threat",
+        "publisher": "Center for Strategic and International Studies",
+        "url": "https://missilethreat.csis.org/missile/agni-5/",
+        "type": "publication"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer"
+      ],
+      "notes": null
+    }
+  },
+  {
+    "slug": "prithvi",
+    "name": "Prithvi (series)",
+    "aliases": [
+      "Prithvi",
+      "Prithvi-I",
+      "Prithvi-II",
+      "Prithvi-III",
+      "Prithvi series"
+    ],
+    "entityType": "family",
+    "category": "ballistic-missiles",
+    "countries": [
+      "in"
+    ],
+    "manufacturers": [
+      {
+        "id": "drdo",
+        "role": "developer"
+      },
+      {
+        "id": "bdl",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Family of short-range ballistic missiles (SRBM), liquid-fuel",
+    "introductionYear": 1994,
+    "status": "in-service",
+    "description": "Prithvi ('earth') is a family of short-range, road-mobile ballistic missiles. It was the first missile developed under India's Integrated Guided Missile Development Programme.",
+    "historicalOverview": "The first Prithvi was flight-tested in February 1988, and the Army version, Prithvi-I, was inducted in the mid-1990s. Air Force (Prithvi-II) and naval (Prithvi-III / Dhanush) versions followed.",
+    "variants": [
+      {
+        "name": "Prithvi-I",
+        "note": "Army version"
+      },
+      {
+        "name": "Prithvi-II",
+        "note": "Air Force version"
+      },
+      {
+        "name": "Prithvi-III",
+        "note": "Naval version"
+      },
+      {
+        "name": "Dhanush",
+        "note": "Ship-launched variant"
+      }
+    ],
+    "related": [
+      "agni-missile-family",
+      "agni-i"
+    ],
+    "wikipedia": "Prithvi (missile)",
+    "wikidata": "Q1194780",
+    "refs": [
+      {
+        "title": "Prithvi — Missile Threat",
+        "publisher": "Center for Strategic and International Studies",
+        "url": "https://missilethreat.csis.org/missile/prithvi/",
+        "type": "publication"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": null
+    }
+  },
+  {
+    "slug": "iskander",
+    "name": "Iskander-M",
+    "aliases": [
+      "Iskander",
+      "9K720",
+      "SS-26 Stone",
+      "9M723"
+    ],
+    "entityType": "system",
+    "category": "ballistic-missiles",
+    "secondaryCategories": [
+      "cruise-missiles"
+    ],
+    "countries": [
+      "ru"
+    ],
+    "manufacturers": [
+      {
+        "id": "kbm",
+        "role": "developer"
+      },
+      {
+        "id": "votkinsk-plant",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Road-mobile short-range ballistic missile system (SRBM)",
+    "introductionYear": 2006,
+    "status": "in-service",
+    "description": "Iskander-M (9K720) is a road-mobile missile system rather than a single missile. Its launch vehicles carry the 9M723 short-range ballistic missile and can also employ the 9M728 and 9M729 ground-launched cruise missiles.",
+    "historicalOverview": "Developed by KB Mashinostroyeniya in Kolomna as a successor to the Soviet-era Oka and Tochka systems, Iskander entered Russian service in the mid-2000s and has been progressively deployed across Russian missile brigades. An export version, Iskander-E, has been supplied to a small number of countries.",
+    "variants": [
+      {
+        "name": "9M723",
+        "note": "Short-range ballistic missile"
+      },
+      {
+        "name": "9M728 / 9M729",
+        "note": "Ground-launched cruise missiles"
+      },
+      {
+        "name": "Iskander-E",
+        "note": "Export version"
+      }
+    ],
+    "related": [
+      "kinzhal",
+      "r-17-elbrus"
+    ],
+    "wikipedia": "9K720 Iskander",
+    "wikidata": "Q483042",
+    "refs": [
+      {
+        "title": "Iskander — Missile Threat",
+        "publisher": "Center for Strategic and International Studies",
+        "url": "https://missilethreat.csis.org/missile/ss-26-2/",
+        "type": "publication"
+      }
+    ],
+    "disputed": {},
+    "verification": {
+      "status": "verified",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": null
+    }
+  },
+  {
+    "slug": "trident-ii",
+    "name": "Trident II (D5)",
+    "aliases": [
+      "Trident II",
+      "Trident D5",
+      "UGM-133",
+      "UGM-133A"
+    ],
+    "category": "ballistic-missiles",
+    "secondaryCategories": [
+      "submarine-launched-ballistic-missiles"
+    ],
+    "countries": [
+      "us"
+    ],
+    "manufacturers": [
+      {
+        "id": "lockheed-martin",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Submarine-launched ballistic missile (SLBM), three-stage, solid-fuel",
+    "introductionYear": 1990,
+    "status": "in-service",
+    "description": "The Trident II D5 is a three-stage, solid-fuel submarine-launched ballistic missile carried by US Ohio-class and British Vanguard-class submarines.",
+    "historicalOverview": "Developed by Lockheed for the US Navy as a successor to Trident I, the D5 was first deployed in 1990. It is also operated by the United Kingdom. A life-extension programme (D5LE) is intended to keep it in service into the 2040s, on Ohio-class and later Columbia-class submarines.",
+    "variants": [
+      {
+        "name": "Trident II D5LE",
+        "note": "Life-extended version"
+      }
+    ],
+    "related": [
+      "minuteman-iii",
+      "m51",
+      "bulava"
+    ],
+    "wikipedia": "UGM-133 Trident II",
+    "wikidata": "Q484374",
+    "refs": [
+      {
+        "title": "Trident II D5 Fleet Ballistic Missile",
+        "publisher": "Lockheed Martin",
+        "url": "https://www.lockheedmartin.com/en-us/products/trident-ii-d5-fleet-ballistic-missile.html",
+        "type": "manufacturer"
+      },
+      {
+        "title": "Trident D5 — Missile Threat",
+        "publisher": "Center for Strategic and International Studies",
+        "url": "https://missilethreat.csis.org/missile/trident/",
+        "type": "publication"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": null
+    }
+  },
+  {
+    "slug": "minuteman-iii",
+    "name": "Minuteman III",
+    "aliases": [
+      "LGM-30G",
+      "LGM-30G Minuteman III",
+      "Minuteman"
+    ],
+    "category": "ballistic-missiles",
+    "countries": [
+      "us"
+    ],
+    "manufacturers": [
+      {
+        "id": "boeing",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Intercontinental ballistic missile (ICBM), three-stage, solid-fuel, silo-based",
+    "introductionYear": 1970,
+    "status": "in-service",
+    "description": "The LGM-30G Minuteman III is a silo-based, three-stage, solid-fuel intercontinental ballistic missile. It forms the land-based leg of the US strategic triad.",
+    "historicalOverview": "Minuteman III was first deployed in 1970 as an upgrade of the earlier Minuteman I and II. The missiles have undergone extensive life-extension programmes. The US Air Force plans to replace them with the LGM-35A Sentinel.",
+    "variants": [],
+    "related": [
+      "trident-ii"
+    ],
+    "wikipedia": "LGM-30 Minuteman",
+    "wikidata": "Q4044343",
+    "refs": [
+      {
+        "title": "LGM-30G Minuteman III — Fact Sheet",
+        "publisher": "U.S. Air Force",
+        "url": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104466/lgm-30g-minuteman-iii/",
+        "type": "official"
+      },
+      {
+        "title": "Minuteman III — Missile Threat",
+        "publisher": "Center for Strategic and International Studies",
+        "url": "https://missilethreat.csis.org/missile/minuteman-iii/",
+        "type": "publication"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer"
+      ],
+      "notes": null
+    }
+  },
+  {
+    "slug": "df-21",
+    "name": "DF-21",
+    "aliases": [
+      "Dong Feng 21",
+      "CSS-5",
+      "DF-21D",
+      "DF-21A"
+    ],
+    "category": "ballistic-missiles",
+    "secondaryCategories": [
+      "anti-ship-missiles"
+    ],
+    "countries": [
+      "cn"
+    ],
+    "classification": "Medium-range ballistic missile (MRBM), two-stage, solid-fuel, road-mobile",
+    "introductionYear": 1991,
+    "status": "in-service",
+    "description": "The DF-21 ('East Wind 21') is a two-stage, solid-fuel, road-mobile medium-range ballistic missile family. It includes the DF-21D, described as an anti-ship ballistic missile.",
+    "historicalOverview": "The DF-21 was developed from the submarine-launched JL-1 and entered Chinese service around 1991. Successive variants followed, including the DF-21C and the DF-21D, which drew wide attention as a missile intended to target ships at sea. Developer attribution is not confirmed in the sources consulted.",
+    "variants": [
+      {
+        "name": "DF-21A",
+        "note": null
+      },
+      {
+        "name": "DF-21C",
+        "note": null
+      },
+      {
+        "name": "DF-21D",
+        "note": "Anti-ship ballistic missile"
+      }
+    ],
+    "related": [
+      "df-26",
+      "df-17",
+      "jl-2"
+    ],
+    "wikipedia": "DF-21",
+    "wikidata": "Q425558",
+    "refs": [
+      {
+        "title": "DF-21 (CSS-5) — Missile Threat",
+        "publisher": "Center for Strategic and International Studies",
+        "url": "https://missilethreat.csis.org/missile/df-21/",
+        "type": "publication"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "year"
+      ],
+      "notes": null
+    }
+  },
+  {
+    "slug": "df-26",
+    "name": "DF-26",
+    "aliases": [
+      "Dong Feng 26",
+      "CSS-18"
+    ],
+    "category": "ballistic-missiles",
+    "secondaryCategories": [
+      "anti-ship-missiles"
+    ],
+    "countries": [
+      "cn"
+    ],
+    "classification": "Intermediate-range ballistic missile (IRBM), solid-fuel, road-mobile",
+    "status": "in-service",
+    "description": "The DF-26 is a road-mobile, solid-fuel intermediate-range ballistic missile. China has described it as capable of both conventional and nuclear missions, including against ships.",
+    "historicalOverview": "The DF-26 was first displayed publicly at the September 2015 military parade in Beijing and has since been deployed with People's Liberation Army Rocket Force brigades. Developer attribution is not confirmed in the sources consulted.",
+    "variants": [],
+    "related": [
+      "df-21",
+      "df-17"
+    ],
+    "wikipedia": "DF-26",
+    "wikidata": "Q20900616",
+    "refs": [
+      {
+        "title": "DF-26 — Missile Threat",
+        "publisher": "Center for Strategic and International Studies",
+        "url": "https://missilethreat.csis.org/missile/dong-feng-26-df-26/",
+        "type": "publication"
+      }
+    ],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country"
+      ],
+      "notes": null
+    }
+  },
+  {
+    "slug": "shaurya",
+    "name": "Shaurya",
+    "aliases": [
+      "Shaurya missile"
+    ],
+    "category": "ballistic-missiles",
+    "countries": [
+      "in"
+    ],
+    "manufacturers": [
+      {
+        "id": "drdo",
+        "role": "developer"
+      }
+    ],
+    "classification": "Short-range ballistic missile (SRBM), canister-launched, two-stage, solid-fuel",
+    "status": null,
+    "description": "Shaurya is a canister-launched, solid-fuel short-range ballistic missile. It is widely described as a land-based derivative of the K-15 Sagarika submarine-launched missile.",
+    "historicalOverview": "DRDO first tested Shaurya in 2008, launching it from an underground silo-like canister facility. Further tests followed, including a 2020 test of an upgraded version.",
+    "variants": [],
+    "related": [
+      "k-15-sagarika",
+      "prithvi"
+    ],
+    "wikipedia": "Shaurya (missile)",
+    "wikidata": "Q7491058",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "r-17-elbrus",
+    "name": "R-17 Elbrus",
+    "aliases": [
+      "Scud-B",
+      "SS-1c Scud-B",
+      "R-17",
+      "Scud",
+      "8K14"
+    ],
+    "category": "ballistic-missiles",
+    "countries": [
+      "ru"
+    ],
+    "historicalOrigin": "Soviet Union",
+    "manufacturers": [
+      {
+        "id": "makeyev",
+        "role": "designer"
+      }
+    ],
+    "classification": "Short-range ballistic missile (SRBM), single-stage, liquid-fuel",
+    "status": null,
+    "description": "The R-17 Elbrus, known by its NATO reporting name Scud-B, is a single-stage, liquid-fuelled short-range ballistic missile launched from a wheeled transporter-erector-launcher. It became one of the most widely proliferated ballistic missiles in the world.",
+    "historicalOverview": "Designed by Viktor Makeyev's bureau as a successor to the R-11, the R-17 entered Soviet service in the 1960s. It was exported to many countries and served as the basis for numerous foreign derivatives. It was withdrawn from Soviet and Russian service in favour of solid-fuel systems.",
+    "variants": [
+      {
+        "name": "R-11 (Scud-A)",
+        "note": "Predecessor"
+      },
+      {
+        "name": "Scud-C / Scud-D",
+        "note": "Later Soviet developments"
+      }
+    ],
+    "related": [
+      "v-2",
+      "iskander"
+    ],
+    "wikipedia": "R-17 Elbrus",
+    "wikidata": "Q1968094",
+    "refs": [
+      {
+        "title": "Scud-B — Missile Threat",
+        "publisher": "Center for Strategic and International Studies",
+        "url": "https://missilethreat.csis.org/missile/scud/",
+        "type": "publication"
+      }
+    ],
+    "introductionYear": 1964,
+    "verification": {
+      "status": "verified",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": null
+    }
+  },
+  {
+    "slug": "v-2",
+    "name": "V-2 rocket",
+    "aliases": [
+      "V-2",
+      "A4",
+      "Aggregat 4",
+      "Vergeltungswaffe 2"
+    ],
+    "category": "ballistic-missiles",
+    "countries": [
+      "de"
+    ],
+    "historicalOrigin": "Germany (Second World War era)",
+    "designers": [
+      "Wernher von Braun (technical director)"
+    ],
+    "classification": "Short-range ballistic missile, single-stage, liquid-fuel",
+    "introductionYear": 1944,
+    "status": "retired",
+    "description": "The V-2 (Aggregat 4) was the world's first long-range guided ballistic missile. Developed in Nazi Germany during the Second World War, it laid the technical foundations of post-war missile and space-launch programmes.",
+    "historicalOverview": "Developed at the Peenemünde Army Research Center under Wernher von Braun's technical leadership, the V-2 was first used in combat in September 1944 against Paris and London. It was mass-produced at the underground Mittelwerk using forced labour from the Mittelbau-Dora concentration camp, where thousands of prisoners died. After the war, captured rockets and personnel shaped the missile and rocket programmes of the United States and the Soviet Union.",
+    "variants": [],
+    "related": [
+      "r-17-elbrus"
+    ],
+    "wikipedia": "V-2 rocket",
+    "wikidata": "Q174640",
+    "refs": [
+      {
+        "title": "V-2 Missile",
+        "publisher": "Smithsonian National Air and Space Museum",
+        "url": "https://airandspace.si.edu/collection-objects/missile-surface-surface-v-2-4/nasm_A19600342000",
+        "type": "archive"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "year"
+      ],
+      "notes": null
+    }
+  }
+]

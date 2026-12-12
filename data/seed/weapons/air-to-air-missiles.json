@@ -1,0 +1,573 @@
+[
+  {
+    "slug": "aim-9-sidewinder",
+    "name": "AIM-9 Sidewinder",
+    "aliases": [
+      "Sidewinder",
+      "AIM-9",
+      "AIM-9X",
+      "AIM-9L",
+      "AIM-9M"
+    ],
+    "category": "air-to-air-missiles",
+    "countries": [
+      "us"
+    ],
+    "manufacturers": [
+      {
+        "id": "nots-china-lake",
+        "role": "developer"
+      },
+      {
+        "id": "raytheon",
+        "role": "manufacturer"
+      }
+    ],
+    "designers": [
+      "William B. McLean"
+    ],
+    "classification": "Short-range infrared-homing air-to-air missile",
+    "introductionYear": 1956,
+    "status": "in-service",
+    "description": "The AIM-9 Sidewinder is a short-range, infrared-homing air-to-air missile. Successive versions have kept it in front-line service for nearly seven decades.",
+    "historicalOverview": "Developed by William B. McLean's team at the Naval Ordnance Test Station China Lake, the Sidewinder entered US service in the mid-1950s. Its first combat use came in 1958 over the Taiwan Strait. Later versions, such as the all-aspect AIM-9L and the AIM-9X with thrust-vectoring and helmet cueing, have been produced by Raytheon and are used by dozens of air forces.",
+    "variants": [
+      {
+        "name": "AIM-9B",
+        "note": "Early production model"
+      },
+      {
+        "name": "AIM-9L / AIM-9M",
+        "note": "All-aspect versions"
+      },
+      {
+        "name": "AIM-9X",
+        "note": "Current version"
+      }
+    ],
+    "related": [
+      "aim-120-amraam",
+      "r-73",
+      "nasams"
+    ],
+    "wikipedia": "AIM-9 Sidewinder",
+    "wikidata": "Q235396",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "aim-120-amraam",
+    "name": "AIM-120 AMRAAM",
+    "aliases": [
+      "AMRAAM",
+      "AIM-120",
+      "AIM-120C",
+      "AIM-120D",
+      "Slammer"
+    ],
+    "category": "air-to-air-missiles",
+    "countries": [
+      "us"
+    ],
+    "manufacturers": [
+      {
+        "id": "hughes-aircraft",
+        "role": "developer"
+      },
+      {
+        "id": "raytheon",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Beyond-visual-range active-radar air-to-air missile",
+    "introductionYear": 1991,
+    "status": "in-service",
+    "description": "The AIM-120 AMRAAM (Advanced Medium-Range Air-to-Air Missile) is an active-radar-homing, beyond-visual-range air-to-air missile. It is also fired from the ground by NASAMS.",
+    "historicalOverview": "Developed by Hughes Aircraft to replace the AIM-7 Sparrow, AMRAAM entered US service in 1991 and was first used in combat in 1992. Raytheon continued production through the AIM-120C and AIM-120D versions, and the missile is used by dozens of countries.",
+    "variants": [
+      {
+        "name": "AIM-120A / B",
+        "note": null
+      },
+      {
+        "name": "AIM-120C",
+        "note": "Clipped fins for internal carriage"
+      },
+      {
+        "name": "AIM-120D",
+        "note": null
+      }
+    ],
+    "related": [
+      "aim-9-sidewinder",
+      "meteor",
+      "r-77",
+      "nasams"
+    ],
+    "wikipedia": "AIM-120 AMRAAM",
+    "wikidata": "Q293743",
+    "refs": [
+      {
+        "title": "AIM-120 AMRAAM — Fact Sheet",
+        "publisher": "U.S. Air Force",
+        "url": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104576/aim-120-amraam/",
+        "type": "official"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": null
+    }
+  },
+  {
+    "slug": "meteor",
+    "name": "Meteor",
+    "aliases": [
+      "MBDA Meteor",
+      "Meteor BVRAAM"
+    ],
+    "category": "air-to-air-missiles",
+    "countries": [
+      "gb",
+      "fr",
+      "de",
+      "it",
+      "es",
+      "se"
+    ],
+    "manufacturers": [
+      {
+        "id": "mbda",
+        "role": "developer"
+      },
+      {
+        "id": "mbda",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Beyond-visual-range air-to-air missile (throttleable ducted rocket / ramjet)",
+    "introductionYear": 2016,
+    "status": "in-service",
+    "description": "Meteor is a European beyond-visual-range air-to-air missile powered by a throttleable ducted-rocket (ramjet) motor. The motor is designed to keep energy in reserve for the end of the engagement.",
+    "historicalOverview": "Developed by MBDA for six European nations — the United Kingdom, France, Germany, Italy, Spain and Sweden — Meteor first entered service on the Swedish Gripen in 2016. It has since been integrated on the Eurofighter Typhoon and the Rafale, including the Rafales of the Indian Air Force.",
+    "variants": [],
+    "related": [
+      "aim-120-amraam",
+      "mica",
+      "astra"
+    ],
+    "featured": true,
+    "wikipedia": "Meteor (missile)",
+    "wikidata": "Q1147665",
+    "refs": [
+      {
+        "title": "Meteor — product page",
+        "publisher": "MBDA",
+        "url": "https://www.mbda-systems.com/products/air-dominance/meteor",
+        "type": "manufacturer"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": null
+    }
+  },
+  {
+    "slug": "r-73",
+    "name": "R-73",
+    "aliases": [
+      "R-73",
+      "AA-11 Archer",
+      "R-74M",
+      "Vympel R-73"
+    ],
+    "category": "air-to-air-missiles",
+    "countries": [
+      "ru"
+    ],
+    "historicalOrigin": "Soviet Union",
+    "manufacturers": [
+      {
+        "id": "vympel",
+        "role": "developer"
+      }
+    ],
+    "classification": "Short-range infrared-homing air-to-air missile",
+    "status": "in-service",
+    "description": "The R-73 (AA-11 Archer) is a highly manoeuvrable short-range infrared air-to-air missile. With a helmet-mounted sight it allowed pilots to engage targets well off the aircraft's nose.",
+    "historicalOverview": "Developed by Vympel in the 1970s and fielded in the 1980s on the MiG-29 and Su-27, the R-73 was widely exported. Its capabilities influenced Western programmes such as the AIM-9X. Modernised R-73M and R-74M versions followed.",
+    "variants": [
+      {
+        "name": "R-73M",
+        "note": null
+      },
+      {
+        "name": "R-74M",
+        "note": null
+      }
+    ],
+    "related": [
+      "r-77",
+      "aim-9-sidewinder",
+      "python-5"
+    ],
+    "wikipedia": "R-73 (missile)",
+    "wikidata": "Q752536",
+    "refs": [],
+    "introductionYear": 1982,
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "r-77",
+    "name": "R-77",
+    "aliases": [
+      "R-77",
+      "AA-12 Adder",
+      "RVV-AE",
+      "R-77-1"
+    ],
+    "category": "air-to-air-missiles",
+    "countries": [
+      "ru"
+    ],
+    "manufacturers": [
+      {
+        "id": "vympel",
+        "role": "developer"
+      }
+    ],
+    "classification": "Beyond-visual-range active-radar air-to-air missile",
+    "status": "in-service",
+    "description": "The R-77 (AA-12 Adder) is a Russian active-radar, beyond-visual-range air-to-air missile. It is recognisable by its lattice-type control fins.",
+    "historicalOverview": "Developed by Vympel from the late Soviet period, the R-77 was first shown publicly in the early 1990s and exported as the RVV-AE. The improved R-77-1 entered Russian service later.",
+    "variants": [
+      {
+        "name": "RVV-AE",
+        "note": "Export version"
+      },
+      {
+        "name": "R-77-1",
+        "note": "Improved version"
+      }
+    ],
+    "related": [
+      "r-73",
+      "aim-120-amraam"
+    ],
+    "wikipedia": "R-77",
+    "wikidata": "Q828225",
+    "refs": [],
+    "introductionYear": 1994,
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "mica",
+    "name": "MICA",
+    "aliases": [
+      "MICA IR",
+      "MICA EM",
+      "VL MICA",
+      "MICA NG"
+    ],
+    "category": "air-to-air-missiles",
+    "countries": [
+      "fr"
+    ],
+    "manufacturers": [
+      {
+        "id": "mbda",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Short- to medium-range air-to-air missile (infrared and active-radar versions)",
+    "status": "in-service",
+    "description": "MICA is a French air-to-air missile built in two interchangeable versions — infrared-homing (IR) and active-radar (EM) — that share a common airframe. It is also launched vertically from ships and ground launchers as VL MICA.",
+    "historicalOverview": "Developed by Matra (later MBDA) from the 1980s, MICA entered service on the Mirage 2000-5 in the 1990s and arms the Rafale. A new-generation MICA NG is in development.",
+    "variants": [
+      {
+        "name": "MICA IR",
+        "note": "Infrared homing"
+      },
+      {
+        "name": "MICA EM",
+        "note": "Active radar"
+      },
+      {
+        "name": "VL MICA",
+        "note": "Surface-launched"
+      },
+      {
+        "name": "MICA NG",
+        "note": "Next generation"
+      }
+    ],
+    "related": [
+      "meteor",
+      "aster-30"
+    ],
+    "wikipedia": "MICA (missile)",
+    "wikidata": "Q585436",
+    "refs": [
+      {
+        "title": "MICA family — product page",
+        "publisher": "MBDA",
+        "url": "https://www.mbda-systems.com/products/air-dominance/mica-family",
+        "type": "manufacturer"
+      }
+    ],
+    "introductionYear": 1996,
+    "verification": {
+      "status": "verified",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": null
+    }
+  },
+  {
+    "slug": "astra",
+    "name": "Astra",
+    "aliases": [
+      "Astra Mk1",
+      "Astra Mk 1",
+      "Astra Mk2",
+      "Astra BVRAAM"
+    ],
+    "category": "air-to-air-missiles",
+    "countries": [
+      "in"
+    ],
+    "manufacturers": [
+      {
+        "id": "drdo",
+        "role": "developer"
+      },
+      {
+        "id": "bdl",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Beyond-visual-range active-radar air-to-air missile",
+    "status": null,
+    "description": "Astra is India's indigenous beyond-visual-range air-to-air missile, developed by DRDO and integrated on the Su-30MKI.",
+    "historicalOverview": "Astra was developed by DRDO from the 2000s, and the Astra Mk1 completed its trials in the late 2010s. A production contract with Bharat Dynamics followed in 2022. Longer-range Astra Mk2 and Mk3 versions are in development.",
+    "variants": [
+      {
+        "name": "Astra Mk1",
+        "note": null
+      },
+      {
+        "name": "Astra Mk2",
+        "note": "In development"
+      },
+      {
+        "name": "Astra Mk3",
+        "note": "Ramjet-powered, in development"
+      }
+    ],
+    "related": [
+      "meteor",
+      "r-77"
+    ],
+    "wikipedia": "Astra (missile)",
+    "wikidata": "Q1137096",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "python-5",
+    "name": "Python-5",
+    "aliases": [
+      "Python 5",
+      "Rafael Python-5"
+    ],
+    "category": "air-to-air-missiles",
+    "countries": [
+      "il"
+    ],
+    "manufacturers": [
+      {
+        "id": "rafael",
+        "role": "developer"
+      },
+      {
+        "id": "rafael",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Short-range infrared-homing air-to-air missile",
+    "status": "in-service",
+    "description": "Python-5 is an Israeli short-range air-to-air missile with an imaging infrared seeker. It is also used as the short-range interceptor of the SPYDER surface-to-air system.",
+    "historicalOverview": "Developed by Rafael as the successor to the Python-4, the Python-5 entered Israeli service in the 2000s. It was exported to several air forces, and its surface-launched form within SPYDER has been acquired by India and other countries.",
+    "variants": [],
+    "related": [
+      "r-73",
+      "aim-9-sidewinder",
+      "spike"
+    ],
+    "wikipedia": "Python (missile)",
+    "wikidata": "Q15728",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "pl-15",
+    "name": "PL-15",
+    "aliases": [
+      "Pili-15",
+      "PL-15E",
+      "CH-AA-10 Abaddon"
+    ],
+    "category": "air-to-air-missiles",
+    "countries": [
+      "cn"
+    ],
+    "classification": "Beyond-visual-range active-radar air-to-air missile",
+    "status": "in-service",
+    "description": "The PL-15 ('Thunderbolt-15') is a Chinese long-range, active-radar air-to-air missile carried by aircraft including the J-20, J-16 and J-10C.",
+    "historicalOverview": "The PL-15 became publicly visible in the mid-2010s and is reported to have entered Chinese service later that decade. An export version, the PL-15E, has been offered and supplied abroad. Developer attribution is not confirmed in the sources consulted.",
+    "variants": [
+      {
+        "name": "PL-15E",
+        "note": "Export version"
+      }
+    ],
+    "related": [
+      "aim-120-amraam",
+      "meteor"
+    ],
+    "wikipedia": "PL-15",
+    "wikidata": "Q60752665",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "iris-t",
+    "name": "IRIS-T",
+    "aliases": [
+      "IRIS-T",
+      "IRIS-T SLM",
+      "Infra Red Imaging System Tail/Thrust Vector-Controlled"
+    ],
+    "category": "air-to-air-missiles",
+    "secondaryCategories": [
+      "surface-to-air-missiles"
+    ],
+    "countries": [
+      "de"
+    ],
+    "manufacturers": [
+      {
+        "id": "diehl",
+        "role": "developer"
+      },
+      {
+        "id": "diehl",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Short-range infrared-homing air-to-air missile (thrust-vectored)",
+    "introductionYear": 2005,
+    "status": "in-service",
+    "description": "IRIS-T is a German-led, short-range infrared air-to-air missile with thrust-vector control. It has also been adapted into the ground-launched IRIS-T SLM air-defence system.",
+    "historicalOverview": "Developed by Diehl Defence with partners including Greece, Italy, Norway, Spain and Sweden as a successor to the AIM-9 Sidewinder, IRIS-T entered service in the mid-2000s. The surface-launched IRIS-T SLM received wide attention after deliveries to Ukraine from 2022.",
+    "variants": [
+      {
+        "name": "IRIS-T SLS / SLM",
+        "note": "Surface-launched versions"
+      }
+    ],
+    "related": [
+      "aim-9-sidewinder",
+      "meteor"
+    ],
+    "wikipedia": "IRIS-T",
+    "wikidata": "Q432650",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  }
+]

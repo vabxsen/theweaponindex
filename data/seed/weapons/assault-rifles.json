@@ -1,0 +1,1355 @@
+[
+  {
+    "slug": "ak-47",
+    "name": "AK-47",
+    "aliases": [
+      "AK",
+      "Kalashnikov",
+      "Avtomat Kalashnikova",
+      "AK47",
+      "AKS"
+    ],
+    "category": "assault-rifles",
+    "countries": [
+      "ru"
+    ],
+    "historicalOrigin": "Soviet Union",
+    "manufacturers": [
+      {
+        "id": "kalashnikov-concern",
+        "role": "manufacturer"
+      }
+    ],
+    "designers": [
+      "Mikhail Kalashnikov"
+    ],
+    "classification": "Assault rifle (gas-operated, rotating bolt)",
+    "cartridge": "7.62×39mm",
+    "developmentPeriod": {
+      "start": 1945,
+      "end": 1949
+    },
+    "introductionYear": 1949,
+    "status": "limited-service",
+    "description": "The AK-47 is a gas-operated, selective-fire assault rifle designed by Mikhail Kalashnikov and chambered for the intermediate 7.62×39mm cartridge. Its tolerance of harsh conditions and its simple manufacture made it the most widely produced rifle in history.",
+    "historicalOverview": "Kalashnikov's design emerged from Soviet trials held after the Second World War, and its designation refers to 1947. After further development it was adopted by the Soviet Army in 1949 and manufactured at Izhevsk. It was licensed and copied throughout the Warsaw Pact and beyond. In Soviet service it was superseded by the simplified AKM in 1959, but original and derivative rifles remain in use worldwide.",
+    "variants": [
+      {
+        "name": "AKS",
+        "note": "Under-folding stock"
+      },
+      {
+        "name": "AKM",
+        "note": "Modernised successor",
+        "linkedSlug": "akm"
+      },
+      {
+        "name": "Type 56",
+        "note": "Chinese production"
+      }
+    ],
+    "related": [
+      "akm",
+      "ak-74",
+      "rpk",
+      "stg-44"
+    ],
+    "featured": true,
+    "wikipedia": "AK-47",
+    "wikidata": "Q37116",
+    "refs": [
+      {
+        "title": "AK-47 rifle",
+        "publisher": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/technology/AK-47",
+        "type": "encyclopedia"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "year"
+      ],
+      "notes": null
+    }
+  },
+  {
+    "slug": "akm",
+    "name": "AKM",
+    "aliases": [
+      "AKMS",
+      "Avtomat Kalashnikova Modernizirovanny"
+    ],
+    "category": "assault-rifles",
+    "countries": [
+      "ru"
+    ],
+    "historicalOrigin": "Soviet Union",
+    "manufacturers": [
+      {
+        "id": "kalashnikov-concern",
+        "role": "manufacturer"
+      }
+    ],
+    "designers": [
+      "Mikhail Kalashnikov"
+    ],
+    "classification": "Assault rifle (gas-operated, rotating bolt)",
+    "cartridge": "7.62×39mm",
+    "introductionYear": 1959,
+    "status": "in-service",
+    "description": "The AKM is the modernised version of the AK-47, with a stamped-steel receiver that reduced weight and production cost. It is the most common variant of the Kalashnikov rifle.",
+    "historicalOverview": "Adopted by the Soviet Army in 1959, the AKM replaced the milled-receiver AK-47 and introduced a muzzle compensator and other refinements. It was in turn succeeded in Soviet front-line service by the AK-74 from 1974, but it remains in service in many countries.",
+    "variants": [
+      {
+        "name": "AKMS",
+        "note": "Under-folding stock"
+      },
+      {
+        "name": "AKML",
+        "note": "Night-sight rail"
+      }
+    ],
+    "family": null,
+    "related": [
+      "ak-47",
+      "ak-74"
+    ],
+    "wikipedia": "AKM",
+    "wikidata": "Q432662",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "ak-74",
+    "name": "AK-74",
+    "aliases": [
+      "AK74",
+      "AKS-74",
+      "AKS-74U",
+      "AK-74M"
+    ],
+    "category": "assault-rifles",
+    "countries": [
+      "ru"
+    ],
+    "historicalOrigin": "Soviet Union",
+    "manufacturers": [
+      {
+        "id": "kalashnikov-concern",
+        "role": "manufacturer"
+      }
+    ],
+    "designers": [
+      "Mikhail Kalashnikov"
+    ],
+    "classification": "Assault rifle (gas-operated, rotating bolt)",
+    "cartridge": "5.45×39mm",
+    "introductionYear": 1974,
+    "status": "in-service",
+    "description": "The AK-74 adapts the Kalashnikov design to the smaller-calibre 5.45×39mm cartridge and adds a prominent muzzle brake.",
+    "historicalOverview": "The Soviet Union adopted the AK-74 in 1974, following the general shift toward small-calibre, high-velocity cartridges. It was widely issued from the late 1970s onward. The modernised AK-74M, with a side-folding polymer stock, became the standard Russian service rifle in the 1990s.",
+    "variants": [
+      {
+        "name": "AKS-74",
+        "note": "Side-folding stock"
+      },
+      {
+        "name": "AKS-74U",
+        "note": "Shortened carbine"
+      },
+      {
+        "name": "AK-74M",
+        "note": "Modernised standard model"
+      },
+      {
+        "name": "RPK-74",
+        "note": "Light machine gun derivative"
+      }
+    ],
+    "related": [
+      "akm",
+      "ak-12",
+      "pp-19-bizon"
+    ],
+    "wikipedia": "AK-74",
+    "wikidata": "Q156229",
+    "refs": [],
+    "disputed": {
+      "year": "Wikidata gives 1978 for service entry; this record uses the 1974 Soviet adoption date."
+    },
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer"
+      ],
+      "notes": "year differs from Wikidata (P729 1978 · record 1974); no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "ak-12",
+    "name": "AK-12",
+    "aliases": [
+      "AK12",
+      "6P70"
+    ],
+    "category": "assault-rifles",
+    "countries": [
+      "ru"
+    ],
+    "manufacturers": [
+      {
+        "id": "kalashnikov-concern",
+        "role": "designer"
+      },
+      {
+        "id": "kalashnikov-concern",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Assault rifle (gas-operated, rotating bolt)",
+    "cartridge": "5.45×39mm",
+    "introductionYear": 2018,
+    "status": "in-service",
+    "description": "The AK-12 is Kalashnikov Concern's current-generation service rifle, with integrated accessory rails, an adjustable folding stock and ergonomic improvements over the AK-74M.",
+    "historicalOverview": "Development began in the early 2010s, and the design went through substantial revisions before the Russian Ministry of Defence adopted the AK-12 in 2018, alongside the 7.62×39mm AK-15.",
+    "variants": [
+      {
+        "name": "AK-15",
+        "note": "7.62×39mm version"
+      },
+      {
+        "name": "AK-12K",
+        "note": "Short-barrelled version"
+      }
+    ],
+    "related": [
+      "ak-74",
+      "ak-203"
+    ],
+    "wikipedia": "AK-12",
+    "wikidata": "Q1902575",
+    "refs": [],
+    "disputed": {
+      "year": "Wikidata gives 2015 for service entry; this record follows the 2018 adoption of the production AK-12."
+    },
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer"
+      ],
+      "notes": "year differs from Wikidata (P729 2015 · record 2018); no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "m16",
+    "name": "M16 rifle",
+    "aliases": [
+      "M16",
+      "M16A1",
+      "M16A2",
+      "M16A4",
+      "AR-15"
+    ],
+    "category": "assault-rifles",
+    "countries": [
+      "us"
+    ],
+    "manufacturers": [
+      {
+        "id": "armalite",
+        "role": "designer"
+      },
+      {
+        "id": "colt",
+        "role": "manufacturer"
+      },
+      {
+        "id": "fn-herstal",
+        "role": "manufacturer"
+      }
+    ],
+    "designers": [
+      "Eugene Stoner",
+      "L. James Sullivan"
+    ],
+    "classification": "Assault rifle (gas-operated, direct impingement)",
+    "cartridge": "5.56×45mm NATO",
+    "introductionYear": 1964,
+    "status": "in-service",
+    "description": "The M16 is the US military adaptation of the ArmaLite AR-15, a lightweight, small-calibre rifle using aluminium and composite materials and a direct-impingement gas system.",
+    "historicalOverview": "Eugene Stoner's AR-15 was developed at ArmaLite in the late 1950s and sold to Colt, and the US military adopted it in the 1960s as the M16. Early reliability problems in Vietnam led to the improved M16A1. Later A2 and A4 versions served through the late 20th century, and the M16 family has been produced in greater numbers than any other 5.56mm rifle.",
+    "variants": [
+      {
+        "name": "M16A1",
+        "note": "Forward assist and chrome-lined chamber"
+      },
+      {
+        "name": "M16A2",
+        "note": "Burst fire and heavier barrel"
+      },
+      {
+        "name": "M16A4",
+        "note": "Flat-top upper receiver"
+      },
+      {
+        "name": "M4 carbine",
+        "note": "Carbine derivative",
+        "linkedSlug": "m4-carbine"
+      }
+    ],
+    "related": [
+      "m4-carbine",
+      "ar-10",
+      "hk416"
+    ],
+    "featured": false,
+    "wikipedia": "M16 rifle",
+    "wikidata": "Q170318",
+    "refs": [
+      {
+        "title": "M16 rifle",
+        "publisher": "Encyclopaedia Britannica",
+        "url": "https://www.britannica.com/technology/M16-rifle",
+        "type": "encyclopedia"
+      }
+    ],
+    "disputed": {
+      "year": "Wikidata gives 1962 for service entry; this record follows the 1964 date for US military adoption."
+    },
+    "verification": {
+      "status": "verified",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer"
+      ],
+      "notes": "year differs from Wikidata (P729 1962 · record 1964)"
+    }
+  },
+  {
+    "slug": "m4-carbine",
+    "name": "M4 carbine",
+    "aliases": [
+      "M4",
+      "M4A1",
+      "M4 Carbine"
+    ],
+    "category": "assault-rifles",
+    "countries": [
+      "us"
+    ],
+    "manufacturers": [
+      {
+        "id": "colt",
+        "role": "manufacturer"
+      },
+      {
+        "id": "fn-herstal",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Carbine (gas-operated, direct impingement)",
+    "cartridge": "5.56×45mm NATO",
+    "introductionYear": 1994,
+    "status": "in-service",
+    "description": "The M4 is a shortened, lighter carbine derived from the M16A2, with a telescoping stock and a flat-top receiver for optics. The fully automatic M4A1 is the standard US Army individual weapon.",
+    "historicalOverview": "Colt developed the M4 from earlier carbine versions of the M16, and the US military adopted it in 1994. Its compact size suited vehicle crews and close-quarters use, and it gradually replaced the M16 as the US Army's and US Marine Corps' principal rifle. The fully automatic M4A1 later became the US Army standard.",
+    "variants": [
+      {
+        "name": "M4A1",
+        "note": "Fully automatic version"
+      }
+    ],
+    "family": null,
+    "related": [
+      "m16",
+      "hk416"
+    ],
+    "featured": false,
+    "wikipedia": "M4 carbine",
+    "wikidata": "Q214688",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "fn-f2000",
+    "name": "FN F2000",
+    "aliases": [
+      "F2000",
+      "FS2000"
+    ],
+    "category": "assault-rifles",
+    "countries": [
+      "be"
+    ],
+    "manufacturers": [
+      {
+        "id": "fn-herstal",
+        "role": "designer"
+      },
+      {
+        "id": "fn-herstal",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Bullpup assault rifle (gas-operated, rotating bolt)",
+    "cartridge": "5.56×45mm NATO",
+    "introductionYear": 2001,
+    "status": "in-service",
+    "description": "The F2000 is an ambidextrous bullpup rifle that ejects spent cases forward through a tube beside the barrel. It was designed as a modular weapon system with an integrated fire-control option.",
+    "historicalOverview": "FN Herstal unveiled the F2000 in 2001. It has been adopted by armed forces and special units in several countries, and a semi-automatic civilian version, the FS2000, was sold in the United States.",
+    "variants": [
+      {
+        "name": "F2000 Tactical",
+        "note": "Rail-mounted optics"
+      },
+      {
+        "name": "FS2000",
+        "note": "Semi-automatic civilian version"
+      }
+    ],
+    "related": [
+      "fn-p90",
+      "steyr-aug"
+    ],
+    "wikipedia": "FN F2000",
+    "wikidata": "Q498361",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "fn-scar-l",
+    "name": "FN SCAR-L",
+    "aliases": [
+      "SCAR-L",
+      "Mk 16",
+      "SCAR 16"
+    ],
+    "category": "assault-rifles",
+    "countries": [
+      "be",
+      "us"
+    ],
+    "manufacturers": [
+      {
+        "id": "fn-herstal",
+        "role": "designer"
+      },
+      {
+        "id": "fn-herstal",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Assault rifle (short-stroke gas piston)",
+    "cartridge": "5.56×45mm NATO",
+    "developmentPeriod": {
+      "start": 2004,
+      "end": null
+    },
+    "status": "in-service",
+    "description": "The SCAR-L is the 5.56mm version of FN's Special Operations Forces Combat Assault Rifle, with a folding, adjustable stock and quick-change barrels.",
+    "historicalOverview": "FN Herstal developed the SCAR family for a US Special Operations Command requirement and was selected in 2004. The 5.56mm version was designated Mk 16. USSOCOM later chose to concentrate procurement on the 7.62mm SCAR-H, but the SCAR-L has been adopted by several other armed forces.",
+    "variants": [
+      {
+        "name": "Mk 16",
+        "note": "USSOCOM designation"
+      },
+      {
+        "name": "SCAR-SC",
+        "note": "Subcompact carbine"
+      }
+    ],
+    "related": [
+      "fn-scar-h"
+    ],
+    "wikipedia": "FN SCAR",
+    "wikidata": "Q27671",
+    "refs": [],
+    "introductionYear": 2009,
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "steyr-aug",
+    "name": "Steyr AUG",
+    "aliases": [
+      "AUG",
+      "StG 77",
+      "Armee-Universal-Gewehr",
+      "F88 Austeyr"
+    ],
+    "category": "assault-rifles",
+    "countries": [
+      "at"
+    ],
+    "manufacturers": [
+      {
+        "id": "steyr-mannlicher",
+        "role": "designer"
+      },
+      {
+        "id": "steyr-mannlicher",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Bullpup assault rifle (gas-operated, rotating bolt)",
+    "cartridge": "5.56×45mm NATO",
+    "introductionYear": 1977,
+    "status": "in-service",
+    "description": "The AUG is a modular bullpup rifle with a polymer housing, an integrated optical sight and a quick-change barrel. It was one of the first bullpup rifles to see widespread military adoption.",
+    "historicalOverview": "Developed in the late 1960s and 1970s by Steyr-Daimler-Puch, the AUG was adopted by the Austrian Army in 1977 as the StG 77. It has since been adopted by many armed forces, including Australia, where it was licence-built as the F88 Austeyr.",
+    "variants": [
+      {
+        "name": "AUG A1",
+        "note": null
+      },
+      {
+        "name": "AUG A2",
+        "note": null
+      },
+      {
+        "name": "AUG A3",
+        "note": null
+      },
+      {
+        "name": "F88 Austeyr",
+        "note": "Australian licence-built version"
+      }
+    ],
+    "related": [
+      "fn-f2000",
+      "famas",
+      "tavor-tar-21"
+    ],
+    "wikipedia": "Steyr AUG",
+    "wikidata": "Q221711",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "famas",
+    "name": "FAMAS",
+    "aliases": [
+      "FAMAS F1",
+      "FAMAS G2",
+      "Le Clairon"
+    ],
+    "category": "assault-rifles",
+    "countries": [
+      "fr"
+    ],
+    "manufacturers": [
+      {
+        "id": "mas",
+        "role": "designer"
+      },
+      {
+        "id": "mas",
+        "role": "manufacturer"
+      }
+    ],
+    "designers": [
+      "Paul Téllie"
+    ],
+    "classification": "Bullpup assault rifle (lever-delayed blowback)",
+    "cartridge": "5.56×45mm NATO",
+    "introductionYear": 1978,
+    "status": "limited-service",
+    "description": "The FAMAS is a French bullpup rifle with a lever-delayed blowback action and a distinctive carrying handle over the receiver. French troops nicknamed it 'Le Clairon' (the bugle).",
+    "historicalOverview": "Designed at the Saint-Étienne arsenal under Paul Téllie, the FAMAS F1 was adopted by the French armed forces in 1978. The G2 version later adopted a NATO-standard magazine well. From 2017 the French Army began replacing it with the HK416F.",
+    "variants": [
+      {
+        "name": "FAMAS F1",
+        "note": null
+      },
+      {
+        "name": "FAMAS G2",
+        "note": "NATO-standard magazine"
+      },
+      {
+        "name": "FAMAS FELIN",
+        "note": "Infantry modernisation fit"
+      }
+    ],
+    "related": [
+      "hk416",
+      "steyr-aug"
+    ],
+    "wikipedia": "FAMAS",
+    "wikidata": "Q219757",
+    "refs": [],
+    "disputed": {
+      "year": "Wikidata gives 1981 for service entry; this record follows the 1978 French Army adoption date."
+    },
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer"
+      ],
+      "notes": "year differs from Wikidata (P729 1981 · record 1978); no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "tavor-tar-21",
+    "name": "IWI Tavor TAR-21",
+    "aliases": [
+      "Tavor",
+      "TAR-21",
+      "X95",
+      "Tavor X95",
+      "MTAR-21"
+    ],
+    "category": "assault-rifles",
+    "countries": [
+      "il"
+    ],
+    "manufacturers": [
+      {
+        "id": "imi",
+        "role": "designer"
+      },
+      {
+        "id": "iwi",
+        "role": "manufacturer"
+      }
+    ],
+    "designers": [
+      "Zalmen Shebs"
+    ],
+    "classification": "Bullpup assault rifle (gas-operated, rotating bolt)",
+    "cartridge": "5.56×45mm NATO",
+    "introductionYear": 2001,
+    "status": "in-service",
+    "description": "The Tavor TAR-21 is an Israeli bullpup assault rifle designed for urban and mechanised infantry use. It is compact enough for vehicle crews while keeping a full-length barrel.",
+    "historicalOverview": "Developed by Israel Military Industries in the 1990s, the Tavor was selected by the Israel Defense Forces at the start of the 2000s. It later became the IDF's standard infantry rifle in its X95 form. The design is produced by IWI and is used by forces in several countries, including Indian special forces units.",
+    "variants": [
+      {
+        "name": "CTAR-21",
+        "note": "Compact"
+      },
+      {
+        "name": "STAR-21",
+        "note": "Designated marksman"
+      },
+      {
+        "name": "Tavor X95 (MTAR-21)",
+        "note": "Micro version, now IDF standard"
+      }
+    ],
+    "related": [
+      "imi-galil",
+      "negev"
+    ],
+    "wikipedia": "IWI Tavor",
+    "wikidata": "Q458763",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "qbz-95",
+    "name": "QBZ-95",
+    "aliases": [
+      "Type 95",
+      "QBZ-95-1",
+      "QBZ-97"
+    ],
+    "category": "assault-rifles",
+    "countries": [
+      "cn"
+    ],
+    "classification": "Bullpup assault rifle (gas-operated, rotating bolt)",
+    "cartridge": "5.8×42mm",
+    "status": "in-service",
+    "description": "The QBZ-95 is a Chinese bullpup assault rifle chambered for the indigenous 5.8×42mm cartridge. It is part of a family of weapons that includes a carbine and a light support weapon.",
+    "historicalOverview": "The QBZ-95 was developed in the 1990s and first appeared publicly with Chinese troops in Hong Kong in 1997. An improved QBZ-95-1 followed, and an export version chambered for 5.56×45mm NATO was designated QBZ-97. The People's Liberation Army has begun replacing it with the conventional-layout QBZ-191. Manufacturer attribution is not confirmed in the sources consulted.",
+    "variants": [
+      {
+        "name": "QBZ-95-1",
+        "note": "Improved model"
+      },
+      {
+        "name": "QBZ-97",
+        "note": "5.56×45mm NATO export model"
+      },
+      {
+        "name": "QBB-95",
+        "note": "Light support weapon"
+      }
+    ],
+    "related": [],
+    "wikipedia": "QBZ-95",
+    "wikidata": "Q290942",
+    "refs": [],
+    "introductionYear": 1997,
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "insas",
+    "name": "INSAS rifle",
+    "aliases": [
+      "INSAS",
+      "Indian Small Arms System",
+      "1B1"
+    ],
+    "category": "assault-rifles",
+    "countries": [
+      "in"
+    ],
+    "manufacturers": [
+      {
+        "id": "drdo",
+        "role": "developer"
+      },
+      {
+        "id": "ordnance-factory-board",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Assault rifle (gas-operated, rotating bolt)",
+    "cartridge": "5.56×45mm NATO",
+    "introductionYear": 1998,
+    "status": "in-service",
+    "description": "The INSAS rifle is the Indian-designed 5.56mm rifle of the Indian Small Arms System, a family that also includes a light machine gun.",
+    "historicalOverview": "The INSAS family was developed in the 1980s and 1990s by DRDO's Armament Research and Development Establishment and produced by the Ordnance Factories, including the Rifle Factory Ishapore. It entered service with the Indian Army in the late 1990s, replacing the 7.62mm 1A SLR. India has since procured the AK-203 and SIG716 to supplement and replace it.",
+    "variants": [
+      {
+        "name": "INSAS LMG",
+        "note": "Light machine gun"
+      },
+      {
+        "name": "Excalibur",
+        "note": "Improved derivative"
+      },
+      {
+        "name": "Kalantak",
+        "note": "Compact carbine"
+      }
+    ],
+    "related": [
+      "ak-203",
+      "sig716",
+      "fn-fal"
+    ],
+    "wikipedia": "INSAS rifle",
+    "wikidata": "Q1356080",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "sig-mcx",
+    "name": "SIG MCX",
+    "aliases": [
+      "MCX",
+      "MCX Rattler",
+      "MCX Spear",
+      "XM7"
+    ],
+    "category": "assault-rifles",
+    "countries": [
+      "us"
+    ],
+    "manufacturers": [
+      {
+        "id": "sig-sauer",
+        "role": "designer"
+      },
+      {
+        "id": "sig-sauer",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Assault rifle (short-stroke gas piston)",
+    "cartridge": "5.56×45mm NATO, .300 AAC Blackout (Spear: 6.8×51mm)",
+    "introductionYear": 2015,
+    "status": "in-service",
+    "description": "The MCX is a family of piston-operated rifles and carbines designed for modularity and quick calibre conversion. It is optimised for suppressed use with the .300 AAC Blackout cartridge.",
+    "historicalOverview": "SIG Sauer introduced the MCX in 2015. In 2022 the US Army selected a derivative, the MCX Spear, as the XM7 rifle of its Next Generation Squad Weapon programme, chambered for the new 6.8×51mm cartridge.",
+    "variants": [
+      {
+        "name": "MCX Rattler",
+        "note": "Compact personal defence weapon"
+      },
+      {
+        "name": "MCX Spear / XM7",
+        "note": "US Army Next Generation Squad Weapon rifle"
+      }
+    ],
+    "related": [
+      "m4-carbine",
+      "sig716"
+    ],
+    "wikipedia": "SIG MCX",
+    "wikidata": "Q24894226",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "hk416",
+    "name": "Heckler & Koch HK416",
+    "aliases": [
+      "HK416",
+      "M27 IAR",
+      "HK416F",
+      "HK416 A5"
+    ],
+    "category": "assault-rifles",
+    "countries": [
+      "de"
+    ],
+    "manufacturers": [
+      {
+        "id": "heckler-koch",
+        "role": "designer"
+      },
+      {
+        "id": "heckler-koch",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Assault rifle (short-stroke gas piston)",
+    "cartridge": "5.56×45mm NATO",
+    "developmentPeriod": {
+      "start": 2001,
+      "end": 2004
+    },
+    "status": "in-service",
+    "description": "The HK416 combines the ergonomics of the AR-15/M4 family with a short-stroke gas-piston system derived from the G36. The system is intended to improve reliability.",
+    "historicalOverview": "Heckler & Koch developed the HK416 in the early 2000s, initially for US special-operations users. It was later adopted by Norway, by the US Marine Corps as the M27 Infantry Automatic Rifle, and by France, where the HK416F replaced the FAMAS.",
+    "variants": [
+      {
+        "name": "M27 IAR",
+        "note": "US Marine Corps automatic rifle"
+      },
+      {
+        "name": "HK416F",
+        "note": "French service version"
+      },
+      {
+        "name": "HK416 A5",
+        "note": null
+      },
+      {
+        "name": "HK417",
+        "note": "7.62mm counterpart",
+        "linkedSlug": "hk417"
+      }
+    ],
+    "related": [
+      "m4-carbine",
+      "hk-g36",
+      "hk417",
+      "famas"
+    ],
+    "featured": true,
+    "wikipedia": "Heckler & Koch HK416",
+    "wikidata": "Q741107",
+    "refs": [],
+    "introductionYear": 2005,
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "hk-g36",
+    "name": "Heckler & Koch G36",
+    "aliases": [
+      "G36",
+      "G36K",
+      "G36C",
+      "Gewehr 36"
+    ],
+    "category": "assault-rifles",
+    "countries": [
+      "de"
+    ],
+    "manufacturers": [
+      {
+        "id": "heckler-koch",
+        "role": "designer"
+      },
+      {
+        "id": "heckler-koch",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Assault rifle (short-stroke gas piston)",
+    "cartridge": "5.56×45mm NATO",
+    "introductionYear": 1997,
+    "status": "in-service",
+    "description": "The G36 is a lightweight rifle that makes extensive use of glass-fibre-reinforced polymer and has an integrated optical sight and carrying handle. It was the Bundeswehr's standard rifle for more than two decades.",
+    "historicalOverview": "Heckler & Koch developed the G36 in the 1990s after the cancellation of the caseless-ammunition G11. The Bundeswehr adopted it in 1997, and it was exported widely. Germany later selected a variant of the HK416 as its successor.",
+    "variants": [
+      {
+        "name": "G36K",
+        "note": "Carbine"
+      },
+      {
+        "name": "G36C",
+        "note": "Compact"
+      },
+      {
+        "name": "MG36",
+        "note": "Light support variant"
+      }
+    ],
+    "related": [
+      "hk416"
+    ],
+    "wikipedia": "Heckler & Koch G36",
+    "wikidata": "Q172295",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "imi-galil",
+    "name": "IMI Galil",
+    "aliases": [
+      "Galil",
+      "Galil ARM",
+      "Galil SAR",
+      "Galil ACE"
+    ],
+    "category": "assault-rifles",
+    "countries": [
+      "il"
+    ],
+    "manufacturers": [
+      {
+        "id": "imi",
+        "role": "designer"
+      },
+      {
+        "id": "imi",
+        "role": "manufacturer"
+      }
+    ],
+    "designers": [
+      "Yisrael Galil",
+      "Yaacov Lior"
+    ],
+    "classification": "Assault rifle (gas-operated, rotating bolt)",
+    "cartridge": "5.56×45mm NATO (also 7.62×51mm NATO)",
+    "introductionYear": 1972,
+    "status": "limited-service",
+    "description": "The Galil is an Israeli rifle whose operating system was derived from the Kalashnikov action. It was offered in rifle, short-rifle and light-support configurations with an integral bipod and bottle-opener.",
+    "historicalOverview": "Developed in the late 1960s by Yisrael Galil and Yaacov Lior, and influenced by Finland's Valmet Rk 62, the Galil was adopted by the Israel Defense Forces in the early 1970s. It was later largely replaced in IDF service by the M16 family and the Tavor. A modernised Galil ACE remains in production by IWI.",
+    "variants": [
+      {
+        "name": "Galil ARM",
+        "note": "Automatic rifle with bipod"
+      },
+      {
+        "name": "Galil SAR",
+        "note": "Short rifle"
+      },
+      {
+        "name": "Galil ACE",
+        "note": "Modernised IWI version"
+      }
+    ],
+    "related": [
+      "ak-47",
+      "tavor-tar-21"
+    ],
+    "wikipedia": "IWI Galil",
+    "wikidata": "Q276093",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "sa80",
+    "name": "SA80",
+    "aliases": [
+      "L85",
+      "L85A2",
+      "L85A3",
+      "SA80A2"
+    ],
+    "category": "assault-rifles",
+    "countries": [
+      "gb"
+    ],
+    "manufacturers": [
+      {
+        "id": "rsaf-enfield",
+        "role": "designer"
+      }
+    ],
+    "classification": "Bullpup assault rifle (gas-operated, rotating bolt)",
+    "cartridge": "5.56×45mm NATO",
+    "introductionYear": 1985,
+    "status": "in-service",
+    "description": "The SA80 is the British Army's family of bullpup small arms. Its principal member is the L85 individual weapon, normally issued with an optical sight.",
+    "historicalOverview": "Designed at the Royal Small Arms Factory, Enfield, the L85A1 entered service in the mid-1980s, replacing the L1A1 SLR and Sterling. Persistent reliability problems led to an extensive rebuild by Heckler & Koch in the early 2000s, producing the L85A2. The L85A3 followed later.",
+    "variants": [
+      {
+        "name": "L85A2",
+        "note": "Rebuilt by Heckler & Koch"
+      },
+      {
+        "name": "L85A3",
+        "note": null
+      },
+      {
+        "name": "L86 LSW",
+        "note": "Light support weapon"
+      },
+      {
+        "name": "L22",
+        "note": "Carbine"
+      }
+    ],
+    "related": [
+      "sterling-smg",
+      "fn-fal"
+    ],
+    "wikipedia": "SA80",
+    "wikidata": "Q749038",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "stg-44",
+    "name": "StG 44",
+    "aliases": [
+      "Sturmgewehr 44",
+      "MP 43",
+      "MP 44"
+    ],
+    "category": "assault-rifles",
+    "countries": [
+      "de"
+    ],
+    "historicalOrigin": "Germany (Second World War era)",
+    "manufacturers": [
+      {
+        "id": "haenel",
+        "role": "designer"
+      },
+      {
+        "id": "haenel",
+        "role": "manufacturer"
+      }
+    ],
+    "designers": [
+      "Hugo Schmeisser"
+    ],
+    "classification": "Assault rifle (gas-operated, tilting bolt)",
+    "cartridge": "7.92×33mm Kurz",
+    "introductionYear": 1943,
+    "status": "retired",
+    "description": "The StG 44 was a selective-fire rifle firing an intermediate cartridge. It is widely regarded as the first mass-produced assault rifle and a major influence on post-war designs.",
+    "historicalOverview": "Developed by Hugo Schmeisser at C.G. Haenel, the weapon entered service as the MP 43 and was later redesignated MP 44 and then StG 44 ('assault rifle 44'). The term 'assault rifle' derives from this name. Its combination of an intermediate cartridge and automatic fire shaped the rifles of the Cold War.",
+    "variants": [
+      {
+        "name": "MP 43",
+        "note": "Initial designation"
+      },
+      {
+        "name": "MP 44",
+        "note": null
+      }
+    ],
+    "related": [
+      "mp40",
+      "ak-47",
+      "mg-42"
+    ],
+    "wikipedia": "StG 44",
+    "wikidata": "Q151877",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "howa-type-89",
+    "name": "Howa Type 89",
+    "aliases": [
+      "Type 89",
+      "89 Shiki"
+    ],
+    "category": "assault-rifles",
+    "countries": [
+      "jp"
+    ],
+    "manufacturers": [
+      {
+        "id": "howa",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Assault rifle (gas-operated, rotating bolt)",
+    "cartridge": "5.56×45mm NATO",
+    "introductionYear": 1989,
+    "status": "in-service",
+    "description": "The Type 89 is the 5.56mm service rifle of the Japan Self-Defense Forces, manufactured by Howa Machinery.",
+    "historicalOverview": "Adopted in 1989 to replace the 7.62mm Type 64, the Type 89 became the standard rifle of the Japan Ground Self-Defense Force. From 2020 it began to be supplemented and replaced by the Howa Type 20.",
+    "variants": [
+      {
+        "name": "Type 89-F",
+        "note": "Folding-stock version"
+      }
+    ],
+    "related": [],
+    "wikipedia": "Howa Type 89",
+    "wikidata": "Q241837",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "daewoo-k2",
+    "name": "Daewoo K2",
+    "aliases": [
+      "K2",
+      "K2C1"
+    ],
+    "category": "assault-rifles",
+    "countries": [
+      "kr"
+    ],
+    "manufacturers": [
+      {
+        "id": "snt-motiv",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Assault rifle (gas-operated, rotating bolt)",
+    "cartridge": "5.56×45mm NATO",
+    "status": "in-service",
+    "description": "The K2 is the standard service rifle of the Republic of Korea Armed Forces, developed domestically in the late 1970s and early 1980s.",
+    "historicalOverview": "South Korea's Agency for Defense Development designed the K2 to replace licence-built M16s and give the country an indigenous rifle. Production was carried out by Daewoo Precision Industries, now SNT Motiv. An improved K2C1 with a rail system was later introduced.",
+    "variants": [
+      {
+        "name": "K2C",
+        "note": "Carbine"
+      },
+      {
+        "name": "K2C1",
+        "note": "Improved model with rails"
+      }
+    ],
+    "related": [
+      "m16"
+    ],
+    "wikipedia": "Daewoo Precision Industries K2",
+    "wikidata": "Q486020",
+    "refs": [],
+    "introductionYear": 1985,
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "ak-203",
+    "name": "AK-203",
+    "aliases": [
+      "AK203",
+      "Sher",
+      "AK-200 series"
+    ],
+    "category": "assault-rifles",
+    "countries": [
+      "ru",
+      "in"
+    ],
+    "manufacturers": [
+      {
+        "id": "kalashnikov-concern",
+        "role": "designer"
+      },
+      {
+        "id": "indo-russia-rifles",
+        "role": "licensed-producer"
+      }
+    ],
+    "classification": "Assault rifle (gas-operated, rotating bolt)",
+    "cartridge": "7.62×39mm",
+    "status": "in-service",
+    "description": "The AK-203 is a 7.62×39mm member of Kalashnikov's AK-200 series, with modern rails and an adjustable stock. It is manufactured in India for the Indian armed forces.",
+    "historicalOverview": "India selected the AK-203 to supplement and replace the INSAS rifle, and production was assigned to Indo-Russia Rifles Private Limited, a joint venture at Korwa in Uttar Pradesh. A contract for local manufacture was concluded in 2021.",
+    "variants": [],
+    "related": [
+      "ak-12",
+      "insas",
+      "akm"
+    ],
+    "wikipedia": "AK-203",
+    "wikidata": "Q109236235",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  }
+]

@@ -1,0 +1,318 @@
+[
+  {
+    "slug": "harpoon",
+    "name": "Harpoon",
+    "aliases": [
+      "AGM-84",
+      "RGM-84",
+      "UGM-84",
+      "Harpoon Block II",
+      "SLAM-ER"
+    ],
+    "category": "anti-ship-missiles",
+    "secondaryCategories": [
+      "cruise-missiles"
+    ],
+    "countries": [
+      "us"
+    ],
+    "manufacturers": [
+      {
+        "id": "boeing",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Subsonic anti-ship cruise missile (turbojet), air-, ship- and submarine-launched",
+    "introductionYear": 1977,
+    "status": "in-service",
+    "description": "Harpoon is an all-weather, sea-skimming, subsonic anti-ship cruise missile that can be launched from aircraft, surface ships, submarines and coastal batteries.",
+    "historicalOverview": "Developed by McDonnell Douglas, Harpoon entered US service in the late 1970s and became one of the most widely deployed anti-ship missiles in the world. Production passed to Boeing after the 1997 merger. Derived land-attack versions include SLAM and SLAM-ER, and Block II added land-strike capability.",
+    "variants": [
+      {
+        "name": "Block IC",
+        "note": null
+      },
+      {
+        "name": "Block II",
+        "note": "GPS-aided, land-strike capable"
+      },
+      {
+        "name": "AGM-84E SLAM / AGM-84H SLAM-ER",
+        "note": "Land-attack derivatives"
+      }
+    ],
+    "related": [
+      "exocet",
+      "naval-strike-missile",
+      "tomahawk"
+    ],
+    "wikipedia": "Harpoon (missile)",
+    "wikidata": "Q331436",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "exocet",
+    "name": "Exocet",
+    "aliases": [
+      "MM38",
+      "AM39",
+      "SM39",
+      "MM40",
+      "MM40 Block 3"
+    ],
+    "category": "anti-ship-missiles",
+    "countries": [
+      "fr"
+    ],
+    "manufacturers": [
+      {
+        "id": "aerospatiale",
+        "role": "developer"
+      },
+      {
+        "id": "mbda",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Subsonic sea-skimming anti-ship missile (ship-, air- and submarine-launched)",
+    "status": "in-service",
+    "description": "Exocet is a French family of sea-skimming anti-ship missiles launched from ships, aircraft and submarines. It became internationally known after its use in the 1982 Falklands War.",
+    "historicalOverview": "Developed by Aérospatiale from the late 1960s, the ship-launched MM38 entered service in the 1970s, followed by the air-launched AM39 and the submarine-launched SM39. Air-launched Exocets sank HMS Sheffield and the Atlantic Conveyor in 1982. MBDA continues development with the MM40 Block 3 and its successors.",
+    "variants": [
+      {
+        "name": "MM38",
+        "note": "Original ship-launched version"
+      },
+      {
+        "name": "AM39",
+        "note": "Air-launched"
+      },
+      {
+        "name": "SM39",
+        "note": "Submarine-launched"
+      },
+      {
+        "name": "MM40 Block 3",
+        "note": null
+      }
+    ],
+    "related": [
+      "harpoon",
+      "rbs-15"
+    ],
+    "wikipedia": "Exocet",
+    "wikidata": "Q150570",
+    "refs": [
+      {
+        "title": "Exocet family — product page",
+        "publisher": "MBDA",
+        "url": "https://www.mbda-systems.com/products/deep-strike/exocet-family",
+        "type": "manufacturer"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer"
+      ],
+      "notes": null
+    }
+  },
+  {
+    "slug": "p-800-oniks",
+    "name": "P-800 Oniks",
+    "aliases": [
+      "Oniks",
+      "Yakhont",
+      "SS-N-26 Strobile",
+      "Bastion-P",
+      "3M55"
+    ],
+    "category": "anti-ship-missiles",
+    "secondaryCategories": [
+      "cruise-missiles"
+    ],
+    "countries": [
+      "ru"
+    ],
+    "manufacturers": [
+      {
+        "id": "npo-mashinostroyeniya",
+        "role": "developer"
+      }
+    ],
+    "classification": "Supersonic anti-ship cruise missile (ramjet)",
+    "status": "in-service",
+    "description": "The P-800 Oniks is a Russian supersonic, ramjet-powered anti-ship cruise missile, deployed on ships, submarines and the coastal Bastion-P system. It provided the basis for the Indo-Russian BrahMos.",
+    "historicalOverview": "Developed by NPO Mashinostroyeniya from the 1980s, the Oniks entered Russian service around the turn of the 2000s and was exported as the Yakhont. Its design was adapted by BrahMos Aerospace to create BrahMos.",
+    "variants": [
+      {
+        "name": "Yakhont",
+        "note": "Export version"
+      },
+      {
+        "name": "Bastion-P",
+        "note": "Coastal-defence system"
+      }
+    ],
+    "related": [
+      "brahmos",
+      "zircon",
+      "kalibr"
+    ],
+    "wikipedia": "P-800 Oniks",
+    "wikidata": "Q1475405",
+    "refs": [],
+    "introductionYear": 2002,
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "naval-strike-missile",
+    "name": "Naval Strike Missile",
+    "aliases": [
+      "NSM",
+      "RGM-184",
+      "Joint Strike Missile",
+      "JSM"
+    ],
+    "category": "anti-ship-missiles",
+    "countries": [
+      "no"
+    ],
+    "manufacturers": [
+      {
+        "id": "kongsberg",
+        "role": "developer"
+      },
+      {
+        "id": "kongsberg",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Subsonic low-observable anti-ship and land-attack missile",
+    "status": "in-service",
+    "description": "The Naval Strike Missile is a Norwegian low-observable, sea-skimming anti-ship missile with an imaging infrared seeker. It is used by the Royal Norwegian Navy, the US Navy and Marine Corps, and other countries.",
+    "historicalOverview": "Developed by Kongsberg as a successor to the Penguin, NSM entered Norwegian service in the 2010s. It was selected by the US Navy for its littoral combat ships and frigates as the RGM-184 and by the US Marine Corps for ground-based launchers. An air-launched derivative, the Joint Strike Missile, was developed for the F-35.",
+    "variants": [
+      {
+        "name": "RGM-184A",
+        "note": "US designation"
+      },
+      {
+        "name": "Joint Strike Missile (JSM)",
+        "note": "Air-launched derivative"
+      }
+    ],
+    "related": [
+      "harpoon",
+      "rbs-15"
+    ],
+    "wikipedia": "Naval Strike Missile",
+    "wikidata": "Q282470",
+    "refs": [],
+    "introductionYear": 2012,
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "rbs-15",
+    "name": "RBS 15",
+    "aliases": [
+      "RBS-15",
+      "Robot 15",
+      "RBS 15 Mk3",
+      "RBS 15 Gungnir"
+    ],
+    "category": "anti-ship-missiles",
+    "countries": [
+      "se"
+    ],
+    "manufacturers": [
+      {
+        "id": "saab",
+        "role": "developer"
+      },
+      {
+        "id": "saab",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Subsonic anti-ship missile (turbojet), ship-, air- and land-launched",
+    "status": "in-service",
+    "description": "The RBS 15 is a Swedish long-range, fire-and-forget anti-ship missile launched from ships, aircraft and coastal batteries.",
+    "historicalOverview": "Developed by Saab from the late 1970s, the RBS 15 entered Swedish service in the 1980s. Improved Mk2 and Mk3 versions followed, the latter developed with Germany's Diehl, and the new-generation RBS 15 Gungnir (Mk4) was developed for the Swedish armed forces.",
+    "variants": [
+      {
+        "name": "RBS 15 Mk2",
+        "note": null
+      },
+      {
+        "name": "RBS 15 Mk3",
+        "note": "Developed with Diehl"
+      },
+      {
+        "name": "RBS 15 Gungnir (Mk4)",
+        "note": null
+      }
+    ],
+    "related": [
+      "exocet",
+      "naval-strike-missile"
+    ],
+    "wikipedia": "RBS 15",
+    "wikidata": "Q913591",
+    "refs": [
+      {
+        "title": "RBS15 family — product page",
+        "publisher": "Saab",
+        "url": "https://www.saab.com/products/the-rbs15-family",
+        "type": "manufacturer"
+      }
+    ],
+    "introductionYear": 1985,
+    "verification": {
+      "status": "verified",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": null
+    }
+  }
+]

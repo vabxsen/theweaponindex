@@ -1,0 +1,691 @@
+[
+  {
+    "slug": "fn-minimi",
+    "name": "FN Minimi",
+    "aliases": [
+      "Minimi",
+      "M249",
+      "M249 SAW",
+      "Mk 46",
+      "Mk 48",
+      "L110A1"
+    ],
+    "category": "machine-guns",
+    "countries": [
+      "be"
+    ],
+    "manufacturers": [
+      {
+        "id": "fn-herstal",
+        "role": "designer"
+      },
+      {
+        "id": "fn-herstal",
+        "role": "manufacturer"
+      }
+    ],
+    "designers": [
+      "Ernest Vervier"
+    ],
+    "classification": "Light machine gun / squad automatic weapon (gas-operated)",
+    "cartridge": "5.56×45mm NATO (also 7.62×51mm NATO)",
+    "status": "in-service",
+    "description": "The Minimi is a gas-operated light machine gun that can feed from linked belts or from standard rifle magazines. It is used by the US military as the M249 Squad Automatic Weapon.",
+    "historicalOverview": "FN Herstal developed the Minimi in the 1970s. It was adopted by the US armed forces as the M249 SAW in the 1980s and later by the British, Australian, Canadian and many other forces. A 7.62mm version was introduced later.",
+    "variants": [
+      {
+        "name": "M249 SAW",
+        "note": "US military version"
+      },
+      {
+        "name": "Mk 46 / Mk 48",
+        "note": "US special-operations versions (5.56 / 7.62mm)"
+      },
+      {
+        "name": "Minimi 7.62",
+        "note": null
+      },
+      {
+        "name": "F89",
+        "note": "Australian version"
+      }
+    ],
+    "related": [
+      "fn-mag",
+      "negev",
+      "rpk"
+    ],
+    "wikipedia": "FN Minimi",
+    "wikidata": "Q844707",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "fn-mag",
+    "name": "FN MAG",
+    "aliases": [
+      "MAG",
+      "M240",
+      "M240B",
+      "L7A2",
+      "Mitrailleuse d'Appui Général",
+      "GPMG"
+    ],
+    "category": "machine-guns",
+    "countries": [
+      "be"
+    ],
+    "manufacturers": [
+      {
+        "id": "fn-herstal",
+        "role": "designer"
+      },
+      {
+        "id": "fn-herstal",
+        "role": "manufacturer"
+      },
+      {
+        "id": "ordnance-factory-board",
+        "role": "licensed-producer"
+      }
+    ],
+    "designers": [
+      "Ernest Vervier"
+    ],
+    "classification": "General-purpose machine gun (gas-operated)",
+    "cartridge": "7.62×51mm NATO",
+    "introductionYear": 1958,
+    "status": "in-service",
+    "description": "The MAG (Mitrailleuse d'Appui Général) is a belt-fed, gas-operated general-purpose machine gun. It is in service with more than 80 countries, including as the US M240 and the British L7.",
+    "historicalOverview": "Designed at FN by Ernest Vervier in the 1950s, the MAG combined features of the Browning Automatic Rifle and the MG 42. It was adopted by Belgium and quickly spread through NATO and the Commonwealth. The United States adopted it as the M240, and India's Ordnance Factories produced it under licence.",
+    "variants": [
+      {
+        "name": "M240 / M240B / M240L",
+        "note": "US versions"
+      },
+      {
+        "name": "L7A2",
+        "note": "British general-purpose machine gun"
+      },
+      {
+        "name": "MAG 58",
+        "note": null
+      }
+    ],
+    "related": [
+      "fn-minimi",
+      "mg-42",
+      "m60"
+    ],
+    "wikipedia": "FN MAG",
+    "wikidata": "Q842066",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "pk-machine-gun",
+    "name": "PK machine gun",
+    "aliases": [
+      "PKM",
+      "PK",
+      "Pulemyot Kalashnikova",
+      "PKT",
+      "Pecheneg"
+    ],
+    "category": "machine-guns",
+    "countries": [
+      "ru"
+    ],
+    "historicalOrigin": "Soviet Union",
+    "designers": [
+      "Mikhail Kalashnikov"
+    ],
+    "classification": "General-purpose machine gun (gas-operated)",
+    "cartridge": "7.62×54mmR",
+    "introductionYear": 1961,
+    "status": "in-service",
+    "description": "The PK is a belt-fed general-purpose machine gun designed by Mikhail Kalashnikov's team. Its lightened PKM version, introduced in 1969, is one of the most widely used machine guns in the world.",
+    "historicalOverview": "Adopted by the Soviet Union in 1961, the PK replaced earlier SG-43 and RP-46 machine guns. The modernised, lighter PKM followed in 1969. Tank-mounted (PKT) and Russian modernised (PKP Pecheneg) variants followed, and the design was widely exported and licence-built.",
+    "variants": [
+      {
+        "name": "PKM",
+        "note": "Lightened 1969 modernisation"
+      },
+      {
+        "name": "PKT",
+        "note": "Vehicle-mounted"
+      },
+      {
+        "name": "PKP Pecheneg",
+        "note": "Russian modernisation"
+      }
+    ],
+    "related": [
+      "rpk",
+      "fn-mag"
+    ],
+    "wikipedia": "PK machine gun",
+    "wikidata": "Q159495",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "rpk",
+    "name": "RPK",
+    "aliases": [
+      "Ruchnoy Pulemyot Kalashnikova",
+      "RPKS",
+      "RPK-74"
+    ],
+    "category": "machine-guns",
+    "countries": [
+      "ru"
+    ],
+    "historicalOrigin": "Soviet Union",
+    "manufacturers": [
+      {
+        "id": "molot",
+        "role": "manufacturer"
+      }
+    ],
+    "designers": [
+      "Mikhail Kalashnikov"
+    ],
+    "classification": "Light machine gun (gas-operated, magazine-fed)",
+    "cartridge": "7.62×39mm",
+    "introductionYear": 1961,
+    "status": "in-service",
+    "description": "The RPK is a light machine gun derived from the AKM, with a longer, heavier barrel, a bipod and larger magazines.",
+    "historicalOverview": "Adopted by the Soviet Union in the early 1960s to replace the RPD, the RPK shares much of its design with the AKM, which simplified training and logistics. A 5.45mm RPK-74 accompanied the AK-74.",
+    "variants": [
+      {
+        "name": "RPKS",
+        "note": "Folding stock"
+      },
+      {
+        "name": "RPK-74",
+        "note": "5.45×39mm"
+      }
+    ],
+    "related": [
+      "akm",
+      "ak-74",
+      "pk-machine-gun",
+      "fn-minimi"
+    ],
+    "wikipedia": "RPK",
+    "wikidata": "Q741087",
+    "refs": [],
+    "disputed": {
+      "year": "Wikidata gives 1959 for service entry; this record follows the 1961 adoption and start of production."
+    },
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer"
+      ],
+      "notes": "year differs from Wikidata (P729 1959 · record 1961); no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "m2-browning",
+    "name": "M2 Browning",
+    "aliases": [
+      "M2",
+      "M2HB",
+      "Ma Deuce",
+      "Browning .50",
+      "M2A1"
+    ],
+    "category": "machine-guns",
+    "countries": [
+      "us"
+    ],
+    "manufacturers": [
+      {
+        "id": "fn-herstal",
+        "role": "manufacturer"
+      }
+    ],
+    "designers": [
+      "John Browning"
+    ],
+    "classification": "Heavy machine gun (short-recoil)",
+    "cartridge": ".50 BMG (12.7×99mm NATO)",
+    "introductionYear": 1933,
+    "status": "in-service",
+    "description": "The M2 is a belt-fed, recoil-operated heavy machine gun designed by John Browning. Its basic design has served for nine decades on vehicles, aircraft, ships and tripods.",
+    "historicalOverview": "Browning developed a .50-calibre machine gun at the end of the First World War, and the improved M2 was adopted in 1933. The heavy-barrel M2HB became one of the most widely used heavy machine guns in the world, produced by several manufacturers including FN Herstal. The US military later adopted the improved M2A1 with a quick-change barrel.",
+    "variants": [
+      {
+        "name": "M2HB",
+        "note": "Heavy barrel"
+      },
+      {
+        "name": "M2A1",
+        "note": "Quick-change barrel"
+      },
+      {
+        "name": "AN/M2",
+        "note": "Aircraft version"
+      }
+    ],
+    "related": [
+      "nsv",
+      "dshk"
+    ],
+    "wikipedia": "M2 Browning",
+    "wikidata": "Q218932",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "mg3",
+    "name": "MG3",
+    "aliases": [
+      "MG 3",
+      "MG1",
+      "Maschinengewehr 3"
+    ],
+    "category": "machine-guns",
+    "countries": [
+      "de"
+    ],
+    "historicalOrigin": "West Germany",
+    "manufacturers": [
+      {
+        "id": "rheinmetall",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "General-purpose machine gun (short-recoil, roller-locked)",
+    "cartridge": "7.62×51mm NATO",
+    "status": "in-service",
+    "description": "The MG3 is a West German general-purpose machine gun derived from the Second World War MG 42, rechambered for 7.62×51mm NATO.",
+    "historicalOverview": "After the Bundeswehr was founded, the MG 42 design was revived in 7.62mm NATO, first as the MG1 and then in refined form as the MG3, produced by Rheinmetall. It was widely exported and licence-built. In German service it is being replaced by the Heckler & Koch MG5.",
+    "variants": [
+      {
+        "name": "MG1",
+        "note": "Predecessor"
+      },
+      {
+        "name": "MG3A1",
+        "note": "Vehicle version"
+      }
+    ],
+    "related": [
+      "mg-42",
+      "fn-mag"
+    ],
+    "wikipedia": "MG3 machine gun",
+    "wikidata": "Q842031",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "nsv",
+    "name": "NSV",
+    "aliases": [
+      "NSV-12.7",
+      "Utyos",
+      "NSVT"
+    ],
+    "category": "machine-guns",
+    "countries": [
+      "ru"
+    ],
+    "historicalOrigin": "Soviet Union",
+    "designers": [
+      "Grigory Nikitin",
+      "Yuri Sokolov",
+      "Vladimir Volkov"
+    ],
+    "classification": "Heavy machine gun (gas-operated)",
+    "cartridge": "12.7×108mm",
+    "introductionYear": 1971,
+    "status": "limited-service",
+    "description": "The NSV is a Soviet 12.7mm heavy machine gun named after its designers Nikitin, Sokolov and Volkov. It was used on tripods and as an anti-aircraft gun on tanks.",
+    "historicalOverview": "The NSV was adopted in the early 1970s to replace the DShK. It was produced in the Soviet Union and under licence in several countries. In Russian service it has largely been replaced by the Kord.",
+    "variants": [
+      {
+        "name": "NSVT",
+        "note": "Tank-mounted version"
+      }
+    ],
+    "related": [
+      "dshk",
+      "m2-browning"
+    ],
+    "wikipedia": "NSV machine gun",
+    "wikidata": "Q429727",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "mg-42",
+    "name": "MG 42",
+    "aliases": [
+      "Maschinengewehr 42",
+      "MG42"
+    ],
+    "category": "machine-guns",
+    "countries": [
+      "de"
+    ],
+    "historicalOrigin": "Germany (Second World War era)",
+    "designers": [
+      "Werner Gruner"
+    ],
+    "classification": "General-purpose machine gun (short-recoil, roller-locked)",
+    "cartridge": "7.92×57mm Mauser",
+    "introductionYear": 1942,
+    "status": "retired",
+    "description": "The MG 42 is a German general-purpose machine gun of the Second World War, built largely from stamped parts and noted for its very high rate of fire.",
+    "historicalOverview": "Designed by Werner Gruner to be cheaper and faster to produce than the MG 34, the MG 42 entered service in 1942. Its roller-locked mechanism and quick-change barrel influenced many post-war designs, and it was revived in 7.62mm NATO form as the MG1 and MG3.",
+    "variants": [
+      {
+        "name": "MG3",
+        "note": "Post-war 7.62mm NATO derivative",
+        "linkedSlug": "mg3"
+      }
+    ],
+    "related": [
+      "mg3",
+      "stg-44",
+      "fn-mag"
+    ],
+    "wikipedia": "MG 42",
+    "wikidata": "Q153596",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "m60",
+    "name": "M60 machine gun",
+    "aliases": [
+      "M60",
+      "M60E3",
+      "M60E4",
+      "Mk 43"
+    ],
+    "category": "machine-guns",
+    "countries": [
+      "us"
+    ],
+    "classification": "General-purpose machine gun (gas-operated)",
+    "cartridge": "7.62×51mm NATO",
+    "introductionYear": 1957,
+    "status": "limited-service",
+    "description": "The M60 is an American belt-fed general-purpose machine gun that served as the standard US squad and vehicle machine gun from the late 1950s.",
+    "historicalOverview": "Adopted by the US Army in 1957, the M60 drew on features of the German FG 42 and MG 42. It saw extensive service in Vietnam. It was gradually replaced in US service by the M240 (FN MAG), though improved versions such as the M60E4/Mk 43 remained in use.",
+    "variants": [
+      {
+        "name": "M60E3",
+        "note": "Lightened model"
+      },
+      {
+        "name": "M60E4 / Mk 43",
+        "note": "Improved model"
+      }
+    ],
+    "related": [
+      "fn-mag",
+      "mg-42"
+    ],
+    "wikipedia": "M60 machine gun",
+    "wikidata": "Q494361",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "bren",
+    "name": "Bren light machine gun",
+    "aliases": [
+      "Bren",
+      "Bren gun",
+      "L4"
+    ],
+    "category": "machine-guns",
+    "countries": [
+      "gb",
+      "cz"
+    ],
+    "historicalOrigin": "United Kingdom (derived from Czechoslovakia's ZB vz. 26)",
+    "manufacturers": [
+      {
+        "id": "rsaf-enfield",
+        "role": "manufacturer"
+      }
+    ],
+    "designers": [
+      "Václav Holek"
+    ],
+    "classification": "Light machine gun (gas-operated, magazine-fed)",
+    "cartridge": ".303 British (later 7.62×51mm NATO)",
+    "introductionYear": 1938,
+    "status": "retired",
+    "description": "The Bren is a magazine-fed light machine gun adapted by Britain from the Czechoslovak ZB vz. 26. Its name combines Brno and Enfield.",
+    "historicalOverview": "Britain selected a modified version of Václav Holek's ZB design in the 1930s, and production began at the Royal Small Arms Factory, Enfield, in 1938. The Bren was the principal British and Commonwealth light machine gun of the Second World War. Converted to 7.62mm NATO as the L4, it remained in service for decades.",
+    "variants": [
+      {
+        "name": "Bren Mk I – Mk IV",
+        "note": "Wartime models"
+      },
+      {
+        "name": "L4",
+        "note": "7.62mm NATO conversion"
+      }
+    ],
+    "related": [
+      "sten",
+      "fn-minimi"
+    ],
+    "wikipedia": "Bren light machine gun",
+    "wikidata": "Q482428",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "dshk",
+    "name": "DShK",
+    "aliases": [
+      "DShK 1938",
+      "DShKM",
+      "Dushka"
+    ],
+    "category": "machine-guns",
+    "countries": [
+      "ru"
+    ],
+    "historicalOrigin": "Soviet Union",
+    "manufacturers": [
+      {
+        "id": "tula-arms-plant",
+        "role": "manufacturer"
+      }
+    ],
+    "designers": [
+      "Vasily Degtyaryov",
+      "Georgy Shpagin"
+    ],
+    "classification": "Heavy machine gun (gas-operated)",
+    "cartridge": "12.7×108mm",
+    "introductionYear": 1938,
+    "status": "limited-service",
+    "description": "The DShK is a Soviet 12.7mm heavy machine gun, used on wheeled mounts, tripods and armoured vehicles and widely as an anti-aircraft weapon.",
+    "historicalOverview": "Developed from Degtyaryov's earlier design with a belt-feed mechanism by Georgy Shpagin, the DShK was adopted in 1938. A post-war modernisation, the DShKM, was produced in large numbers and exported. It was succeeded in Soviet service by the NSV.",
+    "variants": [
+      {
+        "name": "DShKM",
+        "note": "Post-war modernisation"
+      },
+      {
+        "name": "Type 54",
+        "note": "Chinese copy"
+      }
+    ],
+    "related": [
+      "nsv",
+      "m2-browning"
+    ],
+    "wikipedia": "DShK",
+    "wikidata": "Q477863",
+    "refs": [],
+    "disputed": {},
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "negev",
+    "name": "IWI Negev",
+    "aliases": [
+      "Negev",
+      "Negev NG5",
+      "Negev NG7"
+    ],
+    "category": "machine-guns",
+    "countries": [
+      "il"
+    ],
+    "manufacturers": [
+      {
+        "id": "imi",
+        "role": "designer"
+      },
+      {
+        "id": "iwi",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Light machine gun (gas-operated)",
+    "cartridge": "5.56×45mm NATO (NG7: 7.62×51mm NATO)",
+    "status": "in-service",
+    "description": "The Negev is an Israeli light machine gun that can feed from belts, drums or rifle magazines. It can also be fired from a closed bolt in semi-automatic mode.",
+    "historicalOverview": "Developed by Israel Military Industries, the Negev was adopted by the Israel Defense Forces as its standard light machine gun in the late 1990s. A 7.62mm version, the Negev NG7, followed in the 2010s. It has been exported to several countries, including India.",
+    "variants": [
+      {
+        "name": "Negev NG5",
+        "note": "Updated 5.56mm model"
+      },
+      {
+        "name": "Negev NG7",
+        "note": "7.62×51mm NATO"
+      }
+    ],
+    "related": [
+      "tavor-tar-21",
+      "fn-minimi"
+    ],
+    "wikipedia": "IWI Negev",
+    "wikidata": "Q1078239",
+    "refs": [],
+    "introductionYear": 1997,
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  }
+]

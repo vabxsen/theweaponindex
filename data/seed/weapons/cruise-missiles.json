@@ -1,0 +1,501 @@
+[
+  {
+    "slug": "brahmos",
+    "name": "BrahMos",
+    "aliases": [
+      "BrahMos missile",
+      "PJ-10",
+      "BrahMos-A"
+    ],
+    "category": "cruise-missiles",
+    "secondaryCategories": [
+      "anti-ship-missiles"
+    ],
+    "countries": [
+      "in",
+      "ru"
+    ],
+    "manufacturers": [
+      {
+        "id": "brahmos-aerospace",
+        "role": "developer"
+      },
+      {
+        "id": "brahmos-aerospace",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Supersonic cruise missile (ramjet), land-attack and anti-ship",
+    "status": "in-service",
+    "description": "BrahMos is a two-stage supersonic cruise missile with a solid-fuel booster and a liquid-fuelled ramjet sustainer. It has been developed in ship-, land-, air- and submarine-launched versions.",
+    "historicalOverview": "Developed by BrahMos Aerospace, the joint venture of India's DRDO and Russia's NPO Mashinostroyeniya, BrahMos is derived from the Russian P-800 Oniks. It was first test-fired in June 2001 and inducted by the Indian Navy and then the Indian Army in the following years. The air-launched BrahMos-A, carried by the Su-30MKI, followed in the 2010s. The missile has also been exported, beginning with the Philippines.",
+    "variants": [
+      {
+        "name": "Ship-launched",
+        "note": null
+      },
+      {
+        "name": "Land-based",
+        "note": null
+      },
+      {
+        "name": "BrahMos-A",
+        "note": "Air-launched (Su-30MKI)"
+      },
+      {
+        "name": "Extended-range versions",
+        "note": null
+      },
+      {
+        "name": "BrahMos-NG",
+        "note": "Smaller next-generation missile in development"
+      }
+    ],
+    "related": [
+      "p-800-oniks",
+      "nirbhay"
+    ],
+    "featured": true,
+    "wikipedia": "BrahMos",
+    "wikidata": "Q856699",
+    "refs": [
+      {
+        "title": "BrahMos Aerospace — official website",
+        "publisher": "BrahMos Aerospace",
+        "url": "https://www.brahmos.com/",
+        "type": "manufacturer"
+      },
+      {
+        "title": "BrahMos — Missile Threat",
+        "publisher": "Center for Strategic and International Studies",
+        "url": "https://missilethreat.csis.org/missile/brahmos/",
+        "type": "publication"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer"
+      ],
+      "notes": null
+    }
+  },
+  {
+    "slug": "tomahawk",
+    "name": "Tomahawk",
+    "aliases": [
+      "BGM-109",
+      "TLAM",
+      "Tomahawk Land Attack Missile",
+      "RGM-109"
+    ],
+    "category": "cruise-missiles",
+    "countries": [
+      "us"
+    ],
+    "manufacturers": [
+      {
+        "id": "general-dynamics",
+        "role": "designer"
+      },
+      {
+        "id": "raytheon",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Long-range subsonic cruise missile (turbofan), ship- and submarine-launched",
+    "introductionYear": 1983,
+    "status": "in-service",
+    "description": "The Tomahawk is a long-range, subsonic, all-weather cruise missile launched from surface ships and submarines. It is used primarily for land attack.",
+    "historicalOverview": "Developed by General Dynamics in the 1970s, the Tomahawk entered US Navy service in the early 1980s. It was first used in combat in the 1991 Gulf War. Production later passed to Hughes and then Raytheon. The Tactical Tomahawk (Block IV) and the multi-mission Block V introduced in-flight retargeting and a maritime strike option.",
+    "variants": [
+      {
+        "name": "Block III",
+        "note": null
+      },
+      {
+        "name": "Block IV (Tactical Tomahawk)",
+        "note": null
+      },
+      {
+        "name": "Block V / Maritime Strike Tomahawk",
+        "note": null
+      },
+      {
+        "name": "BGM-109G GLCM",
+        "note": "Ground-launched version, eliminated under the INF Treaty"
+      }
+    ],
+    "related": [
+      "jassm",
+      "kalibr",
+      "storm-shadow-scalp"
+    ],
+    "wikipedia": "Tomahawk missile",
+    "wikidata": "Q150115",
+    "refs": [
+      {
+        "title": "Tomahawk — Missile Threat",
+        "publisher": "Center for Strategic and International Studies",
+        "url": "https://missilethreat.csis.org/missile/tomahawk/",
+        "type": "publication"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": null
+    }
+  },
+  {
+    "slug": "kalibr",
+    "name": "Kalibr",
+    "aliases": [
+      "3M-54",
+      "3M-14",
+      "Club",
+      "SS-N-27 Sizzler",
+      "SS-N-30A"
+    ],
+    "entityType": "family",
+    "category": "cruise-missiles",
+    "secondaryCategories": [
+      "anti-ship-missiles"
+    ],
+    "countries": [
+      "ru"
+    ],
+    "manufacturers": [
+      {
+        "id": "novator",
+        "role": "developer"
+      }
+    ],
+    "classification": "Family of cruise missiles (anti-ship and land-attack), ship- and submarine-launched",
+    "status": "in-service",
+    "description": "Kalibr is a family of Russian cruise missiles that includes the 3M-54 anti-ship missiles and the 3M-14 land-attack missile, launched from surface ships and submarines. Export versions are marketed as Club.",
+    "historicalOverview": "Developed by the Novator Design Bureau, the Kalibr family was first shown publicly in its export Club form in the 1990s. It drew international attention in October 2015, when Russian Caspian Flotilla ships launched land-attack Kalibr missiles at targets in Syria.",
+    "variants": [
+      {
+        "name": "3M-54 / 3M-54T",
+        "note": "Anti-ship"
+      },
+      {
+        "name": "3M-14",
+        "note": "Land attack"
+      },
+      {
+        "name": "Club-K / Club-S / Club-N",
+        "note": "Export versions"
+      }
+    ],
+    "related": [
+      "kh-101",
+      "tomahawk",
+      "p-800-oniks"
+    ],
+    "wikipedia": "Kalibr (missile family)",
+    "wikidata": "Q1333260",
+    "refs": [
+      {
+        "title": "SS-N-27 \"Sizzler\" / SS-N-30A — Missile Threat",
+        "publisher": "Center for Strategic and International Studies",
+        "url": "https://missilethreat.csis.org/missile/ss-n-27-sizzler/",
+        "type": "publication"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer"
+      ],
+      "notes": null
+    }
+  },
+  {
+    "slug": "storm-shadow-scalp",
+    "name": "Storm Shadow / SCALP-EG",
+    "aliases": [
+      "Storm Shadow",
+      "SCALP-EG",
+      "SCALP EG",
+      "SCALP",
+      "Black Shaheen"
+    ],
+    "category": "cruise-missiles",
+    "countries": [
+      "fr",
+      "gb"
+    ],
+    "manufacturers": [
+      {
+        "id": "mbda",
+        "role": "developer"
+      },
+      {
+        "id": "mbda",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Air-launched long-range cruise missile (turbojet)",
+    "status": "in-service",
+    "description": "Storm Shadow (British name) and SCALP-EG (French name) are the same Anglo-French air-launched, long-range cruise missile. This archive therefore holds a single record under both names.",
+    "historicalOverview": "Developed by Matra BAe Dynamics (now MBDA) from the French Apache weapon, the missile entered service with the Royal Air Force and the French Air Force in the early 2000s. It was first used in combat in Iraq in 2003. It has been exported to several countries, including Italy, Greece and India (on the Rafale). The United Arab Emirates operates a variant known as Black Shaheen.",
+    "variants": [
+      {
+        "name": "Black Shaheen",
+        "note": "UAE export variant"
+      }
+    ],
+    "related": [
+      "taurus-kepd-350",
+      "jassm",
+      "tomahawk"
+    ],
+    "disputed": {},
+    "wikipedia": "Storm Shadow",
+    "wikidata": "Q1200222",
+    "refs": [
+      {
+        "title": "Storm Shadow / SCALP — product page",
+        "publisher": "MBDA",
+        "url": "https://www.mbda-systems.com/product/storm-shadow-scalp/",
+        "type": "manufacturer"
+      }
+    ],
+    "introductionYear": 2002,
+    "verification": {
+      "status": "verified",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": null
+    }
+  },
+  {
+    "slug": "jassm",
+    "name": "JASSM",
+    "aliases": [
+      "AGM-158",
+      "AGM-158A",
+      "JASSM-ER",
+      "AGM-158B",
+      "Joint Air-to-Surface Standoff Missile"
+    ],
+    "category": "cruise-missiles",
+    "secondaryCategories": [
+      "air-to-surface-missiles"
+    ],
+    "countries": [
+      "us"
+    ],
+    "manufacturers": [
+      {
+        "id": "lockheed-martin",
+        "role": "developer"
+      },
+      {
+        "id": "lockheed-martin",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Air-launched stealthy cruise missile",
+    "status": "in-service",
+    "description": "The AGM-158 JASSM (Joint Air-to-Surface Standoff Missile) is a low-observable, air-launched cruise missile used by the US Air Force and several allied air forces.",
+    "historicalOverview": "Lockheed Martin developed JASSM from the late 1990s after the cancellation of the earlier TSSAM programme. Early reliability problems were addressed in the 2000s, and an extended-range JASSM-ER followed. The design also formed the basis of the AGM-158C LRASM anti-ship missile.",
+    "variants": [
+      {
+        "name": "AGM-158B JASSM-ER",
+        "note": "Extended range"
+      },
+      {
+        "name": "AGM-158C LRASM",
+        "note": "Anti-ship derivative"
+      }
+    ],
+    "related": [
+      "tomahawk",
+      "storm-shadow-scalp"
+    ],
+    "wikipedia": "AGM-158 JASSM",
+    "wikidata": "Q292456",
+    "refs": [
+      {
+        "title": "JASSM — product page",
+        "publisher": "Lockheed Martin",
+        "url": "https://www.lockheedmartin.com/en-us/products/jassm.html",
+        "type": "manufacturer"
+      }
+    ],
+    "introductionYear": 2009,
+    "verification": {
+      "status": "verified",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": null
+    }
+  },
+  {
+    "slug": "nirbhay",
+    "name": "Nirbhay",
+    "aliases": [
+      "Nirbhay missile",
+      "ITCM"
+    ],
+    "category": "cruise-missiles",
+    "countries": [
+      "in"
+    ],
+    "manufacturers": [
+      {
+        "id": "drdo",
+        "role": "developer"
+      }
+    ],
+    "classification": "Long-range subsonic cruise missile (land-attack)",
+    "status": "in-development",
+    "description": "Nirbhay ('fearless') is an Indian long-range, subsonic cruise missile developed by DRDO's Aeronautical Development Establishment.",
+    "historicalOverview": "Nirbhay's first flight test in 2013 ended early. A successful test followed in 2014, with further mixed results in later trials. The programme fed into follow-on efforts, including a version with an indigenous engine, often referred to as the Indigenous Technology Cruise Missile (ITCM).",
+    "variants": [
+      {
+        "name": "ITCM",
+        "note": "Follow-on with indigenous engine"
+      }
+    ],
+    "related": [
+      "brahmos"
+    ],
+    "wikipedia": "Nirbhay",
+    "wikidata": "Q3348056",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "kh-101",
+    "name": "Kh-101",
+    "aliases": [
+      "Kh-101",
+      "Kh-102",
+      "AS-23 Kodiak"
+    ],
+    "category": "cruise-missiles",
+    "countries": [
+      "ru"
+    ],
+    "manufacturers": [
+      {
+        "id": "raduga",
+        "role": "developer"
+      }
+    ],
+    "classification": "Air-launched long-range cruise missile (low-observable)",
+    "status": "in-service",
+    "description": "The Kh-101 is a Russian air-launched, long-range, low-observable cruise missile carried by strategic bombers such as the Tu-95MS and Tu-160. The Kh-102 is its nuclear-armed counterpart.",
+    "historicalOverview": "Developed by the Raduga Design Bureau to replace the Soviet-era Kh-55, the Kh-101 entered Russian service in the 2010s. Russia first reported its combat use in Syria in 2015, and it has since been used extensively in the war in Ukraine.",
+    "variants": [
+      {
+        "name": "Kh-102",
+        "note": "Nuclear-armed counterpart"
+      }
+    ],
+    "related": [
+      "kalibr"
+    ],
+    "wikipedia": "Kh-101",
+    "wikidata": "Q3562874",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "taurus-kepd-350",
+    "name": "Taurus KEPD 350",
+    "aliases": [
+      "Taurus",
+      "KEPD 350",
+      "Taurus KEPD 350E"
+    ],
+    "category": "cruise-missiles",
+    "countries": [
+      "de",
+      "se"
+    ],
+    "manufacturers": [
+      {
+        "id": "taurus-systems",
+        "role": "developer"
+      },
+      {
+        "id": "taurus-systems",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Air-launched long-range cruise missile (turbofan)",
+    "status": "in-service",
+    "description": "The Taurus KEPD 350 is a German–Swedish air-launched cruise missile. It is designed to penetrate hardened targets using a tandem warhead.",
+    "historicalOverview": "Developed by Taurus Systems, a joint venture of MBDA Deutschland and Saab Dynamics, the missile entered German Luftwaffe service in the mid-2000s. It was also acquired by Spain and South Korea.",
+    "variants": [
+      {
+        "name": "KEPD 350E",
+        "note": "Export version"
+      }
+    ],
+    "related": [
+      "storm-shadow-scalp"
+    ],
+    "wikipedia": "Taurus KEPD 350",
+    "wikidata": "Q1063607",
+    "refs": [],
+    "disputed": {},
+    "introductionYear": 2005,
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  }
+]

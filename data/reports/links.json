@@ -1,0 +1,646 @@
+{
+  "generatedAt": "2026-12-12T06:56:03.547Z",
+  "summary": {
+    "ok": 67,
+    "broken": 0,
+    "blocked": 4,
+    "error": 4
+  },
+  "results": [
+    {
+      "url": "https://www.britannica.com/technology/AK-47",
+      "status": 403,
+      "result": "blocked",
+      "usedBy": [
+        "ak-47"
+      ]
+    },
+    {
+      "url": "https://www.britannica.com/technology/M16-rifle",
+      "status": 403,
+      "result": "blocked",
+      "usedBy": [
+        "m16"
+      ]
+    },
+    {
+      "url": "https://www.mossberg.com",
+      "status": 403,
+      "result": "blocked",
+      "finalUrl": "https://www.mossberg.com/",
+      "usedBy": [
+        "manufacturer:mossberg"
+      ]
+    },
+    {
+      "url": "https://www.sigsauer.com",
+      "status": 403,
+      "result": "blocked",
+      "finalUrl": "https://www.sigsauer.com/",
+      "usedBy": [
+        "manufacturer:sig-sauer"
+      ]
+    },
+    {
+      "url": "https://bel-india.in",
+      "status": null,
+      "result": "error",
+      "note": "fetch failed",
+      "usedBy": [
+        "manufacturer:bel"
+      ]
+    },
+    {
+      "url": "https://www.brahmos.com",
+      "status": null,
+      "result": "error",
+      "note": "fetch failed",
+      "usedBy": [
+        "manufacturer:brahmos-aerospace"
+      ]
+    },
+    {
+      "url": "https://www.brahmos.com/",
+      "status": null,
+      "result": "error",
+      "note": "fetch failed",
+      "usedBy": [
+        "brahmos"
+      ]
+    },
+    {
+      "url": "https://www.thalesgroup.com",
+      "status": null,
+      "result": "error",
+      "note": "fetch failed",
+      "usedBy": [
+        "manufacturer:thales"
+      ]
+    },
+    {
+      "url": "https://airandspace.si.edu/collection-objects/missile-surface-surface-v-2-4/nasm_A19600342000",
+      "status": 200,
+      "result": "ok",
+      "usedBy": [
+        "v-2"
+      ]
+    },
+    {
+      "url": "https://barrett.net",
+      "status": 200,
+      "result": "ok",
+      "finalUrl": "https://barrett.net/",
+      "usedBy": [
+        "manufacturer:barrett"
+      ]
+    },
+    {
+      "url": "https://barrett.net/products/firearms/model-82a1/",
+      "status": 200,
+      "result": "ok",
+      "usedBy": [
+        "barrett-m82"
+      ]
+    },
+    {
+      "url": "https://bdl-india.in",
+      "status": 200,
+      "result": "ok",
+      "finalUrl": "https://bdl-india.in/",
+      "usedBy": [
+        "manufacturer:bdl"
+      ]
+    },
+    {
+      "url": "https://iwi.net",
+      "status": 307,
+      "result": "ok",
+      "finalUrl": "https://iwi.net/",
+      "usedBy": [
+        "manufacturer:iwi"
+      ]
+    },
+    {
+      "url": "https://missilethreat.csis.org/country/india/",
+      "status": 200,
+      "result": "ok",
+      "usedBy": [
+        "agni-missile-family"
+      ]
+    },
+    {
+      "url": "https://missilethreat.csis.org/defsys/s-400-triumf/",
+      "status": 200,
+      "result": "ok",
+      "usedBy": [
+        "s-400"
+      ]
+    },
+    {
+      "url": "https://missilethreat.csis.org/missile/agni-1/",
+      "status": 200,
+      "result": "ok",
+      "usedBy": [
+        "agni-i"
+      ]
+    },
+    {
+      "url": "https://missilethreat.csis.org/missile/agni-2/",
+      "status": 200,
+      "result": "ok",
+      "usedBy": [
+        "agni-ii"
+      ]
+    },
+    {
+      "url": "https://missilethreat.csis.org/missile/agni-3/",
+      "status": 200,
+      "result": "ok",
+      "usedBy": [
+        "agni-iii"
+      ]
+    },
+    {
+      "url": "https://missilethreat.csis.org/missile/agni-4/",
+      "status": 200,
+      "result": "ok",
+      "usedBy": [
+        "agni-iv"
+      ]
+    },
+    {
+      "url": "https://missilethreat.csis.org/missile/agni-5/",
+      "status": 200,
+      "result": "ok",
+      "usedBy": [
+        "agni-v"
+      ]
+    },
+    {
+      "url": "https://missilethreat.csis.org/missile/brahmos/",
+      "status": 200,
+      "result": "ok",
+      "usedBy": [
+        "brahmos"
+      ]
+    },
+    {
+      "url": "https://missilethreat.csis.org/missile/df-17/",
+      "status": 200,
+      "result": "ok",
+      "usedBy": [
+        "df-17"
+      ]
+    },
+    {
+      "url": "https://missilethreat.csis.org/missile/df-21/",
+      "status": 200,
+      "result": "ok",
+      "usedBy": [
+        "df-21"
+      ]
+    },
+    {
+      "url": "https://missilethreat.csis.org/missile/dong-feng-26-df-26/",
+      "status": 200,
+      "result": "ok",
+      "usedBy": [
+        "df-26"
+      ]
+    },
+    {
+      "url": "https://missilethreat.csis.org/missile/minuteman-iii/",
+      "status": 200,
+      "result": "ok",
+      "usedBy": [
+        "minuteman-iii"
+      ]
+    },
+    {
+      "url": "https://missilethreat.csis.org/missile/prithvi/",
+      "status": 200,
+      "result": "ok",
+      "usedBy": [
+        "prithvi"
+      ]
+    },
+    {
+      "url": "https://missilethreat.csis.org/missile/scud/",
+      "status": 200,
+      "result": "ok",
+      "usedBy": [
+        "r-17-elbrus"
+      ]
+    },
+    {
+      "url": "https://missilethreat.csis.org/missile/ss-26-2/",
+      "status": 200,
+      "result": "ok",
+      "usedBy": [
+        "iskander"
+      ]
+    },
+    {
+      "url": "https://missilethreat.csis.org/missile/ss-n-27-sizzler/",
+      "status": 200,
+      "result": "ok",
+      "usedBy": [
+        "kalibr"
+      ]
+    },
+    {
+      "url": "https://missilethreat.csis.org/missile/ss-n-32/",
+      "status": 200,
+      "result": "ok",
+      "finalUrl": "https://missilethreat.csis.org/missile/ss-n-32-bulava/",
+      "usedBy": [
+        "bulava"
+      ]
+    },
+    {
+      "url": "https://missilethreat.csis.org/missile/tomahawk/",
+      "status": 200,
+      "result": "ok",
+      "usedBy": [
+        "tomahawk"
+      ]
+    },
+    {
+      "url": "https://missilethreat.csis.org/missile/trident/",
+      "status": 200,
+      "result": "ok",
+      "usedBy": [
+        "trident-ii"
+      ]
+    },
+    {
+      "url": "https://missilethreat.csis.org/system/patriot/",
+      "status": 200,
+      "result": "ok",
+      "usedBy": [
+        "patriot"
+      ]
+    },
+    {
+      "url": "https://us.glock.com/en/products/law-enforcement/pistols/g17-gen5",
+      "status": 200,
+      "result": "ok",
+      "usedBy": [
+        "glock-17"
+      ]
+    },
+    {
+      "url": "https://us.glock.com/en/products/law-enforcement/pistols/g19-gen5",
+      "status": 200,
+      "result": "ok",
+      "usedBy": [
+        "glock-19"
+      ]
+    },
+    {
+      "url": "https://www.accuracyinternational.com",
+      "status": 200,
+      "result": "ok",
+      "finalUrl": "https://www.accuracyinternational.com/",
+      "usedBy": [
+        "manufacturer:accuracy-international"
+      ]
+    },
+    {
+      "url": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104466/lgm-30g-minuteman-iii/",
+      "status": 200,
+      "result": "ok",
+      "usedBy": [
+        "minuteman-iii"
+      ]
+    },
+    {
+      "url": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104576/aim-120-amraam/",
+      "status": 200,
+      "result": "ok",
+      "usedBy": [
+        "aim-120-amraam"
+      ]
+    },
+    {
+      "url": "https://www.ariane.group",
+      "status": 200,
+      "result": "ok",
+      "finalUrl": "https://www.ariane.group/",
+      "usedBy": [
+        "manufacturer:arianegroup"
+      ]
+    },
+    {
+      "url": "https://www.benelli.it",
+      "status": 200,
+      "result": "ok",
+      "finalUrl": "https://www.benelli.it/it/",
+      "usedBy": [
+        "manufacturer:benelli"
+      ]
+    },
+    {
+      "url": "https://www.beretta.com",
+      "status": 200,
+      "result": "ok",
+      "finalUrl": "https://www.beretta.com/",
+      "usedBy": [
+        "manufacturer:beretta"
+      ]
+    },
+    {
+      "url": "https://www.boeing.com",
+      "status": 200,
+      "result": "ok",
+      "finalUrl": "https://www.boeing.com/",
+      "usedBy": [
+        "manufacturer:boeing"
+      ]
+    },
+    {
+      "url": "https://www.carl-walther.com",
+      "status": 200,
+      "result": "ok",
+      "finalUrl": "https://carl-walther.com/",
+      "usedBy": [
+        "manufacturer:walther"
+      ]
+    },
+    {
+      "url": "https://www.colt.com",
+      "status": 200,
+      "result": "ok",
+      "finalUrl": "https://www.colt.com/",
+      "usedBy": [
+        "manufacturer:colt"
+      ]
+    },
+    {
+      "url": "https://www.czub.cz",
+      "status": 200,
+      "result": "ok",
+      "finalUrl": "https://www.czfirearms.com/cs",
+      "usedBy": [
+        "manufacturer:ceska-zbrojovka"
+      ]
+    },
+    {
+      "url": "https://www.drdo.gov.in",
+      "status": 200,
+      "result": "ok",
+      "finalUrl": "https://xn--m1b0a2bb8esed.xn--11b7cb3a6a.xn--h2brj9c/drdo/hi/",
+      "usedBy": [
+        "manufacturer:drdo"
+      ]
+    },
+    {
+      "url": "https://www.fnherstal.com",
+      "status": 200,
+      "result": "ok",
+      "finalUrl": "https://fnherstal.com/en/",
+      "usedBy": [
+        "manufacturer:fn-herstal"
+      ]
+    },
+    {
+      "url": "https://www.gd.com",
+      "status": 200,
+      "result": "ok",
+      "finalUrl": "https://www.gd.com/",
+      "usedBy": [
+        "manufacturer:general-dynamics"
+      ]
+    },
+    {
+      "url": "https://www.glock.com",
+      "status": 200,
+      "result": "ok",
+      "finalUrl": "https://eu.glock.com/en",
+      "usedBy": [
+        "manufacturer:glock"
+      ]
+    },
+    {
+      "url": "https://www.heckler-koch.com/en",
+      "status": 200,
+      "result": "ok",
+      "usedBy": [
+        "manufacturer:heckler-koch"
+      ]
+    },
+    {
+      "url": "https://www.iai.co.il",
+      "status": 247,
+      "result": "ok",
+      "finalUrl": "https://www.iai.co.il/country/iai-india-pvt-ltd-office/",
+      "usedBy": [
+        "manufacturer:iai"
+      ]
+    },
+    {
+      "url": "https://www.kongsberg.com",
+      "status": 200,
+      "result": "ok",
+      "finalUrl": "https://www.kongsberg.com/",
+      "usedBy": [
+        "manufacturer:kongsberg"
+      ]
+    },
+    {
+      "url": "https://www.lockheedmartin.com",
+      "status": 200,
+      "result": "ok",
+      "finalUrl": "https://www.lockheedmartin.com/",
+      "usedBy": [
+        "manufacturer:lockheed-martin"
+      ]
+    },
+    {
+      "url": "https://www.lockheedmartin.com/en-us/products/jassm.html",
+      "status": 200,
+      "result": "ok",
+      "usedBy": [
+        "jassm"
+      ]
+    },
+    {
+      "url": "https://www.lockheedmartin.com/en-us/products/javelin.html",
+      "status": 200,
+      "result": "ok",
+      "usedBy": [
+        "fgm-148-javelin"
+      ]
+    },
+    {
+      "url": "https://www.lockheedmartin.com/en-us/products/pac-3-advanced-air-defense-missile.html",
+      "status": 200,
+      "result": "ok",
+      "usedBy": [
+        "patriot"
+      ]
+    },
+    {
+      "url": "https://www.lockheedmartin.com/en-us/products/trident-ii-d5-fleet-ballistic-missile.html",
+      "status": 200,
+      "result": "ok",
+      "usedBy": [
+        "trident-ii"
+      ]
+    },
+    {
+      "url": "https://www.magnumresearch.com",
+      "status": 200,
+      "result": "ok",
+      "finalUrl": "https://www.magnumresearch.com/",
+      "usedBy": [
+        "manufacturer:magnum-research"
+      ]
+    },
+    {
+      "url": "https://www.mbda-systems.com",
+      "status": 200,
+      "result": "ok",
+      "finalUrl": "https://www.mbda-systems.com/",
+      "usedBy": [
+        "manufacturer:mbda"
+      ]
+    },
+    {
+      "url": "https://www.mbda-systems.com/product/storm-shadow-scalp/",
+      "status": 200,
+      "result": "ok",
+      "finalUrl": "https://www.mbda-systems.com/products/deep-strike/storm-shadow-scalp",
+      "usedBy": [
+        "storm-shadow-scalp"
+      ]
+    },
+    {
+      "url": "https://www.mbda-systems.com/products/air-dominance/meteor",
+      "status": 200,
+      "result": "ok",
+      "usedBy": [
+        "meteor"
+      ]
+    },
+    {
+      "url": "https://www.mbda-systems.com/products/air-dominance/mica-family",
+      "status": 200,
+      "result": "ok",
+      "usedBy": [
+        "mica"
+      ]
+    },
+    {
+      "url": "https://www.mbda-systems.com/products/area-protection/aster-family",
+      "status": 200,
+      "result": "ok",
+      "usedBy": [
+        "aster-30"
+      ]
+    },
+    {
+      "url": "https://www.mbda-systems.com/products/deep-strike/exocet-family",
+      "status": 200,
+      "result": "ok",
+      "usedBy": [
+        "exocet"
+      ]
+    },
+    {
+      "url": "https://www.mbda-systems.com/products/tactical-strike/brimstone",
+      "status": 200,
+      "result": "ok",
+      "usedBy": [
+        "brimstone"
+      ]
+    },
+    {
+      "url": "https://www.rafael.co.il",
+      "status": 247,
+      "result": "ok",
+      "finalUrl": "https://www.rafael.co.il/",
+      "usedBy": [
+        "manufacturer:rafael"
+      ]
+    },
+    {
+      "url": "https://www.rafael.co.il/system/spike-lr2/",
+      "status": 247,
+      "result": "ok",
+      "usedBy": [
+        "spike"
+      ]
+    },
+    {
+      "url": "https://www.rheinmetall.com",
+      "status": 200,
+      "result": "ok",
+      "finalUrl": "https://www.rheinmetall.com/de",
+      "usedBy": [
+        "manufacturer:rheinmetall"
+      ]
+    },
+    {
+      "url": "https://www.rtx.com",
+      "status": 200,
+      "result": "ok",
+      "finalUrl": "https://www.rtx.com/",
+      "usedBy": [
+        "manufacturer:raytheon"
+      ]
+    },
+    {
+      "url": "https://www.saab.com",
+      "status": 200,
+      "result": "ok",
+      "finalUrl": "https://www.saab.com/",
+      "usedBy": [
+        "manufacturer:saab"
+      ]
+    },
+    {
+      "url": "https://www.saab.com/products/nlaw",
+      "status": 200,
+      "result": "ok",
+      "usedBy": [
+        "nlaw"
+      ]
+    },
+    {
+      "url": "https://www.saab.com/products/the-rbs15-family",
+      "status": 200,
+      "result": "ok",
+      "usedBy": [
+        "rbs-15"
+      ]
+    },
+    {
+      "url": "https://www.sako.fi",
+      "status": 200,
+      "result": "ok",
+      "finalUrl": "https://www.sako.global/",
+      "usedBy": [
+        "manufacturer:sako"
+      ]
+    },
+    {
+      "url": "https://www.springfield-armory.com",
+      "status": 200,
+      "result": "ok",
+      "finalUrl": "https://www.springfield-armory.com/",
+      "usedBy": [
+        "manufacturer:springfield-armory-inc"
+      ]
+    },
+    {
+      "url": "https://www.steyr-arms.com",
+      "status": 200,
+      "result": "ok",
+      "finalUrl": "https://www.steyr-arms.com/",
+      "usedBy": [
+        "manufacturer:steyr-mannlicher"
+      ]
+    }
+  ]
+}

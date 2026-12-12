@@ -1,0 +1,503 @@
+[
+  {
+    "slug": "fgm-148-javelin",
+    "name": "FGM-148 Javelin",
+    "aliases": [
+      "Javelin",
+      "FGM-148"
+    ],
+    "category": "anti-tank-guided-missiles",
+    "countries": [
+      "us"
+    ],
+    "manufacturers": [
+      {
+        "id": "raytheon",
+        "role": "manufacturer"
+      },
+      {
+        "id": "lockheed-martin",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Man-portable fire-and-forget anti-tank guided missile",
+    "introductionYear": 1996,
+    "status": "in-service",
+    "description": "Javelin is a man-portable, fire-and-forget anti-tank guided missile with an imaging infrared seeker. It can attack armoured vehicles in a top-attack profile.",
+    "historicalOverview": "Developed in the late 1980s and early 1990s by a Texas Instruments and Martin Marietta team, now continued by the Javelin Joint Venture of Raytheon and Lockheed Martin, Javelin entered US service in the mid-1990s to replace the M47 Dragon. It has been exported to more than twenty countries and received wide public attention after deliveries to Ukraine in 2022.",
+    "variants": [
+      {
+        "name": "FGM-148F",
+        "note": "Updated multi-purpose warhead"
+      },
+      {
+        "name": "Lightweight Command Launch Unit",
+        "note": "Lighter sight/launch unit"
+      }
+    ],
+    "related": [
+      "nlaw",
+      "spike",
+      "bgm-71-tow"
+    ],
+    "featured": true,
+    "wikipedia": "FGM-148 Javelin",
+    "wikidata": "Q634188",
+    "refs": [
+      {
+        "title": "Javelin Weapon System — product page",
+        "publisher": "Lockheed Martin",
+        "url": "https://www.lockheedmartin.com/en-us/products/javelin.html",
+        "type": "manufacturer"
+      }
+    ],
+    "verification": {
+      "status": "verified",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": null
+    }
+  },
+  {
+    "slug": "spike",
+    "name": "Spike",
+    "aliases": [
+      "Spike-LR",
+      "Spike-MR",
+      "Spike-ER",
+      "Spike-NLOS",
+      "Spike LR2",
+      "Gil"
+    ],
+    "entityType": "family",
+    "category": "anti-tank-guided-missiles",
+    "countries": [
+      "il"
+    ],
+    "manufacturers": [
+      {
+        "id": "rafael",
+        "role": "developer"
+      },
+      {
+        "id": "rafael",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Family of anti-tank guided missiles (fire-and-forget and fire-and-observe)",
+    "status": "in-service",
+    "description": "Spike is a family of Israeli anti-tank guided missiles that ranges from short-range man-portable versions to vehicle-, helicopter- and ship-launched variants. Many versions allow the operator to update or change the target in flight through a fibre-optic or radio data link.",
+    "historicalOverview": "Developed by Rafael Advanced Defense Systems from the 1990s, Spike has been adopted by armed forces in more than thirty countries. In Europe it is produced by the EuroSpike consortium, and it has been acquired by India.",
+    "variants": [
+      {
+        "name": "Spike-SR",
+        "note": "Short range"
+      },
+      {
+        "name": "Spike-MR",
+        "note": "Medium range"
+      },
+      {
+        "name": "Spike-LR / LR2",
+        "note": "Long range"
+      },
+      {
+        "name": "Spike-ER / ER2",
+        "note": "Extended range, vehicle and helicopter"
+      },
+      {
+        "name": "Spike-NLOS",
+        "note": "Non-line-of-sight"
+      }
+    ],
+    "related": [
+      "fgm-148-javelin",
+      "nag",
+      "python-5"
+    ],
+    "wikipedia": "Spike (missile)",
+    "wikidata": "Q1063142",
+    "refs": [
+      {
+        "title": "Spike family — product page",
+        "publisher": "Rafael Advanced Defense Systems",
+        "url": "https://www.rafael.co.il/system/spike-lr2/",
+        "type": "manufacturer"
+      }
+    ],
+    "introductionYear": 1997,
+    "verification": {
+      "status": "verified",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": null
+    }
+  },
+  {
+    "slug": "milan",
+    "name": "MILAN",
+    "aliases": [
+      "MILAN 2",
+      "MILAN 2T",
+      "MILAN ER",
+      "Missile d'infanterie léger antichar"
+    ],
+    "category": "anti-tank-guided-missiles",
+    "countries": [
+      "fr",
+      "de"
+    ],
+    "historicalOrigin": "France / West Germany",
+    "manufacturers": [
+      {
+        "id": "euromissile",
+        "role": "developer"
+      },
+      {
+        "id": "mbda",
+        "role": "manufacturer"
+      },
+      {
+        "id": "bdl",
+        "role": "licensed-producer"
+      }
+    ],
+    "classification": "Wire-guided anti-tank guided missile (SACLOS), man-portable",
+    "introductionYear": 1972,
+    "status": "in-service",
+    "description": "MILAN (Missile d'infanterie léger antichar) is a Franco-German, wire-guided, semi-automatic command-to-line-of-sight anti-tank missile. It has been fielded by more than forty countries.",
+    "historicalOverview": "Developed by Euromissile, a partnership of France's Aérospatiale and West Germany's MBB, MILAN entered service in the early 1970s. It was produced in very large numbers, including under licence in India by Bharat Dynamics. MBDA continues the line with the MILAN ER.",
+    "variants": [
+      {
+        "name": "MILAN 2",
+        "note": null
+      },
+      {
+        "name": "MILAN 2T",
+        "note": "Tandem warhead"
+      },
+      {
+        "name": "MILAN 3",
+        "note": null
+      },
+      {
+        "name": "MILAN ER",
+        "note": "Extended range"
+      }
+    ],
+    "related": [
+      "bgm-71-tow",
+      "nag"
+    ],
+    "wikipedia": "MILAN",
+    "wikidata": "Q1463375",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "kornet",
+    "name": "9M133 Kornet",
+    "aliases": [
+      "Kornet",
+      "9M133",
+      "AT-14 Spriggan",
+      "Kornet-E",
+      "Kornet-EM"
+    ],
+    "category": "anti-tank-guided-missiles",
+    "countries": [
+      "ru"
+    ],
+    "manufacturers": [
+      {
+        "id": "kbp",
+        "role": "developer"
+      }
+    ],
+    "classification": "Laser beam-riding anti-tank guided missile, tripod- and vehicle-mounted",
+    "status": "in-service",
+    "description": "The 9M133 Kornet is a Russian laser beam-riding anti-tank guided missile, fired from a tripod launcher or vehicle mounts and available with anti-armour or thermobaric warheads.",
+    "historicalOverview": "Developed by the KBP Instrument Design Bureau in Tula in the 1990s, Kornet entered Russian service in the late 1990s and was widely exported as Kornet-E. An improved Kornet-EM followed in the 2010s.",
+    "variants": [
+      {
+        "name": "Kornet-E",
+        "note": "Export version"
+      },
+      {
+        "name": "Kornet-EM",
+        "note": "Improved version"
+      }
+    ],
+    "related": [
+      "malyutka",
+      "milan"
+    ],
+    "wikipedia": "9M133 Kornet",
+    "wikidata": "Q59200",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "bgm-71-tow",
+    "name": "BGM-71 TOW",
+    "aliases": [
+      "TOW",
+      "BGM-71",
+      "TOW 2",
+      "TOW 2B",
+      "Tube-launched, Optically tracked, Wire-guided"
+    ],
+    "category": "anti-tank-guided-missiles",
+    "countries": [
+      "us"
+    ],
+    "manufacturers": [
+      {
+        "id": "hughes-aircraft",
+        "role": "developer"
+      },
+      {
+        "id": "raytheon",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Wire-guided anti-tank guided missile (SACLOS), vehicle- and tripod-mounted",
+    "introductionYear": 1970,
+    "status": "in-service",
+    "description": "TOW (Tube-launched, Optically tracked, Wire-guided) is a heavy anti-tank missile fired from tripods, vehicles and helicopters. It is one of the most widely used anti-tank guided missiles in the world.",
+    "historicalOverview": "Developed by Hughes Aircraft in the 1960s, TOW entered US Army service in 1970 and was first used in combat in Vietnam in 1972. Continuous improvement produced the TOW 2, 2A and the top-attack TOW 2B. The line passed to Raytheon after its acquisition of Hughes.",
+    "variants": [
+      {
+        "name": "TOW 2A",
+        "note": "Tandem warhead"
+      },
+      {
+        "name": "TOW 2B",
+        "note": "Fly-over top attack"
+      },
+      {
+        "name": "ITAS",
+        "note": "Improved Target Acquisition System"
+      }
+    ],
+    "related": [
+      "milan",
+      "fgm-148-javelin"
+    ],
+    "wikipedia": "BGM-71 TOW",
+    "wikidata": "Q747313",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "nlaw",
+    "name": "NLAW",
+    "aliases": [
+      "MBT LAW",
+      "Robot 57",
+      "RB 57",
+      "Next generation Light Anti-tank Weapon"
+    ],
+    "category": "anti-tank-guided-missiles",
+    "countries": [
+      "se",
+      "gb"
+    ],
+    "manufacturers": [
+      {
+        "id": "saab",
+        "role": "developer"
+      },
+      {
+        "id": "thales",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Short-range man-portable anti-tank missile (predicted line-of-sight guidance)",
+    "introductionYear": 2009,
+    "status": "in-service",
+    "description": "NLAW (Next generation Light Anti-tank Weapon) is a disposable, shoulder-launched short-range anti-tank missile that uses predicted line-of-sight guidance and can attack in a top-attack mode.",
+    "historicalOverview": "Developed by Saab Bofors Dynamics for the United Kingdom and Sweden and manufactured by Thales in Belfast, NLAW entered service around 2009. It is designated MBT LAW in British service and Robot 57 in Swedish service. It drew wide attention after large deliveries to Ukraine in 2022.",
+    "variants": [],
+    "related": [
+      "fgm-148-javelin"
+    ],
+    "wikipedia": "NLAW",
+    "wikidata": "Q3112988",
+    "refs": [
+      {
+        "title": "NLAW — product page",
+        "publisher": "Saab",
+        "url": "https://www.saab.com/products/nlaw",
+        "type": "manufacturer"
+      }
+    ],
+    "disputed": {
+      "year": "Wikidata gives 2007 for service entry; this record follows the 2009 date given by the Wikipedia article and its cited sources."
+    },
+    "verification": {
+      "status": "verified",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer"
+      ],
+      "notes": "year differs from Wikidata (P729 2007 · record 2009)"
+    }
+  },
+  {
+    "slug": "nag",
+    "name": "Nag",
+    "aliases": [
+      "Nag missile",
+      "NAMICA",
+      "HeliNa",
+      "Dhruvastra",
+      "Prospina"
+    ],
+    "category": "anti-tank-guided-missiles",
+    "countries": [
+      "in"
+    ],
+    "manufacturers": [
+      {
+        "id": "drdo",
+        "role": "developer"
+      },
+      {
+        "id": "bdl",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Third-generation fire-and-forget anti-tank guided missile",
+    "status": null,
+    "description": "Nag ('cobra') is an Indian fire-and-forget anti-tank guided missile developed by DRDO. Its versions are launched from a tracked carrier vehicle (NAMICA) and from helicopters (HeliNa/Dhruvastra).",
+    "historicalOverview": "Nag was one of the five missiles of India's Integrated Guided Missile Development Programme. After a long development period, its land version completed user trials in the late 2010s. Helicopter-launched versions were tested subsequently, and an improved Nag Mk 2 has also been tested.",
+    "variants": [
+      {
+        "name": "NAMICA",
+        "note": "Nag Missile Carrier (tracked)"
+      },
+      {
+        "name": "HeliNa / Dhruvastra",
+        "note": "Helicopter-launched"
+      },
+      {
+        "name": "Nag Mk 2",
+        "note": null
+      }
+    ],
+    "related": [
+      "milan",
+      "spike"
+    ],
+    "wikipedia": "Nag (missile)",
+    "wikidata": "Q2497073",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "malyutka",
+    "name": "9M14 Malyutka",
+    "aliases": [
+      "Malyutka",
+      "AT-3 Sagger",
+      "9M14",
+      "Sagger"
+    ],
+    "category": "anti-tank-guided-missiles",
+    "countries": [
+      "ru"
+    ],
+    "historicalOrigin": "Soviet Union",
+    "manufacturers": [
+      {
+        "id": "kbm",
+        "role": "developer"
+      }
+    ],
+    "classification": "Wire-guided anti-tank guided missile (MCLOS, later SACLOS)",
+    "introductionYear": 1963,
+    "status": null,
+    "description": "The 9M14 Malyutka ('little one'), known to NATO as the AT-3 Sagger, is a first-generation, wire-guided anti-tank missile. In its original form the operator steered it manually.",
+    "historicalOverview": "Developed by the Kolomna design bureau, Malyutka entered Soviet service in 1963. It became one of the most widely produced anti-tank guided missiles. Its use by Egyptian forces in the 1973 Arab–Israeli War brought it international attention. Later versions added semi-automatic guidance.",
+    "variants": [
+      {
+        "name": "9M14M",
+        "note": null
+      },
+      {
+        "name": "9M14P",
+        "note": "SACLOS guidance"
+      }
+    ],
+    "related": [
+      "kornet"
+    ],
+    "wikipedia": "9M14 Malyutka",
+    "wikidata": "Q277443",
+    "refs": [],
+    "disputed": {
+      "manufacturer": "Wikidata lists the Degtyarev plant as a manufacturer; this record lists only the Kolomna design bureau, because production attribution varies between sources."
+    },
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "year"
+      ],
+      "notes": "manufacturer differs from Wikidata (Wikidata: Soviet Union, Degtyarev plant); no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  }
+]

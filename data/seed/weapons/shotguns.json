@@ -1,0 +1,373 @@
+[
+  {
+    "slug": "remington-870",
+    "name": "Remington 870",
+    "aliases": [
+      "Model 870",
+      "870 Wingmaster",
+      "870 Express"
+    ],
+    "category": "shotguns",
+    "countries": [
+      "us"
+    ],
+    "manufacturers": [
+      {
+        "id": "remington",
+        "role": "designer"
+      },
+      {
+        "id": "remington",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Pump-action shotgun",
+    "cartridge": "12 gauge (also 20, 16, 28 gauge and .410 bore)",
+    "introductionYear": 1950,
+    "status": "in-service",
+    "description": "The Model 870 is a pump-action shotgun with a steel receiver and dual action bars. It is one of the best-selling shotguns ever made and is used by police, military, hunting and sporting shooters.",
+    "historicalOverview": "Remington introduced the 870 in 1950 as a more robust, easier-to-produce successor to its earlier pump-action shotguns. It was adopted by many US police departments and by the US armed forces, and was produced in a wide range of sporting and police configurations.",
+    "variants": [
+      {
+        "name": "870 Wingmaster",
+        "note": "Sporting model"
+      },
+      {
+        "name": "870 Express",
+        "note": "Economy model"
+      },
+      {
+        "name": "870 Police",
+        "note": "Law-enforcement model"
+      }
+    ],
+    "related": [
+      "mossberg-500",
+      "winchester-1897"
+    ],
+    "wikipedia": "Remington Model 870",
+    "wikidata": "Q171908",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "mossberg-500",
+    "name": "Mossberg 500",
+    "aliases": [
+      "Model 500",
+      "Mossberg 590",
+      "590A1"
+    ],
+    "category": "shotguns",
+    "countries": [
+      "us"
+    ],
+    "manufacturers": [
+      {
+        "id": "mossberg",
+        "role": "designer"
+      },
+      {
+        "id": "mossberg",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Pump-action shotgun",
+    "cartridge": "12 gauge (also 20 gauge and .410 bore)",
+    "introductionYear": 1960,
+    "status": "in-service",
+    "description": "The Mossberg 500 is a pump-action shotgun with an aluminium receiver, a tang-mounted safety and twin action bars. Its 590 derivatives are used by the US armed forces.",
+    "historicalOverview": "O.F. Mossberg & Sons introduced the Model 500 in the early 1960s. The heavier-duty Model 590A1 was developed to meet US military specifications, and the 500 family has been produced in many sporting, security and military versions.",
+    "variants": [
+      {
+        "name": "Mossberg 590",
+        "note": "Military and police model"
+      },
+      {
+        "name": "590A1",
+        "note": "US military specification"
+      },
+      {
+        "name": "Maverick 88",
+        "note": "Economy derivative"
+      }
+    ],
+    "related": [
+      "remington-870"
+    ],
+    "wikipedia": "Mossberg 500",
+    "wikidata": "Q1949466",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "benelli-m4",
+    "name": "Benelli M4",
+    "aliases": [
+      "M4 Super 90",
+      "M1014",
+      "Joint Service Combat Shotgun"
+    ],
+    "category": "shotguns",
+    "countries": [
+      "it"
+    ],
+    "manufacturers": [
+      {
+        "id": "benelli",
+        "role": "designer"
+      },
+      {
+        "id": "benelli",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Semi-automatic combat shotgun (gas-operated)",
+    "cartridge": "12 gauge",
+    "introductionYear": 1998,
+    "status": "in-service",
+    "description": "The Benelli M4 is a gas-operated semi-automatic combat shotgun using Benelli's self-regulating dual-piston 'ARGO' system. It is used by the US military as the M1014.",
+    "historicalOverview": "Benelli designed the M4 in the late 1990s for a US military requirement for a semi-automatic combat shotgun. The US Marine Corps adopted it as the M1014 Joint Service Combat Shotgun. It has since been adopted by many military and police forces.",
+    "variants": [
+      {
+        "name": "M1014",
+        "note": "US military designation"
+      }
+    ],
+    "related": [
+      "franchi-spas-12",
+      "aa-12"
+    ],
+    "wikipedia": "Benelli M4",
+    "wikidata": "Q1076688",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "franchi-spas-12",
+    "name": "Franchi SPAS-12",
+    "aliases": [
+      "SPAS-12",
+      "SPAS 12",
+      "Special Purpose Automatic Shotgun"
+    ],
+    "category": "shotguns",
+    "countries": [
+      "it"
+    ],
+    "manufacturers": [
+      {
+        "id": "franchi",
+        "role": "designer"
+      },
+      {
+        "id": "franchi",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Combat shotgun (selectable pump-action / semi-automatic)",
+    "cartridge": "12 gauge",
+    "introductionYear": 1979,
+    "status": null,
+    "description": "The SPAS-12 is a combat shotgun that can be switched between pump-action and gas-operated semi-automatic operation. It is recognisable by its folding hooked stock.",
+    "historicalOverview": "Franchi introduced the SPAS-12 in 1979 for military and police users. It saw limited service but became well known through film and video games. Production ended at the turn of the 2000s, and it was followed by the magazine-fed SPAS-15.",
+    "variants": [
+      {
+        "name": "SPAS-15",
+        "note": "Magazine-fed successor"
+      }
+    ],
+    "related": [
+      "benelli-m4"
+    ],
+    "wikipedia": "Franchi SPAS-12",
+    "wikidata": "Q634756",
+    "refs": [],
+    "disputed": {
+      "year": "Wikidata gives 1982 for service entry; this record uses 1979, when production began."
+    },
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer"
+      ],
+      "notes": "year differs from Wikidata (P729 1982 · record 1979); no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "aa-12",
+    "name": "AA-12",
+    "aliases": [
+      "Atchisson Assault Shotgun",
+      "Auto Assault-12"
+    ],
+    "category": "shotguns",
+    "countries": [
+      "us"
+    ],
+    "manufacturers": [
+      {
+        "id": "military-police-systems",
+        "role": "developer"
+      }
+    ],
+    "designers": [
+      "Maxwell Atchisson"
+    ],
+    "classification": "Automatic shotgun (open-bolt, gas-operated)",
+    "cartridge": "12 gauge",
+    "developmentPeriod": {
+      "start": 1972,
+      "end": null
+    },
+    "status": null,
+    "description": "The AA-12 is a fully automatic, magazine- or drum-fed combat shotgun that uses a gas-operated open-bolt system to reduce felt recoil.",
+    "historicalOverview": "Maxwell Atchisson developed the original Atchisson Assault Shotgun in 1972. The design was later acquired and substantially re-engineered by Military Police Systems into the AA-12. It has seen only limited military procurement.",
+    "variants": [],
+    "related": [
+      "benelli-m4",
+      "saiga-12"
+    ],
+    "wikipedia": "Atchisson AA-12",
+    "wikidata": "Q753977",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "saiga-12",
+    "name": "Saiga-12",
+    "aliases": [
+      "Saiga 12",
+      "Saiga-12K"
+    ],
+    "category": "shotguns",
+    "countries": [
+      "ru"
+    ],
+    "manufacturers": [
+      {
+        "id": "kalashnikov-concern",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Semi-automatic shotgun (Kalashnikov-pattern, gas-operated)",
+    "cartridge": "12 gauge",
+    "status": null,
+    "description": "The Saiga-12 is a semi-automatic, box-magazine-fed shotgun built on the Kalashnikov rifle's gas-operated rotating-bolt action.",
+    "historicalOverview": "Izhmash developed the Saiga line of civilian and security firearms after the end of the Soviet Union, applying the Kalashnikov action to hunting rifles and shotguns. The Saiga-12 became popular with sport shooters and was also used by private security and police units.",
+    "variants": [
+      {
+        "name": "Saiga-12K",
+        "note": "Short-barrelled model"
+      }
+    ],
+    "related": [
+      "ak-47",
+      "aa-12"
+    ],
+    "wikipedia": "Saiga-12",
+    "wikidata": "Q1278439",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "winchester-1897",
+    "name": "Winchester Model 1897",
+    "aliases": [
+      "Model 97",
+      "M97",
+      "Trench gun",
+      "Winchester 97"
+    ],
+    "category": "shotguns",
+    "countries": [
+      "us"
+    ],
+    "manufacturers": [
+      {
+        "id": "winchester",
+        "role": "manufacturer"
+      }
+    ],
+    "designers": [
+      "John Browning"
+    ],
+    "classification": "Pump-action shotgun (exposed hammer)",
+    "cartridge": "12 gauge (also 16 gauge)",
+    "introductionYear": 1897,
+    "status": "retired",
+    "description": "The Model 1897 is an exposed-hammer pump-action shotgun designed by John Browning. Its military 'trench gun' version was issued to US troops in the First World War.",
+    "historicalOverview": "Developed from Browning's earlier Model 1893, the Model 1897 was produced by Winchester from 1897 until the 1950s. During the First World War the US Army issued a version with a heat shield and bayonet lug for trench warfare. It was used again in the Second World War.",
+    "variants": [
+      {
+        "name": "Trench gun",
+        "note": "Military model with heat shield and bayonet lug"
+      }
+    ],
+    "related": [
+      "remington-870"
+    ],
+    "wikipedia": "Winchester Model 1897",
+    "wikidata": "Q1085180",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  }
+]

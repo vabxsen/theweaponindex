@@ -1,0 +1,253 @@
+[
+  {
+    "slug": "agm-114-hellfire",
+    "name": "AGM-114 Hellfire",
+    "aliases": [
+      "Hellfire",
+      "AGM-114",
+      "Hellfire II",
+      "Longbow Hellfire",
+      "AGM-114R"
+    ],
+    "category": "air-to-surface-missiles",
+    "secondaryCategories": [
+      "anti-tank-guided-missiles"
+    ],
+    "countries": [
+      "us"
+    ],
+    "manufacturers": [
+      {
+        "id": "lockheed-martin",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Laser- or radar-guided air-to-surface missile (anti-armour and multi-purpose)",
+    "introductionYear": 1984,
+    "status": "in-service",
+    "description": "Hellfire is an air-to-surface missile originally developed to defeat armoured vehicles from attack helicopters. It is now launched from helicopters, uncrewed aircraft, ships and ground vehicles.",
+    "historicalOverview": "Developed by Rockwell International for the AH-64 Apache, Hellfire entered US service in the mid-1980s. Later versions, including the radar-guided Longbow Hellfire and the multi-purpose AGM-114R, were produced by Lockheed Martin. It is being succeeded by the AGM-179 JAGM.",
+    "variants": [
+      {
+        "name": "AGM-114K Hellfire II",
+        "note": null
+      },
+      {
+        "name": "AGM-114L Longbow",
+        "note": "Millimetre-wave radar seeker"
+      },
+      {
+        "name": "AGM-114R",
+        "note": "Multi-purpose warhead"
+      }
+    ],
+    "related": [
+      "brimstone",
+      "agm-65-maverick",
+      "fgm-148-javelin"
+    ],
+    "wikipedia": "AGM-114 Hellfire",
+    "wikidata": "Q271930",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "agm-65-maverick",
+    "name": "AGM-65 Maverick",
+    "aliases": [
+      "Maverick",
+      "AGM-65"
+    ],
+    "category": "air-to-surface-missiles",
+    "countries": [
+      "us"
+    ],
+    "manufacturers": [
+      {
+        "id": "hughes-aircraft",
+        "role": "developer"
+      },
+      {
+        "id": "raytheon",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Tactical air-to-surface missile (TV, infrared and laser-guided versions)",
+    "introductionYear": 1972,
+    "status": "in-service",
+    "description": "The AGM-65 Maverick is a tactical air-to-surface missile for close air support against armour, vehicles and fortifications. It has been made with electro-optical, imaging-infrared and laser seekers.",
+    "historicalOverview": "Developed by Hughes Aircraft, the Maverick entered US service in the early 1970s and was used in Vietnam, the 1973 Arab–Israeli War and the 1991 Gulf War. It is among the most widely used air-to-ground missiles in the world, with production later continued by Raytheon.",
+    "variants": [
+      {
+        "name": "AGM-65A/B",
+        "note": "TV-guided"
+      },
+      {
+        "name": "AGM-65D/G",
+        "note": "Imaging infrared"
+      },
+      {
+        "name": "AGM-65E",
+        "note": "Laser-guided"
+      }
+    ],
+    "related": [
+      "agm-114-hellfire",
+      "brimstone"
+    ],
+    "wikipedia": "AGM-65 Maverick",
+    "wikidata": "Q292553",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "brimstone",
+    "name": "Brimstone",
+    "aliases": [
+      "Dual Mode Brimstone",
+      "Brimstone 2",
+      "Brimstone 3"
+    ],
+    "category": "air-to-surface-missiles",
+    "secondaryCategories": [
+      "anti-tank-guided-missiles"
+    ],
+    "countries": [
+      "gb"
+    ],
+    "manufacturers": [
+      {
+        "id": "mbda",
+        "role": "developer"
+      },
+      {
+        "id": "mbda",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Precision air-to-surface missile (millimetre-wave radar / laser)",
+    "status": "in-service",
+    "description": "Brimstone is a British precision air-to-surface missile with a millimetre-wave radar seeker, later supplemented by semi-active laser guidance. It is designed to strike moving vehicles with low collateral damage.",
+    "historicalOverview": "Developed for the Royal Air Force from the airframe of the Hellfire, Brimstone entered service in the mid-2000s. The Dual Mode Brimstone, Brimstone 2 and Brimstone 3 followed, and it has also been adapted for ground and surface-vessel launch.",
+    "variants": [
+      {
+        "name": "Dual Mode Brimstone",
+        "note": "Radar and laser guidance"
+      },
+      {
+        "name": "Brimstone 2",
+        "note": null
+      },
+      {
+        "name": "Brimstone 3",
+        "note": null
+      }
+    ],
+    "related": [
+      "agm-114-hellfire"
+    ],
+    "wikipedia": "Brimstone (missile)",
+    "wikidata": "Q917305",
+    "refs": [
+      {
+        "title": "Brimstone — product page",
+        "publisher": "MBDA",
+        "url": "https://www.mbda-systems.com/products/tactical-strike/brimstone",
+        "type": "manufacturer"
+      }
+    ],
+    "introductionYear": 2005,
+    "verification": {
+      "status": "verified",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": null
+    }
+  },
+  {
+    "slug": "agm-88-harm",
+    "name": "AGM-88 HARM",
+    "aliases": [
+      "HARM",
+      "AGM-88",
+      "AARGM",
+      "AGM-88E",
+      "AGM-88G AARGM-ER"
+    ],
+    "category": "air-to-surface-missiles",
+    "countries": [
+      "us"
+    ],
+    "manufacturers": [
+      {
+        "id": "texas-instruments",
+        "role": "developer"
+      },
+      {
+        "id": "raytheon",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Air-launched anti-radiation missile",
+    "introductionYear": 1985,
+    "status": "in-service",
+    "description": "The AGM-88 HARM (High-speed Anti-Radiation Missile) is an air-launched missile that homes on radar emissions. It is used to suppress enemy air defences.",
+    "historicalOverview": "Developed by Texas Instruments to replace the AGM-45 Shrike and AGM-78 Standard ARM, HARM entered service in the mid-1980s and was first used in combat in 1986. Raytheon took over production after acquiring Texas Instruments' defence business. Northrop Grumman developed the AGM-88E AARGM and AGM-88G AARGM-ER derivatives.",
+    "variants": [
+      {
+        "name": "AGM-88B / C",
+        "note": null
+      },
+      {
+        "name": "AGM-88E AARGM",
+        "note": "Advanced Anti-Radiation Guided Missile"
+      },
+      {
+        "name": "AGM-88G AARGM-ER",
+        "note": "Extended range"
+      }
+    ],
+    "related": [
+      "agm-65-maverick"
+    ],
+    "wikipedia": "AGM-88 HARM",
+    "wikidata": "Q292601",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  }
+]

@@ -1,0 +1,781 @@
+[
+  {
+    "slug": "hk-mp5",
+    "name": "Heckler & Koch MP5",
+    "aliases": [
+      "MP5",
+      "HK54",
+      "MP5K",
+      "MP5SD"
+    ],
+    "category": "submachine-guns",
+    "countries": [
+      "de"
+    ],
+    "historicalOrigin": "West Germany",
+    "manufacturers": [
+      {
+        "id": "heckler-koch",
+        "role": "designer"
+      },
+      {
+        "id": "heckler-koch",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Submachine gun (roller-delayed blowback)",
+    "cartridge": "9×19mm Parabellum",
+    "developmentPeriod": {
+      "start": 1964,
+      "end": 1966
+    },
+    "introductionYear": 1966,
+    "status": "in-service",
+    "description": "The MP5 is a submachine gun that uses the roller-delayed blowback mechanism of the G3 rifle and fires from a closed bolt. It became the archetypal police and counter-terrorism submachine gun.",
+    "historicalOverview": "Heckler & Koch began development in the mid-1960s under the project name HK54, and West German police and border guards adopted the weapon as the MP5. It gained international prominence in the 1980s with special-operations and counter-terrorism units and was produced in dozens of configurations, including compact and integrally suppressed models.",
+    "variants": [
+      {
+        "name": "MP5A2 / MP5A3",
+        "note": "Fixed and retractable stocks"
+      },
+      {
+        "name": "MP5K",
+        "note": "Shortened 'Kurz' model"
+      },
+      {
+        "name": "MP5SD",
+        "note": "Integrally suppressed"
+      },
+      {
+        "name": "MP5/10 and MP5/40",
+        "note": "10mm Auto and .40 S&W versions"
+      }
+    ],
+    "related": [
+      "hk-ump",
+      "hk-mp7",
+      "hk-g3"
+    ],
+    "featured": false,
+    "wikipedia": "Heckler & Koch MP5",
+    "wikidata": "Q155901",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "uzi",
+    "name": "Uzi",
+    "aliases": [
+      "IMI Uzi",
+      "Mini Uzi",
+      "Micro Uzi"
+    ],
+    "category": "submachine-guns",
+    "countries": [
+      "il"
+    ],
+    "manufacturers": [
+      {
+        "id": "imi",
+        "role": "manufacturer"
+      },
+      {
+        "id": "iwi",
+        "role": "manufacturer"
+      },
+      {
+        "id": "fn-herstal",
+        "role": "licensed-producer"
+      }
+    ],
+    "designers": [
+      "Uziel Gal"
+    ],
+    "classification": "Submachine gun (open-bolt blowback)",
+    "cartridge": "9×19mm Parabellum",
+    "introductionYear": 1954,
+    "status": "limited-service",
+    "description": "The Uzi is a compact, open-bolt submachine gun in which the magazine is housed in the pistol grip and a telescoping bolt wraps around the barrel.",
+    "historicalOverview": "Designed by Uziel Gal in the late 1940s and early 1950s, the Uzi was adopted by the Israel Defense Forces in the mid-1950s and widely exported. FN Herstal built it under licence for several European armies. It was gradually withdrawn from IDF front-line use, but smaller derivatives such as the Mini Uzi, Micro Uzi and Uzi Pro remain in production.",
+    "variants": [
+      {
+        "name": "Mini Uzi",
+        "note": null
+      },
+      {
+        "name": "Micro Uzi",
+        "note": null
+      },
+      {
+        "name": "Uzi Pro",
+        "note": "Modernised polymer derivative"
+      }
+    ],
+    "related": [
+      "imi-galil"
+    ],
+    "wikipedia": "Uzi",
+    "wikidata": "Q155644",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "fn-p90",
+    "name": "FN P90",
+    "aliases": [
+      "P90",
+      "PS90",
+      "Project 9mm"
+    ],
+    "category": "submachine-guns",
+    "countries": [
+      "be"
+    ],
+    "manufacturers": [
+      {
+        "id": "fn-herstal",
+        "role": "designer"
+      },
+      {
+        "id": "fn-herstal",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Personal defence weapon (straight blowback, bullpup)",
+    "cartridge": "5.7×28mm",
+    "introductionYear": 1990,
+    "status": "in-service",
+    "description": "The P90 is a compact bullpup personal defence weapon with a 50-round magazine that sits horizontally along the top of the receiver. It fires the 5.7×28mm cartridge.",
+    "historicalOverview": "FN Herstal developed the P90 from the mid-1980s in response to NATO studies calling for a compact weapon for vehicle crews and support personnel. It entered production around 1990, and the 5.7×28mm cartridge was later shared with the Five-seveN pistol. It is used by special forces and police units worldwide.",
+    "variants": [
+      {
+        "name": "P90 TR",
+        "note": "Triple-rail model"
+      },
+      {
+        "name": "PS90",
+        "note": "Semi-automatic civilian carbine"
+      }
+    ],
+    "related": [
+      "fn-five-seven",
+      "hk-mp7"
+    ],
+    "featured": false,
+    "wikipedia": "FN P90",
+    "wikidata": "Q318588",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "hk-ump",
+    "name": "Heckler & Koch UMP",
+    "aliases": [
+      "UMP",
+      "UMP45",
+      "UMP9",
+      "Universal Machine Pistol"
+    ],
+    "category": "submachine-guns",
+    "countries": [
+      "de"
+    ],
+    "manufacturers": [
+      {
+        "id": "heckler-koch",
+        "role": "designer"
+      },
+      {
+        "id": "heckler-koch",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Submachine gun (straight blowback, polymer)",
+    "cartridge": ".45 ACP (also 9×19mm and .40 S&W)",
+    "introductionYear": 1999,
+    "status": "in-service",
+    "description": "The UMP is a lightweight, polymer-bodied submachine gun designed as a lower-cost successor to the MP5. It fires from a closed bolt.",
+    "historicalOverview": "Heckler & Koch introduced the UMP in the late 1990s, initially in .45 ACP for the US law-enforcement market, followed by 9mm and .40 S&W versions. It is used by police and security forces in many countries.",
+    "variants": [
+      {
+        "name": "UMP45",
+        "note": null
+      },
+      {
+        "name": "UMP9",
+        "note": null
+      },
+      {
+        "name": "UMP40",
+        "note": null
+      },
+      {
+        "name": "USC",
+        "note": "Semi-automatic civilian carbine"
+      }
+    ],
+    "related": [
+      "hk-mp5"
+    ],
+    "wikipedia": "Heckler & Koch UMP",
+    "wikidata": "Q461510",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "mac-10",
+    "name": "MAC-10",
+    "aliases": [
+      "M10",
+      "Ingram MAC-10",
+      "Ingram M10"
+    ],
+    "category": "submachine-guns",
+    "countries": [
+      "us"
+    ],
+    "manufacturers": [
+      {
+        "id": "military-armament-corporation",
+        "role": "manufacturer"
+      }
+    ],
+    "designers": [
+      "Gordon Ingram"
+    ],
+    "classification": "Machine pistol (open-bolt blowback)",
+    "cartridge": ".45 ACP or 9×19mm Parabellum",
+    "introductionYear": 1970,
+    "status": null,
+    "description": "The MAC-10 is a compact, boxy machine pistol made from stamped steel. It was designed by Gordon Ingram and is known for a very high cyclic rate.",
+    "historicalOverview": "Gordon Ingram designed the M10 in the 1960s, and it was produced from 1970 by the Military Armament Corporation, often fitted with a suppressor designed by Mitchell WerBell III. Military adoption was limited, and the company went bankrupt in the mid-1970s, but numerous copies and derivatives followed.",
+    "variants": [
+      {
+        "name": "MAC-11 (M11)",
+        "note": "Smaller .380 ACP model"
+      }
+    ],
+    "related": [
+      "uzi"
+    ],
+    "wikipedia": "MAC-10",
+    "wikidata": "Q864465",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "sterling-smg",
+    "name": "Sterling submachine gun",
+    "aliases": [
+      "Sterling",
+      "L2A3",
+      "L2A1",
+      "1A1 carbine"
+    ],
+    "category": "submachine-guns",
+    "countries": [
+      "gb"
+    ],
+    "manufacturers": [
+      {
+        "id": "sterling-armaments",
+        "role": "manufacturer"
+      },
+      {
+        "id": "ordnance-factory-board",
+        "role": "licensed-producer"
+      }
+    ],
+    "designers": [
+      "George William Patchett"
+    ],
+    "classification": "Submachine gun (open-bolt blowback)",
+    "cartridge": "9×19mm Parabellum",
+    "introductionYear": 1953,
+    "status": "retired",
+    "description": "The Sterling is a British submachine gun with a side-mounted curved magazine and a folding stock. It served as the British Army's L2 series submachine gun.",
+    "historicalOverview": "Developed by George William Patchett during and after the Second World War, the Sterling was adopted by the British Army in the 1950s to replace the Sten. It was replaced in British service by the SA80 family. India's Ordnance Factories produced it under licence as the 1A1 carbine.",
+    "variants": [
+      {
+        "name": "L2A1",
+        "note": "Initial service model"
+      },
+      {
+        "name": "L2A3",
+        "note": "Definitive service model"
+      },
+      {
+        "name": "L34A1",
+        "note": "Integrally suppressed"
+      }
+    ],
+    "related": [
+      "sten"
+    ],
+    "wikipedia": "Sterling submachine gun",
+    "wikidata": "Q1473976",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "pp-19-bizon",
+    "name": "PP-19 Bizon",
+    "aliases": [
+      "Bizon",
+      "PP-19"
+    ],
+    "category": "submachine-guns",
+    "countries": [
+      "ru"
+    ],
+    "manufacturers": [
+      {
+        "id": "kalashnikov-concern",
+        "role": "manufacturer"
+      }
+    ],
+    "designers": [
+      "Victor Kalashnikov",
+      "Alexei Dragunov"
+    ],
+    "classification": "Submachine gun (straight blowback)",
+    "cartridge": "9×18mm Makarov (also 9×19mm)",
+    "status": "in-service",
+    "description": "The PP-19 Bizon is a submachine gun with a high-capacity helical magazine mounted beneath the barrel. Many of its parts are shared with the AKS-74 rifle.",
+    "historicalOverview": "The Bizon was developed in the early 1990s at Izhmash by a team that included Victor Kalashnikov, son of Mikhail Kalashnikov, and Alexei Dragunov, son of Yevgeny Dragunov. It was adopted by Russian Interior Ministry and police units.",
+    "variants": [
+      {
+        "name": "PP-19-01 Vityaz",
+        "note": "Later derivative using conventional box magazines"
+      }
+    ],
+    "related": [
+      "ak-74"
+    ],
+    "wikipedia": "PP-19 Bizon",
+    "wikidata": "Q1323550",
+    "refs": [],
+    "introductionYear": 1996,
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "hk-mp7",
+    "name": "Heckler & Koch MP7",
+    "aliases": [
+      "MP7",
+      "MP7A1",
+      "PDW"
+    ],
+    "category": "submachine-guns",
+    "countries": [
+      "de"
+    ],
+    "manufacturers": [
+      {
+        "id": "heckler-koch",
+        "role": "designer"
+      },
+      {
+        "id": "heckler-koch",
+        "role": "manufacturer"
+      }
+    ],
+    "classification": "Personal defence weapon (gas-operated)",
+    "cartridge": "4.6×30mm",
+    "introductionYear": 2001,
+    "status": "in-service",
+    "description": "The MP7 is a compact, gas-operated personal defence weapon firing the 4.6×30mm cartridge. It can be fired one-handed like a large pistol or from the shoulder.",
+    "historicalOverview": "Heckler & Koch developed the MP7 in the late 1990s as a competitor to FN's P90 in response to NATO requirements for a personal defence weapon. The Bundeswehr adopted it, and it is used by special-operations units in several countries.",
+    "variants": [
+      {
+        "name": "MP7A1",
+        "note": "Revised production model"
+      },
+      {
+        "name": "MP7A2",
+        "note": null
+      }
+    ],
+    "related": [
+      "fn-p90",
+      "hk-mp5"
+    ],
+    "wikipedia": "Heckler & Koch MP7",
+    "wikidata": "Q815469",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "skorpion-vz-61",
+    "name": "Škorpion vz. 61",
+    "aliases": [
+      "Skorpion",
+      "Scorpion vz. 61",
+      "vz. 61"
+    ],
+    "category": "submachine-guns",
+    "countries": [
+      "cz"
+    ],
+    "historicalOrigin": "Czechoslovakia",
+    "manufacturers": [
+      {
+        "id": "ceska-zbrojovka",
+        "role": "manufacturer"
+      }
+    ],
+    "designers": [
+      "Miroslav Rybář"
+    ],
+    "classification": "Machine pistol (straight blowback)",
+    "cartridge": ".32 ACP (7.65×17mm Browning SR)",
+    "introductionYear": 1961,
+    "status": null,
+    "description": "The Škorpion vz. 61 is a compact machine pistol designed in Czechoslovakia for vehicle crews, signallers and security personnel. It fires the small .32 ACP cartridge.",
+    "historicalOverview": "Designed by Miroslav Rybář in the late 1950s, the Škorpion was adopted by the Czechoslovak armed forces in 1961 and widely exported. Later versions were produced in other calibres. The modern CZ Scorpion Evo 3 shares the name but is a different design.",
+    "variants": [
+      {
+        "name": "vz. 82",
+        "note": "9×18mm Makarov"
+      },
+      {
+        "name": "vz. 83",
+        "note": ".380 ACP and 9×18mm"
+      }
+    ],
+    "related": [
+      "cz-75"
+    ],
+    "wikipedia": "Škorpion",
+    "wikidata": "Q835135",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "thompson-submachine-gun",
+    "name": "Thompson submachine gun",
+    "aliases": [
+      "Tommy gun",
+      "Thompson",
+      "M1928A1",
+      "M1A1 Thompson"
+    ],
+    "category": "submachine-guns",
+    "countries": [
+      "us"
+    ],
+    "manufacturers": [
+      {
+        "id": "auto-ordnance",
+        "role": "designer"
+      },
+      {
+        "id": "colt",
+        "role": "manufacturer"
+      }
+    ],
+    "designers": [
+      "John T. Thompson"
+    ],
+    "classification": "Submachine gun (blowback)",
+    "cartridge": ".45 ACP",
+    "introductionYear": 1921,
+    "status": "retired",
+    "description": "The Thompson is an early American submachine gun firing the .45 ACP cartridge. It became famous both as a military weapon in the Second World War and as a symbol of Prohibition-era crime.",
+    "historicalOverview": "General John T. Thompson founded Auto-Ordnance to develop a hand-held automatic weapon during the First World War. The first production model, the Model 1921, was manufactured by Colt. Simplified M1 and M1A1 versions were mass-produced for Allied forces during the Second World War.",
+    "variants": [
+      {
+        "name": "M1921",
+        "note": "First production model"
+      },
+      {
+        "name": "M1928A1",
+        "note": null
+      },
+      {
+        "name": "M1 / M1A1",
+        "note": "Simplified wartime models"
+      }
+    ],
+    "related": [
+      "colt-m1911",
+      "sten"
+    ],
+    "wikipedia": "Thompson submachine gun",
+    "wikidata": "Q269593",
+    "refs": [],
+    "disputed": {
+      "year": "Wikidata's 1938 is US Army adoption; production and first sales began in 1921."
+    },
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer"
+      ],
+      "notes": "year differs from Wikidata (P729 1938 · record 1921); no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "mp40",
+    "name": "MP40",
+    "aliases": [
+      "MP 40",
+      "Maschinenpistole 40",
+      "MP38"
+    ],
+    "category": "submachine-guns",
+    "countries": [
+      "de"
+    ],
+    "historicalOrigin": "Germany (Second World War era)",
+    "manufacturers": [
+      {
+        "id": "erma-werke",
+        "role": "designer"
+      },
+      {
+        "id": "erma-werke",
+        "role": "manufacturer"
+      }
+    ],
+    "designers": [
+      "Heinrich Vollmer"
+    ],
+    "classification": "Submachine gun (open-bolt blowback)",
+    "cartridge": "9×19mm Parabellum",
+    "introductionYear": 1940,
+    "status": "retired",
+    "description": "The MP40 is a German submachine gun of the Second World War, built from stamped steel and plastic and fitted with a folding stock.",
+    "historicalOverview": "The MP40 was developed by Erma Werke from the MP38, with changes intended to simplify production. It was widely issued to German forces during the Second World War and influenced post-war submachine-gun design.",
+    "variants": [
+      {
+        "name": "MP38",
+        "note": "Predecessor"
+      },
+      {
+        "name": "MP41",
+        "note": "Wooden-stocked variant"
+      }
+    ],
+    "related": [
+      "luger-p08",
+      "stg-44",
+      "sten"
+    ],
+    "wikipedia": "MP 40",
+    "wikidata": "Q151044",
+    "refs": [],
+    "disputed": {
+      "year": "Wikidata gives 1938, the year of its predecessor the MP 38; MP 40 production began in 1940."
+    },
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer"
+      ],
+      "notes": "year differs from Wikidata (P729 1938 · record 1940); no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "ppsh-41",
+    "name": "PPSh-41",
+    "aliases": [
+      "PPSh",
+      "Pistolet-pulemyot Shpagina"
+    ],
+    "category": "submachine-guns",
+    "countries": [
+      "ru"
+    ],
+    "historicalOrigin": "Soviet Union",
+    "designers": [
+      "Georgy Shpagin"
+    ],
+    "classification": "Submachine gun (open-bolt blowback)",
+    "cartridge": "7.62×25mm Tokarev",
+    "introductionYear": 1941,
+    "status": "retired",
+    "description": "The PPSh-41 is a Soviet submachine gun of the Second World War, often fitted with a 71-round drum magazine. It was designed for mass production from stamped parts.",
+    "historicalOverview": "Designed by Georgy Shpagin, the PPSh-41 was adopted by the Red Army in 1941 and produced in very large numbers by several state factories during the war. It was later supplied to allied states and copied in China and North Korea.",
+    "variants": [
+      {
+        "name": "Type 50",
+        "note": "Chinese copy"
+      }
+    ],
+    "related": [
+      "tokarev-tt-33",
+      "mp40"
+    ],
+    "wikipedia": "PPSh-41",
+    "wikidata": "Q153932",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  },
+  {
+    "slug": "sten",
+    "name": "Sten",
+    "aliases": [
+      "Sten gun",
+      "Sten Mk II",
+      "STEN"
+    ],
+    "category": "submachine-guns",
+    "countries": [
+      "gb"
+    ],
+    "manufacturers": [
+      {
+        "id": "rsaf-enfield",
+        "role": "designer"
+      }
+    ],
+    "designers": [
+      "Reginald V. Shepherd",
+      "Harold J. Turpin"
+    ],
+    "classification": "Submachine gun (open-bolt blowback)",
+    "cartridge": "9×19mm Parabellum",
+    "introductionYear": 1941,
+    "status": "retired",
+    "description": "The Sten is a very simple British submachine gun of the Second World War, built from a small number of stamped and welded parts. Its name combines the initials of its designers and Enfield.",
+    "historicalOverview": "Designed by Reginald Shepherd and Harold Turpin at the Royal Small Arms Factory, Enfield, the Sten was introduced in 1941, when Britain urgently needed cheap automatic weapons. Millions were produced in several marks. It was also dropped to resistance movements in occupied Europe, and it was replaced in British service by the Sterling.",
+    "variants": [
+      {
+        "name": "Mk II",
+        "note": "Most numerous model"
+      },
+      {
+        "name": "Mk V",
+        "note": "Improved finish and wooden furniture"
+      },
+      {
+        "name": "Mk IIS / Mk VI",
+        "note": "Integrally suppressed"
+      }
+    ],
+    "related": [
+      "sterling-smg",
+      "mp40",
+      "thompson-submachine-gun"
+    ],
+    "wikipedia": "Sten",
+    "wikidata": "Q211782",
+    "refs": [],
+    "verification": {
+      "status": "partial",
+      "method": "Automated cross-check against Wikidata (country of origin P495, manufacturer P176, service entry P729 / inception P571) plus cited references",
+      "checked": "2026-12-12",
+      "matched": [
+        "country",
+        "manufacturer",
+        "year"
+      ],
+      "notes": "no independent (non-Wikipedia/Wikidata) reference yet"
+    }
+  }
+]

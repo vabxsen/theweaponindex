@@ -1,0 +1,1080 @@
+[
+  {
+    "id": "glock",
+    "slug": "glock",
+    "name": "Glock",
+    "aliases": [
+      "Glock Ges.m.b.H."
+    ],
+    "relatedOrganizations": [],
+    "countryId": "at",
+    "type": "company",
+    "founded": 1963,
+    "website": "https://www.glock.com",
+    "overview": "Austrian manufacturer founded by Gaston Glock in Deutsch-Wagram. Before entering the handgun market it made field knives and entrenching tools for the Austrian armed forces. Its polymer-framed Glock 17 pistol was adopted by the Austrian Army in the early 1980s."
+  },
+  {
+    "id": "beretta",
+    "slug": "beretta",
+    "name": "Beretta",
+    "aliases": [
+      "Fabbrica d'Armi Pietro Beretta"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "it",
+    "type": "company",
+    "founded": 1526,
+    "website": "https://www.beretta.com",
+    "overview": "Italian firearms maker based in Gardone Val Trompia and widely regarded as one of the oldest active manufacturing companies in the world. Its Model 92 pistol line served as the standard US military sidearm (M9) for three decades."
+  },
+  {
+    "id": "sig-sauer",
+    "slug": "sig-sauer",
+    "name": "SIG Sauer",
+    "aliases": [
+      "SIG Sauer Inc.",
+      "J. P. Sauer & Sohn"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "us",
+    "type": "company",
+    "founded": null,
+    "website": "https://www.sigsauer.com",
+    "overview": "Brand that originated in the 1970s as a collaboration between the Swiss Industrial Company (SIG) and Germany's J. P. Sauer & Sohn. Its US company, headquartered in New Hampshire, now develops the P320 pistol and the MCX rifle family."
+  },
+  {
+    "id": "colt",
+    "slug": "colt",
+    "name": "Colt's Manufacturing Company",
+    "aliases": [
+      "Colt"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "us",
+    "type": "company",
+    "founded": 1855,
+    "website": "https://www.colt.com",
+    "overview": "American manufacturer founded by Samuel Colt in Hartford, Connecticut. It produced the M1911 pistol and was the original production contractor for the M16 rifle and M4 carbine."
+  },
+  {
+    "id": "fn-herstal",
+    "slug": "fn-herstal",
+    "name": "FN Herstal",
+    "aliases": [
+      "Fabrique Nationale d'Herstal",
+      "FN"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "be",
+    "type": "company",
+    "founded": 1889,
+    "website": "https://www.fnherstal.com",
+    "overview": "Belgian manufacturer founded in 1889 near Liège, initially to make Mauser rifles for the Belgian Army. Its long association with John Browning, and later designs such as the FAL, MAG, Minimi, P90 and SCAR, made it one of the most influential small-arms companies in the world."
+  },
+  {
+    "id": "ceska-zbrojovka",
+    "slug": "ceska-zbrojovka",
+    "name": "Česká zbrojovka Uherský Brod",
+    "aliases": [
+      "CZ",
+      "CZUB"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "cz",
+    "type": "company",
+    "founded": 1936,
+    "website": "https://www.czub.cz",
+    "overview": "Czech firearms maker in Uherský Brod. During the Czechoslovak era it produced designs such as the Škorpion vz. 61 machine pistol and the CZ 75 pistol."
+  },
+  {
+    "id": "magnum-research",
+    "slug": "magnum-research",
+    "name": "Magnum Research",
+    "aliases": [],
+    "relatedOrganizations": [],
+    "countryId": "us",
+    "type": "company",
+    "founded": 1979,
+    "website": "https://www.magnumresearch.com",
+    "overview": "American company based in Minnesota that designed the Desert Eagle pistol. Production was initially carried out in Israel by Israel Military Industries. The company is now part of the Kahr Firearms Group."
+  },
+  {
+    "id": "imi",
+    "slug": "israel-military-industries",
+    "name": "Israel Military Industries",
+    "aliases": [
+      "IMI",
+      "IMI Systems",
+      "Ta'as"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "il",
+    "type": "state-enterprise",
+    "founded": 1933,
+    "website": null,
+    "overview": "Israeli state-owned defence manufacturer that produced the Uzi, the Galil and early Desert Eagle pistols. Its small-arms division was privatised as Israel Weapon Industries in 2005, and IMI Systems was acquired by Elbit Systems in 2018."
+  },
+  {
+    "id": "iwi",
+    "slug": "israel-weapon-industries",
+    "name": "Israel Weapon Industries",
+    "aliases": [
+      "IWI"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "il",
+    "type": "company",
+    "founded": 2005,
+    "website": "https://iwi.net",
+    "overview": "Israeli small-arms manufacturer formed from the privatised small-arms division of Israel Military Industries. It makes the Tavor family, the Negev light machine gun and the Uzi line."
+  },
+  {
+    "id": "walther",
+    "slug": "walther",
+    "name": "Carl Walther",
+    "aliases": [
+      "Walther",
+      "Carl Walther GmbH"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "de",
+    "type": "company",
+    "founded": 1886,
+    "website": "https://www.carl-walther.com",
+    "overview": "German firearms maker founded by Carl Walther in Zella-Mehlis and re-established in Ulm after the Second World War. It is known for the PP and PPK pistols and, later, the polymer-framed P99."
+  },
+  {
+    "id": "heckler-koch",
+    "slug": "heckler-koch",
+    "name": "Heckler & Koch",
+    "aliases": [
+      "H&K",
+      "HK"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "de",
+    "type": "company",
+    "founded": 1949,
+    "website": "https://www.heckler-koch.com/en",
+    "overview": "German small-arms manufacturer in Oberndorf am Neckar, founded by former Mauser engineers. Its roller-delayed G3 rifle and MP5 submachine gun were followed by the G36, HK416, MP7 and USP."
+  },
+  {
+    "id": "izhevsk-mechanical-plant",
+    "slug": "izhevsk-mechanical-plant",
+    "name": "Izhevsk Mechanical Plant",
+    "aliases": [
+      "Izhmekh"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "ru",
+    "type": "state-enterprise",
+    "founded": 1942,
+    "website": null,
+    "overview": "Russian manufacturer in Izhevsk that produced the Makarov pistol in large numbers. It was merged into Kalashnikov Concern in the 2010s."
+  },
+  {
+    "id": "tula-arms-plant",
+    "slug": "tula-arms-plant",
+    "name": "Tula Arms Plant",
+    "aliases": [
+      "TOZ"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "ru",
+    "type": "state-enterprise",
+    "founded": 1712,
+    "website": null,
+    "overview": "One of Russia's oldest arms factories, established in Tula under Peter the Great. It produced the Tokarev TT-33 pistol among many other Soviet and Russian designs."
+  },
+  {
+    "id": "dwm",
+    "slug": "dwm",
+    "name": "Deutsche Waffen- und Munitionsfabriken",
+    "aliases": [
+      "DWM"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "de",
+    "type": "company",
+    "founded": 1896,
+    "website": null,
+    "overview": "German arms and ammunition maker based in Berlin that manufactured Georg Luger's Parabellum pistol, adopted by the German Army as the Pistole 08."
+  },
+  {
+    "id": "military-armament-corporation",
+    "slug": "military-armament-corporation",
+    "name": "Military Armament Corporation",
+    "aliases": [
+      "MAC"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "us",
+    "type": "company",
+    "founded": 1970,
+    "website": null,
+    "overview": "Short-lived American company formed to produce Gordon Ingram's M10 and M11 machine pistols, which became widely known as the MAC-10 and MAC-11."
+  },
+  {
+    "id": "sterling-armaments",
+    "slug": "sterling-armaments",
+    "name": "Sterling Armaments Company",
+    "aliases": [
+      "Sterling"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "gb",
+    "type": "company",
+    "founded": null,
+    "website": null,
+    "overview": "British manufacturer in Dagenham that produced the Sterling submachine gun, adopted by the British Army as the L2 series and licensed to India's Ordnance Factories."
+  },
+  {
+    "id": "kalashnikov-concern",
+    "slug": "kalashnikov-concern",
+    "name": "Kalashnikov Concern",
+    "aliases": [
+      "Izhmash",
+      "Izhevsk Machine-Building Plant"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "ru",
+    "type": "company",
+    "founded": 1807,
+    "website": null,
+    "overview": "Russian small-arms manufacturer in Izhevsk. As the Izhevsk Machine-Building Plant (Izhmash) it mass-produced the AK-47, AKM, AK-74 and SVD. It was renamed Kalashnikov Concern in 2013 and now makes the AK-12."
+  },
+  {
+    "id": "auto-ordnance",
+    "slug": "auto-ordnance",
+    "name": "Auto-Ordnance Company",
+    "aliases": [
+      "Auto-Ordnance"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "us",
+    "type": "company",
+    "founded": 1916,
+    "website": null,
+    "overview": "American company founded by John T. Thompson to develop the Thompson submachine gun. Production was contracted to Colt and later to Savage Arms and Auto-Ordnance's own factories."
+  },
+  {
+    "id": "erma-werke",
+    "slug": "erma-werke",
+    "name": "Erma Werke",
+    "aliases": [
+      "ERMA"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "de",
+    "type": "company",
+    "founded": 1922,
+    "website": null,
+    "overview": "German firearms company in Erfurt associated with the designer Heinrich Vollmer. It developed and produced the MP38 and MP40 submachine guns."
+  },
+  {
+    "id": "rsaf-enfield",
+    "slug": "rsaf-enfield",
+    "name": "Royal Small Arms Factory, Enfield",
+    "aliases": [
+      "RSAF Enfield"
+    ],
+    "relatedOrganizations": [
+      "Royal Ordnance",
+      "BAE Systems"
+    ],
+    "countryId": "gb",
+    "type": "arsenal",
+    "founded": 1816,
+    "website": null,
+    "overview": "British government arsenal at Enfield Lock that designed or produced the Lee–Enfield rifles, the Bren gun (with Czechoslovak origins), the Sten and the SA80 before it closed in the 1980s."
+  },
+  {
+    "id": "armalite",
+    "slug": "armalite",
+    "name": "ArmaLite",
+    "aliases": [],
+    "relatedOrganizations": [],
+    "countryId": "us",
+    "type": "company",
+    "founded": 1954,
+    "website": null,
+    "overview": "American firm founded as a division of Fairchild Engine and Airplane Corporation, where Eugene Stoner designed the AR-10 and AR-15. The AR-15 design was sold to Colt and became the M16."
+  },
+  {
+    "id": "steyr-mannlicher",
+    "slug": "steyr-mannlicher",
+    "name": "Steyr Mannlicher",
+    "aliases": [
+      "Steyr Arms",
+      "Steyr-Daimler-Puch"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "at",
+    "type": "company",
+    "founded": 1864,
+    "website": "https://www.steyr-arms.com",
+    "overview": "Austrian firearms maker that traces its origins to Josef Werndl's works in Steyr. It developed the AUG bullpup rifle and the SSG 69 sniper rifle."
+  },
+  {
+    "id": "mas",
+    "slug": "manufacture-darmes-de-saint-etienne",
+    "name": "Manufacture d'armes de Saint-Étienne",
+    "aliases": [
+      "MAS"
+    ],
+    "relatedOrganizations": [
+      "GIAT Industries",
+      "Nexter",
+      "KNDS France"
+    ],
+    "countryId": "fr",
+    "type": "arsenal",
+    "founded": 1764,
+    "website": null,
+    "overview": "French state arsenal in Saint-Étienne that designed and produced service weapons for the French armed forces for more than two centuries, including the FAMAS bullpup rifle."
+  },
+  {
+    "id": "ordnance-factory-board",
+    "slug": "ordnance-factory-board",
+    "name": "Ordnance Factory Board",
+    "aliases": [
+      "OFB",
+      "Indian Ordnance Factories"
+    ],
+    "relatedOrganizations": [
+      "Ordnance Factory Tiruchirappalli",
+      "Rifle Factory Ishapore",
+      "Small Arms Factory Kanpur",
+      "Advanced Weapons and Equipment India Limited"
+    ],
+    "countryId": "in",
+    "type": "state-enterprise",
+    "founded": null,
+    "website": null,
+    "overview": "Organisation that administered India's government ordnance factories, including the Rifle Factory Ishapore and Ordnance Factory Tiruchirappalli. In 2021 it was dissolved and its factories were reorganised into seven defence public-sector companies, among them Advanced Weapons and Equipment India Limited."
+  },
+  {
+    "id": "drdo",
+    "slug": "drdo",
+    "name": "Defence Research and Development Organisation",
+    "aliases": [
+      "DRDO"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "in",
+    "type": "government-agency",
+    "founded": 1958,
+    "website": "https://www.drdo.gov.in",
+    "overview": "Research and development agency of India's Ministry of Defence. Through laboratories such as the Defence Research and Development Laboratory and the Armament Research and Development Establishment it developed the Agni and Prithvi missiles, Akash, Nag, Astra and the INSAS rifle."
+  },
+  {
+    "id": "bdl",
+    "slug": "bharat-dynamics",
+    "name": "Bharat Dynamics Limited",
+    "aliases": [
+      "BDL"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "in",
+    "type": "state-enterprise",
+    "founded": 1970,
+    "website": "https://bdl-india.in",
+    "overview": "Indian defence public-sector undertaking based in Hyderabad that manufactures guided missiles. These include DRDO-developed missiles and licence-built designs such as MILAN."
+  },
+  {
+    "id": "bel",
+    "slug": "bharat-electronics",
+    "name": "Bharat Electronics Limited",
+    "aliases": [
+      "BEL"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "in",
+    "type": "state-enterprise",
+    "founded": 1954,
+    "website": "https://bel-india.in",
+    "overview": "Indian defence public-sector electronics company headquartered in Bengaluru, which serves as a production agency for air-defence systems including Akash."
+  },
+  {
+    "id": "indo-russia-rifles",
+    "slug": "indo-russia-rifles",
+    "name": "Indo-Russia Rifles Private Limited",
+    "aliases": [
+      "IRRPL"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "in",
+    "type": "joint-venture",
+    "founded": 2019,
+    "website": null,
+    "overview": "Indian–Russian joint venture at Korwa in Uttar Pradesh, set up to manufacture AK-203 rifles for the Indian armed forces."
+  },
+  {
+    "id": "haenel",
+    "slug": "haenel",
+    "name": "C.G. Haenel",
+    "aliases": [
+      "Haenel"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "de",
+    "type": "company",
+    "founded": 1840,
+    "website": null,
+    "overview": "German firearms maker in Suhl where Hugo Schmeisser developed the MP 43/StG 44, one of the first mass-produced assault rifles."
+  },
+  {
+    "id": "howa",
+    "slug": "howa-machinery",
+    "name": "Howa Machinery",
+    "aliases": [
+      "Howa"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "jp",
+    "type": "company",
+    "founded": 1907,
+    "website": null,
+    "overview": "Japanese industrial manufacturer in Kiyosu, Aichi, that produces service rifles for the Japan Self-Defense Forces, including the Type 64, Type 89 and Type 20."
+  },
+  {
+    "id": "snt-motiv",
+    "slug": "snt-motiv",
+    "name": "SNT Motiv",
+    "aliases": [
+      "S&T Motiv",
+      "Daewoo Precision Industries"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "kr",
+    "type": "company",
+    "founded": null,
+    "website": null,
+    "overview": "South Korean manufacturer, formerly Daewoo Precision Industries, that produces the K1 and K2 series rifles and other small arms for the Republic of Korea Armed Forces."
+  },
+  {
+    "id": "springfield-armory-arsenal",
+    "slug": "springfield-armory-national-armory",
+    "name": "Springfield Armory (US national armory)",
+    "aliases": [
+      "Springfield Armory"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "us",
+    "type": "arsenal",
+    "founded": 1794,
+    "website": null,
+    "overview": "US government armory in Springfield, Massachusetts, which designed and manufactured service rifles including the M1 Garand and the M14 until it closed in 1968. It is unrelated to the later private company Springfield Armory, Inc."
+  },
+  {
+    "id": "springfield-armory-inc",
+    "slug": "springfield-armory-inc",
+    "name": "Springfield Armory, Inc.",
+    "aliases": [],
+    "relatedOrganizations": [],
+    "countryId": "us",
+    "type": "company",
+    "founded": 1974,
+    "website": "https://www.springfield-armory.com",
+    "overview": "Private American firearms company in Geneseo, Illinois, which adopted the historic Springfield Armory name. Its first product was the M1A, a semi-automatic civilian rifle based on the M14."
+  },
+  {
+    "id": "barrett",
+    "slug": "barrett-firearms",
+    "name": "Barrett Firearms Manufacturing",
+    "aliases": [
+      "Barrett"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "us",
+    "type": "company",
+    "founded": 1982,
+    "website": "https://barrett.net",
+    "overview": "American manufacturer founded by Ronnie Barrett in Tennessee, best known for the .50 BMG M82 rifle and the multi-calibre MRAD."
+  },
+  {
+    "id": "accuracy-international",
+    "slug": "accuracy-international",
+    "name": "Accuracy International",
+    "aliases": [
+      "AI"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "gb",
+    "type": "company",
+    "founded": 1978,
+    "website": "https://www.accuracyinternational.com",
+    "overview": "British precision-rifle maker based in Portsmouth, co-founded by Olympic shooter Malcolm Cooper. Its rifles have been adopted by the British Army and many other forces."
+  },
+  {
+    "id": "remington",
+    "slug": "remington-arms",
+    "name": "Remington Arms",
+    "aliases": [
+      "Remington"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "us",
+    "type": "company",
+    "founded": 1816,
+    "website": null,
+    "overview": "One of the oldest American firearms makers, founded by Eliphalet Remington in Ilion, New York. It produced the Model 870 shotgun and the Model 700 action used in the M24 sniper rifle. The company's assets were split and sold after its 2020 bankruptcy."
+  },
+  {
+    "id": "cheytac",
+    "slug": "cheytac-usa",
+    "name": "CheyTac USA",
+    "aliases": [
+      "CheyTac"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "us",
+    "type": "company",
+    "founded": null,
+    "website": null,
+    "overview": "American company that developed the .408 CheyTac cartridge and the M200 Intervention long-range rifle system."
+  },
+  {
+    "id": "mcmillan",
+    "slug": "mcmillan-firearms",
+    "name": "McMillan Firearms Manufacturing",
+    "aliases": [
+      "McMillan"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "us",
+    "type": "company",
+    "founded": null,
+    "website": null,
+    "overview": "American precision-rifle and stock maker based in Arizona, which produces the TAC-50 .50 BMG rifle."
+  },
+  {
+    "id": "sako",
+    "slug": "sako",
+    "name": "Sako",
+    "aliases": [],
+    "relatedOrganizations": [],
+    "countryId": "fi",
+    "type": "company",
+    "founded": 1921,
+    "website": "https://www.sako.fi",
+    "overview": "Finnish firearms maker in Riihimäki, known for hunting rifles and the TRG series of precision rifles."
+  },
+  {
+    "id": "mossberg",
+    "slug": "mossberg",
+    "name": "O.F. Mossberg & Sons",
+    "aliases": [
+      "Mossberg"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "us",
+    "type": "company",
+    "founded": 1919,
+    "website": "https://www.mossberg.com",
+    "overview": "Family-owned American firearms maker in North Haven, Connecticut, best known for the Model 500 and 590 pump-action shotguns."
+  },
+  {
+    "id": "benelli",
+    "slug": "benelli",
+    "name": "Benelli Armi",
+    "aliases": [
+      "Benelli"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "it",
+    "type": "company",
+    "founded": 1967,
+    "website": "https://www.benelli.it",
+    "overview": "Italian shotgun maker in Urbino, part of the Beretta Holding group, known for inertia-driven and gas-operated semi-automatic shotguns such as the M4."
+  },
+  {
+    "id": "franchi",
+    "slug": "franchi",
+    "name": "Luigi Franchi S.p.A.",
+    "aliases": [
+      "Franchi"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "it",
+    "type": "company",
+    "founded": 1868,
+    "website": null,
+    "overview": "Italian shotgun maker in Brescia that developed the SPAS-12 and SPAS-15 combat shotguns. It is now part of the Beretta Holding group."
+  },
+  {
+    "id": "military-police-systems",
+    "slug": "military-police-systems",
+    "name": "Military Police Systems",
+    "aliases": [
+      "MPS"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "us",
+    "type": "company",
+    "founded": null,
+    "website": null,
+    "overview": "American company that acquired and further developed Maxwell Atchisson's automatic shotgun design into the AA-12."
+  },
+  {
+    "id": "winchester",
+    "slug": "winchester-repeating-arms",
+    "name": "Winchester Repeating Arms Company",
+    "aliases": [
+      "Winchester"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "us",
+    "type": "company",
+    "founded": 1866,
+    "website": null,
+    "overview": "American firearms maker in New Haven, Connecticut, which produced many John Browning designs, including the Model 1897 pump-action shotgun."
+  },
+  {
+    "id": "rheinmetall",
+    "slug": "rheinmetall",
+    "name": "Rheinmetall",
+    "aliases": [],
+    "relatedOrganizations": [],
+    "countryId": "de",
+    "type": "company",
+    "founded": 1889,
+    "website": "https://www.rheinmetall.com",
+    "overview": "German defence and automotive group in Düsseldorf. It produced the MG3 general-purpose machine gun for the Bundeswehr."
+  },
+  {
+    "id": "molot",
+    "slug": "molot",
+    "name": "Molot",
+    "aliases": [
+      "Vyatskiye Polyany Machine-Building Plant"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "ru",
+    "type": "state-enterprise",
+    "founded": null,
+    "website": null,
+    "overview": "Russian arms factory in Vyatskiye Polyany known for producing the RPK and RPK-74 light machine guns and Vepr civilian rifles."
+  },
+  {
+    "id": "brahmos-aerospace",
+    "slug": "brahmos-aerospace",
+    "name": "BrahMos Aerospace",
+    "aliases": [],
+    "relatedOrganizations": [],
+    "countryId": "in",
+    "type": "joint-venture",
+    "founded": 1998,
+    "website": "https://www.brahmos.com",
+    "overview": "Indian–Russian joint venture between India's DRDO and Russia's NPO Mashinostroyeniya, formed to develop and produce the BrahMos supersonic cruise missile. Its name combines the Brahmaputra and Moskva rivers."
+  },
+  {
+    "id": "npo-mashinostroyeniya",
+    "slug": "npo-mashinostroyeniya",
+    "name": "NPO Mashinostroyeniya",
+    "aliases": [
+      "NPO Mash"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "ru",
+    "type": "state-enterprise",
+    "founded": 1944,
+    "website": null,
+    "overview": "Russian missile and space design bureau in Reutov. It developed the P-800 Oniks anti-ship missile and the 3M22 Zircon, and is BrahMos Aerospace's Russian partner."
+  },
+  {
+    "id": "raytheon",
+    "slug": "raytheon",
+    "name": "Raytheon (RTX)",
+    "aliases": [
+      "Raytheon",
+      "RTX",
+      "Raytheon Missiles & Defense"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "us",
+    "type": "company",
+    "founded": 1922,
+    "website": "https://www.rtx.com",
+    "overview": "American defence business, now part of RTX Corporation, that produces many of the most widely fielded Western missiles, including Tomahawk, AIM-9X, AMRAAM, Stinger and Patriot. Through acquisitions it took over missile lines originally developed by Hughes, General Dynamics and Texas Instruments."
+  },
+  {
+    "id": "lockheed-martin",
+    "slug": "lockheed-martin",
+    "name": "Lockheed Martin",
+    "aliases": [],
+    "relatedOrganizations": [],
+    "countryId": "us",
+    "type": "company",
+    "founded": 1995,
+    "website": "https://www.lockheedmartin.com",
+    "overview": "American aerospace and defence company formed by the 1995 merger of Lockheed and Martin Marietta. It builds the Trident II D5, PAC-3 interceptors, JASSM and Hellfire, and co-produces Javelin."
+  },
+  {
+    "id": "boeing",
+    "slug": "boeing",
+    "name": "Boeing",
+    "aliases": [
+      "McDonnell Douglas"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "us",
+    "type": "company",
+    "founded": 1916,
+    "website": "https://www.boeing.com",
+    "overview": "American aerospace company. Its defence business was the prime contractor for the Minuteman III ICBM and took over the Harpoon anti-ship missile through its 1997 merger with McDonnell Douglas."
+  },
+  {
+    "id": "general-dynamics",
+    "slug": "general-dynamics",
+    "name": "General Dynamics",
+    "aliases": [
+      "GD"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "us",
+    "type": "company",
+    "founded": 1952,
+    "website": "https://www.gd.com",
+    "overview": "American defence conglomerate whose former Convair and Pomona divisions developed the Tomahawk cruise missile and the Stinger missile before those lines moved to Hughes and Raytheon in the 1990s."
+  },
+  {
+    "id": "hughes-aircraft",
+    "slug": "hughes-aircraft",
+    "name": "Hughes Aircraft Company",
+    "aliases": [
+      "Hughes Missile Systems"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "us",
+    "type": "company",
+    "founded": 1932,
+    "website": null,
+    "overview": "American aerospace company that developed the TOW anti-tank missile, the AGM-65 Maverick and the AIM-120 AMRAAM. Its missile business became part of Raytheon in 1997."
+  },
+  {
+    "id": "novator",
+    "slug": "novator-design-bureau",
+    "name": "Novator Design Bureau",
+    "aliases": [
+      "OKB Novator"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "ru",
+    "type": "state-enterprise",
+    "founded": 1947,
+    "website": null,
+    "overview": "Russian missile design bureau in Yekaterinburg, part of Almaz-Antey, which developed the Kalibr family of cruise missiles."
+  },
+  {
+    "id": "mbda",
+    "slug": "mbda",
+    "name": "MBDA",
+    "aliases": [
+      "Matra BAe Dynamics",
+      "MBDA Missile Systems"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "fr",
+    "type": "company",
+    "founded": 2001,
+    "website": "https://www.mbda-systems.com",
+    "overview": "European missile manufacturer formed in 2001 from French, British and Italian missile businesses and headquartered in France. It is owned by Airbus, BAE Systems and Leonardo, and produces Meteor, Storm Shadow/SCALP, Exocet, Aster, MICA and Brimstone."
+  },
+  {
+    "id": "raduga",
+    "slug": "raduga-design-bureau",
+    "name": "Raduga Design Bureau",
+    "aliases": [
+      "MKB Raduga"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "ru",
+    "type": "state-enterprise",
+    "founded": 1951,
+    "website": null,
+    "overview": "Russian missile design bureau in Dubna, part of the Tactical Missiles Corporation, responsible for air-launched cruise missiles such as the Kh-101."
+  },
+  {
+    "id": "taurus-systems",
+    "slug": "taurus-systems",
+    "name": "Taurus Systems",
+    "aliases": [
+      "Taurus Systems GmbH"
+    ],
+    "relatedOrganizations": [
+      "MBDA Deutschland",
+      "Saab Dynamics"
+    ],
+    "countryId": "de",
+    "type": "joint-venture",
+    "founded": null,
+    "website": null,
+    "overview": "German–Swedish joint venture between MBDA Deutschland and Saab Dynamics that developed the Taurus KEPD 350 air-launched cruise missile."
+  },
+  {
+    "id": "kbm",
+    "slug": "kb-mashinostroyeniya",
+    "name": "KB Mashinostroyeniya",
+    "aliases": [
+      "KBM",
+      "Kolomna Machine-Building Design Bureau"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "ru",
+    "type": "state-enterprise",
+    "founded": 1942,
+    "website": null,
+    "overview": "Russian design bureau in Kolomna responsible for the Malyutka anti-tank missile, the Igla man-portable air-defence missiles and the Iskander system."
+  },
+  {
+    "id": "rafael",
+    "slug": "rafael",
+    "name": "Rafael Advanced Defense Systems",
+    "aliases": [
+      "Rafael"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "il",
+    "type": "state-enterprise",
+    "founded": 1948,
+    "website": "https://www.rafael.co.il",
+    "overview": "Israeli state-owned defence technology company that developed the Spike family of anti-tank missiles, the Python air-to-air missiles and the Iron Dome interceptor."
+  },
+  {
+    "id": "euromissile",
+    "slug": "euromissile",
+    "name": "Euromissile",
+    "aliases": [],
+    "relatedOrganizations": [
+      "Aérospatiale",
+      "Messerschmitt-Bölkow-Blohm (MBB)",
+      "DASA",
+      "MBDA"
+    ],
+    "countryId": "fr",
+    "type": "joint-venture",
+    "founded": null,
+    "website": null,
+    "overview": "Franco-German joint company formed by Aérospatiale and Messerschmitt-Bölkow-Blohm to develop and market the MILAN and HOT anti-tank missiles and the Roland surface-to-air missile. Its activities passed to MBDA."
+  },
+  {
+    "id": "kbp",
+    "slug": "kbp-instrument-design-bureau",
+    "name": "KBP Instrument Design Bureau",
+    "aliases": [
+      "KBP"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "ru",
+    "type": "state-enterprise",
+    "founded": 1927,
+    "website": null,
+    "overview": "Russian weapons design bureau in Tula that developed the 9M133 Kornet anti-tank missile, among other guided weapons and artillery systems."
+  },
+  {
+    "id": "saab",
+    "slug": "saab",
+    "name": "Saab",
+    "aliases": [
+      "Saab Bofors Dynamics",
+      "Saab Dynamics"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "se",
+    "type": "company",
+    "founded": 1937,
+    "website": "https://www.saab.com",
+    "overview": "Swedish aerospace and defence company whose missile business, Saab Dynamics (formerly Saab Bofors Dynamics), developed the RBS 15 anti-ship missile and the NLAW."
+  },
+  {
+    "id": "thales",
+    "slug": "thales",
+    "name": "Thales",
+    "aliases": [
+      "Thales Group",
+      "Thales Air Defence"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "fr",
+    "type": "company",
+    "founded": null,
+    "website": "https://www.thalesgroup.com",
+    "overview": "French multinational aerospace and defence electronics group. Its Belfast facility (formerly Shorts Missile Systems) manufactures the NLAW under licence from Saab."
+  },
+  {
+    "id": "almaz-antey",
+    "slug": "almaz-antey",
+    "name": "Almaz-Antey",
+    "aliases": [
+      "NPO Almaz"
+    ],
+    "relatedOrganizations": [
+      "NPO Almaz",
+      "Antey"
+    ],
+    "countryId": "ru",
+    "type": "state-enterprise",
+    "founded": 2002,
+    "website": null,
+    "overview": "Russian state air-defence corporation formed in 2002 by merging NPO Almaz, developer of the S-300P series, with Antey and other enterprises. It produces the S-300 and S-400 families."
+  },
+  {
+    "id": "kongsberg",
+    "slug": "kongsberg",
+    "name": "Kongsberg Defence & Aerospace",
+    "aliases": [
+      "Kongsberg"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "no",
+    "type": "company",
+    "founded": 1814,
+    "website": "https://www.kongsberg.com",
+    "overview": "Norwegian defence company descended from the Kongsberg Våpenfabrikk arms factory. It develops the Naval Strike Missile and, with Raytheon, the NASAMS air-defence system."
+  },
+  {
+    "id": "iai",
+    "slug": "israel-aerospace-industries",
+    "name": "Israel Aerospace Industries",
+    "aliases": [
+      "IAI"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "il",
+    "type": "state-enterprise",
+    "founded": 1953,
+    "website": "https://www.iai.co.il",
+    "overview": "Israel's largest aerospace and defence company. It jointly developed the Barak 8 air-defence missile with India's DRDO."
+  },
+  {
+    "id": "vympel",
+    "slug": "vympel",
+    "name": "Vympel NPO",
+    "aliases": [
+      "Vympel"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "ru",
+    "type": "state-enterprise",
+    "founded": 1949,
+    "website": null,
+    "overview": "Russian air-to-air missile design bureau, part of the Tactical Missiles Corporation, which developed the R-73 and R-77."
+  },
+  {
+    "id": "diehl",
+    "slug": "diehl-defence",
+    "name": "Diehl Defence",
+    "aliases": [
+      "Diehl BGT Defence"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "de",
+    "type": "company",
+    "founded": 1902,
+    "website": null,
+    "overview": "German defence company, part of the family-owned Diehl group, which leads the multinational IRIS-T programme."
+  },
+  {
+    "id": "aerospatiale",
+    "slug": "aerospatiale",
+    "name": "Aérospatiale",
+    "aliases": [
+      "Nord Aviation"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "fr",
+    "type": "state-enterprise",
+    "founded": 1970,
+    "website": null,
+    "overview": "French state aerospace manufacturer that developed the Exocet anti-ship missile and co-developed MILAN through Euromissile. Its missile activities eventually became part of MBDA."
+  },
+  {
+    "id": "nots-china-lake",
+    "slug": "naval-ordnance-test-station-china-lake",
+    "name": "Naval Ordnance Test Station China Lake",
+    "aliases": [
+      "NOTS",
+      "Naval Air Weapons Station China Lake"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "us",
+    "type": "arsenal",
+    "founded": 1943,
+    "website": null,
+    "overview": "US Navy research and test establishment in California's Mojave Desert, where William B. McLean's team developed the AIM-9 Sidewinder in the late 1940s and early 1950s."
+  },
+  {
+    "id": "makeyev",
+    "slug": "makeyev-rocket-design-bureau",
+    "name": "Makeyev Rocket Design Bureau",
+    "aliases": [
+      "SKB-385"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "ru",
+    "type": "state-enterprise",
+    "founded": 1947,
+    "website": null,
+    "overview": "Soviet and Russian rocket design bureau in Miass, led for decades by Viktor Makeyev. It designed the R-17 (Scud-B) and most Soviet submarine-launched ballistic missiles."
+  },
+  {
+    "id": "mitt",
+    "slug": "moscow-institute-of-thermal-technology",
+    "name": "Moscow Institute of Thermal Technology",
+    "aliases": [
+      "MITT"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "ru",
+    "type": "state-enterprise",
+    "founded": 1946,
+    "website": null,
+    "overview": "Russian design institute responsible for solid-fuel strategic missiles, including the Topol family and the RSM-56 Bulava submarine-launched ballistic missile."
+  },
+  {
+    "id": "votkinsk-plant",
+    "slug": "votkinsk-plant",
+    "name": "Votkinsk Plant",
+    "aliases": [],
+    "relatedOrganizations": [],
+    "countryId": "ru",
+    "type": "state-enterprise",
+    "founded": 1759,
+    "website": null,
+    "overview": "Russian machine-building plant in Udmurtia that serially produces solid-fuel strategic and tactical missiles, including the Bulava."
+  },
+  {
+    "id": "arianegroup",
+    "slug": "arianegroup",
+    "name": "ArianeGroup",
+    "aliases": [
+      "Airbus Safran Launchers"
+    ],
+    "relatedOrganizations": [
+      "Astrium Space Transportation",
+      "EADS Astrium",
+      "Airbus",
+      "Safran"
+    ],
+    "countryId": "fr",
+    "type": "joint-venture",
+    "founded": 2015,
+    "website": "https://www.ariane.group",
+    "overview": "Franco-German joint venture of Airbus and Safran, prime contractor for the French M51 submarine-launched ballistic missile as well as the Ariane launchers."
+  },
+  {
+    "id": "texas-instruments",
+    "slug": "texas-instruments",
+    "name": "Texas Instruments (defence systems)",
+    "aliases": [
+      "Texas Instruments"
+    ],
+    "relatedOrganizations": [],
+    "countryId": "us",
+    "type": "company",
+    "founded": null,
+    "website": null,
+    "overview": "The former defence electronics business of Texas Instruments, which developed the AGM-88 HARM anti-radiation missile before the unit was acquired by Raytheon in 1997."
+  }
+]
