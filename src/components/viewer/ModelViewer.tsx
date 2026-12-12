@@ -2,8 +2,9 @@
 
 import { Component, Suspense, useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { Canvas, useFrame, useThree } from "@react-three/fiber";
-import { CameraControls, ContactShadows, Environment, Html, Lightformer, useGLTF, useProgress } from "@react-three/drei";
+import { CameraControls, ContactShadows, Environment, Lightformer, useGLTF, useProgress } from "@react-three/drei";
 import * as THREE from "three";
+import { clone as cloneWithSkeleton } from "three/addons/utils/SkeletonUtils.js";
 import { Box, Expand, Minimize, Minus, Pause, Play, Plus, RotateCcw } from "lucide-react";
 import type { ModelPresets } from "@/lib/data/types";
 import { cn } from "@/lib/utils";
@@ -25,16 +26,29 @@ const PRESETS: { id: PresetName; label: string; key: string; azimuth: number; po
 
 /* ── Scene pieces ───────────────────────────────────────────── */
 
+/** World-space bounds; rigged meshes are re-measured in their current pose instead of a cached box. */
+function measure(obj: THREE.Object3D) {
+  obj.updateMatrixWorld(true);
+  obj.traverse((o) => {
+    const s = o as THREE.SkinnedMesh;
+    if (s.isSkinnedMesh) s.computeBoundingBox();
+  });
+  return new THREE.Box3().setFromObject(obj);
+}
+
 function Model({ url, presets, onFit }: { url: string; presets: ModelPresets; onFit: (box: THREE.Box3) => void }) {
   // Draco decoder is self-hosted in /public/draco (copied by postinstall); meshopt decoder ships with three-stdlib.
   const gltf = useGLTF(url, "/draco/", true);
   const scene = useMemo(() => {
-    const root = gltf.scene.clone(true);
+    // SkeletonUtils.clone keeps rigged meshes bound to their own copied bones; a plain
+    // clone() would leave them on the original skeleton, outside the scaled group.
+    const root = cloneWithSkeleton(gltf.scene);
     root.traverse((o) => {
       const m = o as THREE.Mesh;
       if (m.isMesh) {
         m.castShadow = true;
         m.receiveShadow = true;
+        if ((m as THREE.SkinnedMesh).isSkinnedMesh) m.frustumCulled = false;
       }
     });
     return root;
@@ -48,17 +62,13 @@ function Model({ url, presets, onFit }: { url: string; presets: ModelPresets; on
     g.rotation.set(...(presets.rotation ?? [0, 0, 0]));
     g.position.set(0, 0, 0);
     g.scale.setScalar(1);
-    g.updateMatrixWorld(true);
-    const box = new THREE.Box3().setFromObject(g);
-    const size = box.getSize(new THREE.Vector3());
+    const size = measure(g).getSize(new THREE.Vector3());
     const s = 2 / Math.max(size.x, size.y, size.z, 1e-6);
     g.scale.setScalar(s);
-    g.updateMatrixWorld(true);
-    const box2 = new THREE.Box3().setFromObject(g);
+    const box2 = measure(g);
     const c = box2.getCenter(new THREE.Vector3());
     g.position.set(-c.x, -box2.min.y, -c.z);
-    g.updateMatrixWorld(true);
-    onFit(new THREE.Box3().setFromObject(g));
+    onFit(measure(g));
   }, [scene, presets.rotation, onFit]);
 
   return (
@@ -89,24 +99,26 @@ function AutoRotate({ controls, enabled }: { controls: React.RefObject<CameraCon
 }
 
 function Studio() {
-  // A dark studio built entirely from Lightformers — no external HDR files are fetched.
+  // A neutral photo studio built entirely from Lightformers — no external HDR files are
+  // fetched. Weapon models are mostly metal, so they need bright surroundings to reflect.
   return (
     <Environment resolution={256} frames={1}>
-      <color attach="background" args={["#050607"]} />
-      <Lightformer form="rect" intensity={2.2} position={[0, 5, -2]} scale={[10, 3, 1]} rotation-x={Math.PI / 2} />
-      <Lightformer form="rect" intensity={1.4} position={[-5, 1, 1]} scale={[3, 6, 1]} rotation-y={Math.PI / 2} color="#dfe6d0" />
-      <Lightformer form="rect" intensity={1.1} position={[5, 1, 1]} scale={[3, 6, 1]} rotation-y={-Math.PI / 2} color="#cfd8e0" />
-      <Lightformer form="ring" intensity={0.8} position={[0, 1, 6]} scale={3} color="#a9c25f" />
+      <color attach="background" args={["#2a2d31"]} />
+      <Lightformer form="rect" intensity={5} position={[0, 5, -2]} scale={[10, 3, 1]} rotation-x={Math.PI / 2} />
+      <Lightformer form="rect" intensity={3.2} position={[-5, 1, 1]} scale={[3, 6, 1]} rotation-y={Math.PI / 2} color="#f2f4ee" />
+      <Lightformer form="rect" intensity={2.6} position={[5, 1, 1]} scale={[3, 6, 1]} rotation-y={-Math.PI / 2} color="#eef2f6" />
+      <Lightformer form="rect" intensity={2} position={[0, 1, 6]} scale={[8, 3, 1]} color="#ffffff" />
+      <Lightformer form="rect" intensity={1.2} position={[0, -3, 0]} scale={[10, 10, 1]} rotation-x={-Math.PI / 2} color="#d8dadd" />
     </Environment>
   );
 }
 
-function Loader() {
-  const { progress, active } = useProgress();
-  if (!active && progress >= 100) return null;
+/** Loading overlay drawn over the canvas (outside it), so nothing in the 3D tree has to unmount DOM. */
+function LoadingOverlay() {
+  const { progress } = useProgress();
   return (
-    <Html center>
-      <div className="flex w-56 flex-col items-center gap-3" role="status" aria-live="polite">
+    <div className="pointer-events-none absolute inset-0 grid place-items-center" role="status" aria-live="polite">
+      <div className="flex w-56 flex-col items-center gap-3">
         <div className="relative size-12">
           <div className="absolute inset-0 rounded-full border border-white/10" />
           <div className="absolute inset-0 animate-spin rounded-full border-t border-signal" />
@@ -116,7 +128,7 @@ function Loader() {
         </div>
         <span className="text-sm text-ash">Loading model · {Math.round(progress)}%</span>
       </div>
-    </Html>
+    </div>
   );
 }
 
@@ -157,6 +169,7 @@ export default function ModelViewer({ model, name, onError }: { model: ViewerMod
   const setAuto = (fn: (a: boolean) => boolean) => setAutoChoice(fn(auto));
   const [full, setFull] = useState(false);
   const [preset, setPreset] = useState<PresetName>("three-quarter");
+  const [placed, setPlaced] = useState(false);
 
   const goTo = useCallback(
     (id: PresetName, smooth = true) => {
@@ -175,6 +188,7 @@ export default function ModelViewer({ model, name, onError }: { model: ViewerMod
   const onFit = useCallback(
     (b: THREE.Box3) => {
       box.current = b;
+      setPlaced(true);
       const c = controls.current;
       if (c) {
         c.setOrbitPoint(0, b.getCenter(new THREE.Vector3()).y, 0);
@@ -231,12 +245,18 @@ export default function ModelViewer({ model, name, onError }: { model: ViewerMod
       className={cn("group/viewer relative h-full w-full touch-none bg-void outline-none focus-visible:ring-2 focus-visible:ring-signal/60", full && "bg-void")}
     >
       <ViewerBoundary onError={onError}>
-        <Canvas shadows dpr={[1, 2]} camera={{ position: [3, 1.6, 3], fov: 32, near: 0.01, far: 100 }} gl={{ antialias: true, toneMapping: THREE.ACESFilmicToneMapping, outputColorSpace: THREE.SRGBColorSpace }}>
+        <Canvas
+          shadows="percentage"
+          dpr={[1, 2]}
+          camera={{ position: [3, 1.6, 3], fov: 32, near: 0.01, far: 100 }}
+          gl={{ antialias: true, toneMapping: THREE.ACESFilmicToneMapping, toneMappingExposure: 1.15, outputColorSpace: THREE.SRGBColorSpace }}
+        >
           <SceneReady onReady={() => {}} />
           <Studio />
-          <ambientLight intensity={0.15} />
-          <directionalLight position={[3, 6, 4]} intensity={1.2} castShadow shadow-mapSize={[1024, 1024]} />
-          <Suspense fallback={<Loader />}>
+          <hemisphereLight args={["#ffffff", "#3a3d42", 0.9]} />
+          <directionalLight position={[3, 6, 4]} intensity={2} castShadow shadow-mapSize={[1024, 1024]} />
+          <directionalLight position={[-4, 3, -3]} intensity={0.8} />
+          <Suspense fallback={null}>
             <Model url={model.url} presets={model.presets} onFit={onFit} />
             <ContactShadows position={[0, -0.001, 0]} opacity={0.55} scale={6} blur={2.6} far={2} color="#000000" />
           </Suspense>
@@ -244,6 +264,7 @@ export default function ModelViewer({ model, name, onError }: { model: ViewerMod
           <AutoRotate controls={controls} enabled={auto} />
         </Canvas>
       </ViewerBoundary>
+      {!placed && <LoadingOverlay />}
 
       {/* Controls */}
       <div className="absolute inset-x-3 bottom-3 flex flex-wrap items-center justify-between gap-2" role="toolbar" aria-label="Viewer controls">
